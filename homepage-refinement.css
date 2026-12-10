@@ -1,0 +1,182 @@
+/* Responsive typographic hero and generator refinements for the FontVerse homepage. */
+@media (min-width: 900px) {
+  #ffg-root .ffg-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, .9fr);
+    grid-template-areas: "title preview" "copy preview" "studio preview" "stats preview";
+    align-items: center;
+    gap: .8rem clamp(2rem, 4vw, 3.25rem);
+    padding: clamp(3.5rem, 7vw, 5.5rem) 2rem 2.5rem;
+    text-align: left;
+  }
+
+  #ffg-root .ffg-hero h1 {
+    grid-area: title;
+    max-width: 12ch;
+    margin: 0;
+    font-size: clamp(2.7rem, 5vw, 4.2rem);
+    line-height: 1.03;
+    letter-spacing: -.055em;
+    text-wrap: balance;
+  }
+
+  #ffg-root .ffg-hero .ffg-h1sub {
+    margin-top: .75rem;
+    font-size: .31em;
+  }
+
+  #ffg-root .ffg-hero .ffg-sub {
+    grid-area: copy;
+    max-width: 50ch;
+    margin: 0;
+  }
+
+  #ffg-root .ffg-hero .ffg-studio-feature {
+    grid-area: studio;
+    width: min(100%, 38rem);
+    margin: .35rem 0;
+  }
+
+  #ffg-root .ffg-hero .ffg-chips {
+    grid-area: stats;
+    justify-content: flex-start;
+    margin: .25rem 0 0;
+  }
+
+  #ffg-root .ffg-hero .ffg-preview {
+    grid-area: preview;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: center;
+    gap: .8rem;
+    width: 100%;
+    margin: 0;
+    padding: clamp(1rem, 2.4vw, 1.5rem);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    background: var(--bg2);
+    box-shadow: var(--shadow);
+  }
+}
+
+@media (min-width: 720px) and (max-width: 899px) {
+  #ffg-root .ffg-hero {
+    padding: 3rem 1.5rem 1.5rem;
+  }
+
+  #ffg-root .ffg-hero .ffg-preview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 42rem;
+    margin: 1.25rem auto 0;
+  }
+}
+
+#ffg-root .ffg-hero .ffg-pv {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 5.5rem;
+  padding: .75rem;
+  border-radius: 14px;
+  background: var(--card);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+#ffg-root .ffg-hero .ffg-pv:hover {
+  transform: translateY(-2px);
+}
+
+#ffg-root #generator.ffg-section {
+  padding-top: clamp(1rem, 3vw, 2rem);
+}
+
+#ffg-root #generator .ffg-tool {
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 24px;
+}
+
+@media (max-width: 719px) {
+  #ffg-root .ffg-hero {
+    display: grid;
+    gap: .75rem;
+    padding: clamp(1.5rem, 7vw, 2.5rem) 16px 1rem;
+    text-align: center;
+  }
+
+  #ffg-root .ffg-hero h1 {
+    max-width: 16ch;
+    margin: 0 auto;
+    font-size: clamp(1.9rem, 8vw, 2.75rem);
+    line-height: 1.08;
+    letter-spacing: -.045em;
+    text-wrap: balance;
+  }
+
+  #ffg-root .ffg-hero .ffg-h1sub {
+    margin-top: .45rem;
+    font-size: .4em;
+  }
+
+  #ffg-root .ffg-hero .ffg-sub {
+    max-width: 38ch;
+    margin: 0 auto;
+  }
+
+  #ffg-root .ffg-hero .ffg-studio-feature {
+    margin: .25rem auto;
+  }
+
+  #ffg-root .ffg-hero .ffg-chips {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: min(100%, 26rem);
+    margin: 0 auto;
+    gap: .5rem;
+  }
+
+  #ffg-root .ffg-hero .ffg-chipstat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    min-width: 0;
+    min-height: 44px;
+    padding: .45rem .6rem;
+    text-align: center;
+    line-height: 1.35;
+  }
+
+  #ffg-root .ffg-chipstat b {
+    margin-inline-end: .25rem;
+  }
+
+  #ffg-root .ffg-hero .ffg-preview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .55rem;
+    margin: .15rem auto 0;
+  }
+
+  #ffg-root .ffg-hero .ffg-pv {
+    min-height: 4.25rem;
+    padding: .6rem .4rem;
+    font-size: clamp(1rem, 4vw, 1.25rem);
+  }
+
+  #ffg-root #generator .ffg-tool {
+    border-radius: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #ffg-root .ffg-hero .ffg-pv {
+    transition: none;
+  }
+
+  #ffg-root .ffg-hero .ffg-pv:hover {
+    transform: none;
+  }
+}
