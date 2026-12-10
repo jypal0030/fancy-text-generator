@@ -4,7 +4,7 @@
 
 Imported from jypal0030/fancy-text-generator
 
-FontVerse is a public Unicode text generator with live previews, style filters, copy buttons, and favorites.
+FancyFonty is a public Unicode text generator with live previews, style filters, copy buttons, and favorites.
 
 ## Stack
 
@@ -49,7 +49,7 @@ Canonical URLs use `https://fancyfonty.com/`, matching the sitemap. The homepage
 
 All 12 tool pages list the same 12 tools in static HTML, with descriptions and an `aria-current="page"` link for the current tool. The homepage lists the same 12 tool destinations separately from its own current-page label.
 
-The homepage Explore text tools section uses the FontVerse violet palette in both themes, with decorative specimen glyphs beside each tool title and descriptions below.
+The homepage Explore text tools section uses the FancyFonty violet palette in both themes, with decorative specimen glyphs beside each tool title and descriptions below.
 The homepage hero pairs a typographic layout with interactive style samples on desktop and a compact centered layout on small screens.
 
 ## Change log
@@ -84,7 +84,7 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Kept the homepage Type Studio card compact and tappable on small screens and shared the homepage theme across all three Studio pages.
 - Made Studio navigation and specimen cards more compact on phones and removed duplicate dark-theme rules.
 - Added page-specific WebApplication JSON-LD to all 11 tool pages using their sitemap canonical URLs.
-- Added the static FontVerse tool directory to all three Type Studio pages with responsive fern-green cards and a current-page label on Font Tester.
+- Added the static FancyFonty tool directory to all three Type Studio pages with responsive fern-green cards and a current-page label on Font Tester.
 - Added the static homepage directory with 12 standalone tool links, descriptions, fern-green styling and a separate current-page label for the homepage.
 - Completed the static 12-tool directories on all three Type Studio pages and marked each page’s own entry as current.
 - Replaced the JavaScript-rendered directories on the nine standalone pages with static 12-tool lists and current-page markers, leaving SEO metadata unchanged.
@@ -96,5 +96,5 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Added a scoped minimal homepage directory stylesheet with compact icon-and-title rows.
 - Added contextual links from Cute Fancy Text, Kaomoji, and Instagram Bio Fonts to the symbol library; removed duplicate Discord examples and stray CSS markers without changing canonical URLs.
 - Refined the homepage hero and generator presentation with responsive style samples, balanced mobile feature chips, and preserved light/dark themes.
-- Redesigned the homepage Text Tools directory with inline specimen icons, responsive cards, and the shared FontVerse theme while preserving its link and text content.
+- Redesigned the homepage Text Tools directory with inline specimen icons, responsive cards, and the shared FancyFonty theme while preserving its link and text content.
 - Added page-specific Open Graph and Twitter cards across the sitemap, refined nine titles and three descriptions, and corrected the homepage footer heading outline.

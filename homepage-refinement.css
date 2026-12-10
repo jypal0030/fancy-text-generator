@@ -1,4 +1,4 @@
-/* Responsive typographic hero and generator refinements for the FontVerse homepage. */
+/* Responsive typographic hero and generator refinements for the FancyFonty homepage. */
 @media (min-width: 900px) {
   #ffg-root .ffg-hero {
     display: grid;
@@ -181,7 +181,7 @@
   }
 }
 
-/* Homepage tools directory: FontVerse surfaces, inline specimens, responsive cards. */
+/* Homepage tools directory: FancyFonty surfaces, inline specimens, responsive cards. */
 #ffg-root #text-tools.fv-tools-directory {
   --tool-surface: var(--bg2);
   --tool-tile: var(--card);
