@@ -27,6 +27,44 @@
   <link rel="stylesheet" href="../text-tools.css">
   <link rel="stylesheet" href="../symbols/symbols.css">
   <script src="../utility-tools.js?v=symbol-picker-1" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the infinity symbol?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The infinity symbol (∞) is a mathematical sign meaning 'without limit'. It was introduced by John Wallis in 1655 and is now also used to express forever, eternity and endless love in design and messages." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I type the infinity symbol on a keyboard?",
+        "acceptedAnswer": { "@type": "Answer", "text": "On Windows, hold Alt and type 236 on the numeric keypad. On Mac, press Option+5. On Linux, press Ctrl+Shift+U, type 221E and press Enter. On phones, copy the symbol from a symbol library page." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the Alt code for infinity?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The Windows Alt code for the infinity symbol is Alt+236 — hold Alt, type 236 on the numeric keypad with Num Lock enabled, then release." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you write infinity in LaTeX?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Use the \\infty command in math mode, for example $x \\to \\infty$. Outside LaTeX, paste the ∞ character directly." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between ∞ and ♾️?",
+        "acceptedAnswer": { "@type": "Answer", "text": "∞ (U+221E) is a plain text symbol that matches your font colour. ♾️ (U+267E with a variation selector) is the emoji version, which apps may render in colour. Use ∞ in maths and plain text, ♾️ in casual messages and bios." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does ∞ show as a box (□) on some devices?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The displaying font lacks the U+221E glyph. This is rare for ∞, but decorative variants like ⧜ and ⧝ need newer system fonts — test before posting, or use the standard ∞." }
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="fv-tool symbol-page">
   <header class="fv-tool-header">
@@ -77,6 +115,81 @@
 
       <h2>Infinity Symbol on iPhone and Android</h2>
       <p>Mobile keyboards have no infinity key. The fastest way is to copy ∞ from this page and paste it into your app. On iPhone you can also create a Text Replacement: Settings → General → Keyboard → Text Replacement, phrase "∞", shortcut "inf" — then typing "inf" suggests ∞.</p>
+    </section>
+    <section class="fv-guide">
+      <h2>The Infinity Symbol in LaTeX</h2>
+      <p>In LaTeX, the infinity symbol is produced with the <code>\infty</code> command inside math mode. Write <code>$x \to \infty$</code> to render "x → ∞" or <code>$[0, \infty)$</code> for the half-open interval.</p>
+
+      <table>
+        <tr><th>You write</th><th>You get</th></tr>
+        <tr><td><code>\infty</code></td><td>∞</td></tr>
+        <tr><td><code>$x \to \infty$</code></td><td>x → ∞</td></tr>
+        <tr><td><code>$[0, \infty)$</code></td><td>[0, ∞)</td></tr>
+        <tr><td><code>$\lim_{x \to \infty}$</code></td><td>lim x→∞</td></tr>
+        <tr><td><code>$-\infty$</code></td><td>−∞</td></tr>
+      </table>
+
+      <p><code>\infty</code> works only in math mode (between <code>$...$</code>, <code>\[...\]</code>, or equation environments). In plain text — a chat, bio or document outside LaTeX — paste the ∞ character directly instead of the command.</p>
+    </section>
+
+    <section class="fv-guide">
+      <h2>What Does the Infinity Symbol Mean?</h2>
+      <p><strong>The infinity symbol ∞ means "without limit" or "forever."</strong> In mathematics it describes quantities with no bound — an endless sequence, an unbounded interval, or a limit that grows without stopping. Outside maths it stands for eternal love, endless possibility and continuity, which is why ∞ and ♾️ appear in tattoos, jewellery, bios and couple captions.</p>
+
+      <h3>A Symbol Invented in 1655</h3>
+      <p>English mathematician <strong>John Wallis</strong> introduced the ∞ symbol in 1655 in his work <em>De Sectionibus Conicis</em>. He likely adapted it from the Roman numeral for 1,000 (ƆƆ, sometimes written as a closed loop), which was used loosely to mean "countless".</p>
+
+      <p>The looping shape also recalls the <strong>ouroboros</strong> — the ancient image of a snake eating its own tail, a symbol of endless cycles found in Egyptian and Greek tradition. Wallis never explained his choice, so the ouroboros link remains a popular theory rather than a documented fact.</p>
+
+      <table>
+        <tr><th>Context</th><th>Meaning of ∞</th></tr>
+        <tr><td>Mathematics</td><td>A quantity larger than any real number; unbounded limits</td></tr>
+        <tr><td>Physics</td><td>Unbounded distance, singularity limits, ideal cases</td></tr>
+        <tr><td>Design & jewellery</td><td>Eternal love, lifelong bonds, friendship</td></tr>
+        <tr><td>Tattoos & bios</td><td>"Forever", limitless mindset, remembrance</td></tr>
+        <tr><td>Technology</td><td>Unlimited storage/plan claims; the lemniscate curve in fractual/geometric design</td></tr>
+      </table>
+    </section>
+
+    <section class="fv-guide">
+      <h2>Infinity Symbol — Technical Details</h2>
+      <table>
+        <tr><th>Property</th><th>Value</th></tr>
+        <tr><td>Unicode name</td><td>INFINITY</td></tr>
+        <tr><td>Unicode code point</td><td>U+221E</td></tr>
+        <tr><td>HTML entity (named)</td><td>&amp;infin;</td></tr>
+        <tr><td>HTML entity (numeric)</td><td>&amp;#8734;</td></tr>
+        <tr><td>CSS escape</td><td>\221E</td></tr>
+        <tr><td>JavaScript escape</td><td>\u221E</td></tr>
+        <tr><td>LaTeX command</td><td>\infty</td></tr>
+        <tr><td>Windows Alt code</td><td>Alt+236</td></tr>
+        <tr><td>Mac shortcut</td><td>Option+5</td></tr>
+        <tr><td>Emoji variant</td><td>♾️ U+267E U+FE0F (INFINITY, emoji presentation)</td></tr>
+      </table>
+
+      <p>The emoji variant ♾️ (added in Unicode 11.0, 2018) is a separate character — U+267E with an emoji presentation selector. It renders coloured on most phones, while ∞ stays monochrome and matches your text style.</p>
+    </section>
+
+    <section class="fv-guide">
+      <h2>Infinity Symbol FAQ</h2>
+
+      <h3>What is the infinity symbol?</h3>
+      <p>The infinity symbol (∞) is a mathematical sign meaning "without limit". It was introduced by John Wallis in 1655 and is now also used to express forever, eternity and endless love in design and messages.</p>
+
+      <h3>How do I type the infinity symbol on a keyboard?</h3>
+      <p>On Windows, hold Alt and type 236 on the numeric keypad. On Mac, press Option+5. On Linux, press Ctrl+Shift+U, type 221E and press Enter. On phones, copy the symbol from this page.</p>
+
+      <h3>What is the Alt code for infinity?</h3>
+      <p>The Windows Alt code for the infinity symbol is Alt+236 — hold Alt, type 236 on the numeric keypad with Num Lock enabled, then release.</p>
+
+      <h3>How do you write infinity in LaTeX?</h3>
+      <p>Use the <code>\infty</code> command in math mode, for example <code>$x \to \infty$</code>. Outside LaTeX, paste the ∞ character directly.</p>
+
+      <h3>What is the difference between ∞ and ♾️?</h3>
+      <p>∞ (U+221E) is a plain text symbol that matches your font colour. ♾️ (U+267E + variation selector) is the emoji version, which apps may render in colour. Use ∞ in maths and plain text, ♾️ in casual messages and bios.</p>
+
+      <h3>Why does ∞ show as a box (□) on some devices?</h3>
+      <p>The displaying font lacks the U+221E glyph. This is rare for ∞, but decorative variants like ⧜ and ⧝ need newer system fonts — test before posting, or stick to the standard ∞.</p>
     </section>
     <nav class="fv-tool-directory" aria-label="Related symbol collections">
       <ul>
