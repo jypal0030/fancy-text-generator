@@ -39,6 +39,8 @@ The static page does not require runtime environment variables. The optional Git
 
 ## Decisions
 
+The homepage keeps its existing WebSite JSON-LD and declares FancyFonty as a separate Organization schema.
+
 The results grid retains a 290px minimum per column when space permits and allows a narrower single column on small screens.
 
 On phones and tablets, the homepage keeps a compact standalone Type Studio card, with the navbar link only inside the toggle menu. Type Studio pages inherit the homepage theme using browser storage, or the device preference if no homepage theme has been saved.
@@ -98,3 +100,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Refined the homepage hero and generator presentation with responsive style samples, balanced mobile feature chips, and preserved light/dark themes.
 - Redesigned the homepage Text Tools directory with inline specimen icons, responsive cards, and the shared FancyFonty theme while preserving its link and text content.
 - Added page-specific Open Graph and Twitter cards across the sitemap, refined nine titles and three descriptions, and corrected the homepage footer heading outline.
+- Added the homepage Organization JSON-LD schema and retained its existing WebSite schema without duplication.
