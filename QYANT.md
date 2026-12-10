@@ -97,3 +97,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Added contextual links from Cute Fancy Text, Kaomoji, and Instagram Bio Fonts to the symbol library; removed duplicate Discord examples and stray CSS markers without changing canonical URLs.
 - Refined the homepage hero and generator presentation with responsive style samples, balanced mobile feature chips, and preserved light/dark themes.
 - Redesigned the homepage Text Tools directory with inline specimen icons, responsive cards, and the shared FontVerse theme while preserving its link and text content.
+- Added page-specific Open Graph and Twitter cards across the sitemap, refined nine titles and three descriptions, and corrected the homepage footer heading outline.
