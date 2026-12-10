@@ -1,0 +1,460 @@
+/* Responsive typographic hero and generator refinements for the FontVerse homepage. */
+@media (min-width: 900px) {
+  #ffg-root .ffg-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, .9fr);
+    grid-template-areas: "title preview" "copy preview" "studio preview" "stats preview";
+    align-items: center;
+    gap: .8rem clamp(2rem, 4vw, 3.25rem);
+    padding: clamp(3.5rem, 7vw, 5.5rem) 2rem 2.5rem;
+    text-align: left;
+  }
+
+  #ffg-root .ffg-hero h1 {
+    grid-area: title;
+    max-width: 12ch;
+    margin: 0;
+    font-size: clamp(2.7rem, 5vw, 4.2rem);
+    line-height: 1.03;
+    letter-spacing: -.055em;
+    text-wrap: balance;
+  }
+
+  #ffg-root .ffg-hero .ffg-h1sub {
+    margin-top: .75rem;
+    font-size: .31em;
+  }
+
+  #ffg-root .ffg-hero .ffg-sub {
+    grid-area: copy;
+    max-width: 50ch;
+    margin: 0;
+  }
+
+  #ffg-root .ffg-hero .ffg-studio-feature {
+    grid-area: studio;
+    width: min(100%, 38rem);
+    margin: .35rem 0;
+  }
+
+  #ffg-root .ffg-hero .ffg-chips {
+    grid-area: stats;
+    justify-content: flex-start;
+    margin: .25rem 0 0;
+  }
+
+  #ffg-root .ffg-hero .ffg-preview {
+    grid-area: preview;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: center;
+    gap: .8rem;
+    width: 100%;
+    margin: 0;
+    padding: clamp(1rem, 2.4vw, 1.5rem);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    background: var(--bg2);
+    box-shadow: var(--shadow);
+  }
+}
+
+@media (min-width: 720px) and (max-width: 899px) {
+  #ffg-root .ffg-hero {
+    padding: 3rem 1.5rem 1.5rem;
+  }
+
+  #ffg-root .ffg-hero .ffg-preview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 42rem;
+    margin: 1.25rem auto 0;
+  }
+}
+
+#ffg-root .ffg-hero .ffg-pv {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 5.5rem;
+  padding: .75rem;
+  border-radius: 14px;
+  background: var(--card);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+#ffg-root .ffg-hero .ffg-pv:hover {
+  transform: translateY(-2px);
+}
+
+#ffg-root #generator.ffg-section {
+  padding-top: clamp(1rem, 3vw, 2rem);
+}
+
+#ffg-root #generator .ffg-tool {
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 24px;
+}
+
+@media (max-width: 719px) {
+  #ffg-root .ffg-hero {
+    display: grid;
+    gap: .75rem;
+    padding: clamp(1.5rem, 7vw, 2.5rem) 16px 1rem;
+    text-align: center;
+  }
+
+  #ffg-root .ffg-hero h1 {
+    max-width: 16ch;
+    margin: 0 auto;
+    font-size: clamp(1.9rem, 8vw, 2.75rem);
+    line-height: 1.08;
+    letter-spacing: -.045em;
+    text-wrap: balance;
+  }
+
+  #ffg-root .ffg-hero .ffg-h1sub {
+    margin-top: .45rem;
+    font-size: .4em;
+  }
+
+  #ffg-root .ffg-hero .ffg-sub {
+    max-width: 38ch;
+    margin: 0 auto;
+  }
+
+  #ffg-root .ffg-hero .ffg-studio-feature {
+    margin: .25rem auto;
+  }
+
+  #ffg-root .ffg-hero .ffg-chips {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: min(100%, 26rem);
+    margin: 0 auto;
+    gap: .5rem;
+  }
+
+  #ffg-root .ffg-hero .ffg-chipstat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    min-width: 0;
+    min-height: 44px;
+    padding: .45rem .6rem;
+    text-align: center;
+    line-height: 1.35;
+  }
+
+  #ffg-root .ffg-chipstat b {
+    margin-inline-end: .25rem;
+  }
+
+  #ffg-root .ffg-hero .ffg-preview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .55rem;
+    margin: .15rem auto 0;
+  }
+
+  #ffg-root .ffg-hero .ffg-pv {
+    min-height: 4.25rem;
+    padding: .6rem .4rem;
+    font-size: clamp(1rem, 4vw, 1.25rem);
+  }
+
+  #ffg-root #generator .ffg-tool {
+    border-radius: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #ffg-root .ffg-hero .ffg-pv {
+    transition: none;
+  }
+
+  #ffg-root .ffg-hero .ffg-pv:hover {
+    transform: none;
+  }
+}
+
+/* Homepage tools directory: FontVerse surfaces, inline specimens, responsive cards. */
+#ffg-root #text-tools.fv-tools-directory {
+  --tool-surface: var(--bg2);
+  --tool-tile: var(--card);
+  --tool-ink: var(--text);
+  --tool-muted: var(--muted);
+  --tool-line: var(--border);
+  --tool-accent: var(--acc1);
+  box-sizing: border-box;
+  width: min(calc(100% - 2rem), 1120px);
+  min-width: 0;
+  margin: clamp(2rem, 4vw, 3rem) auto;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  border: 1px solid var(--tool-line);
+  border-radius: 24px;
+  background: var(--tool-surface);
+  color: var(--tool-ink);
+  box-shadow: var(--shadow);
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-directory-intro {
+  margin: 0 0 1.35rem;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-directory-kicker {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  margin: 0 0 .65rem;
+  padding: .25rem .65rem;
+  border: 1px solid var(--tool-line);
+  border-radius: 999px;
+  background: var(--tool-tile);
+  color: var(--tool-accent);
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-directory-intro h2 {
+  max-width: 32ch;
+  margin: 0 0 .55rem;
+  color: var(--tool-ink);
+  font-size: clamp(1.6rem, 3vw, 2.35rem);
+  line-height: 1.14;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-directory-intro > p:last-child {
+  max-width: 60ch;
+  margin: 0;
+  color: var(--tool-muted);
+  font-size: .95rem;
+  line-height: 1.55;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-current {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: 0 0 1rem;
+  padding: .4rem .65rem;
+  border: 1px solid var(--tool-line);
+  border-radius: 10px;
+  background: var(--tool-tile);
+  color: var(--tool-ink);
+  font-size: .85rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-current span {
+  padding: .15rem .4rem;
+  border: 1px solid var(--tool-line);
+  border-radius: 999px;
+  background: var(--tool-surface);
+  color: var(--tool-accent);
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: .3rem;
+  min-width: 0;
+  min-height: 7rem;
+  padding: 1rem;
+  border: 1px solid var(--tool-line);
+  border-radius: 16px;
+  background: var(--tool-tile);
+  box-shadow: none;
+  transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"])::before {
+  content: none;
+  display: none;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"])::after {
+  content: none;
+  display: none;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) > a[href] {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .7rem;
+  min-width: 0;
+  min-height: 2.5rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--tool-ink);
+  font-size: .95rem;
+  font-weight: 750;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  transition: color .18s ease;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) > a[href]::before {
+  content: var(--index-glyph, "Aa") / "";
+  display: grid;
+  place-items: center;
+  flex: 0 0 2.5rem;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  margin: 0;
+  border: 1px solid var(--tool-line);
+  border-radius: .75rem;
+  background: var(--tool-surface);
+  color: var(--tool-accent);
+  font: 700 1.05rem/1 Georgia, serif;
+  letter-spacing: -.04em;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) > a[href]::after {
+  content: "→" / "";
+  position: static;
+  inset: auto;
+  flex: none;
+  width: auto;
+  height: auto;
+  margin-inline-start: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--tool-accent);
+  font: 700 1rem/1 system-ui, sans-serif;
+  opacity: 1;
+  pointer-events: none;
+  transform: none;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) > p {
+  min-width: 0;
+  margin: 0;
+  padding-inline-start: 3.2rem;
+  color: var(--tool-muted);
+  font-size: .84rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+#ffg-root #text-tools.fv-tools-directory :is(a, .fv-home-tool-current):focus-visible {
+  outline: 3px solid var(--tool-accent);
+  outline-offset: 3px;
+}
+
+#ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]):focus-within {
+  border-color: var(--tool-accent);
+  box-shadow: 0 0 0 3px var(--tool-line);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]):hover {
+    border-color: var(--tool-accent);
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+  }
+
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) > a[href]:hover {
+    color: var(--tool-accent);
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+}
+
+@media (max-width: 60rem) {
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 40rem) {
+  #ffg-root #text-tools.fv-tools-directory {
+    width: calc(100% - 1.25rem);
+    margin-block: 1.5rem;
+    padding: 1rem;
+    border-radius: 18px;
+  }
+
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .6rem;
+  }
+
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) {
+    min-height: 0;
+    padding: .85rem;
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 20rem) {
+  #ffg-root #text-tools.fv-tools-directory {
+    width: calc(100% - 1rem);
+    padding: .75rem;
+  }
+
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) {
+    gap: .25rem;
+    padding: .75rem;
+  }
+
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) > a[href] {
+    gap: .55rem;
+    font-size: .9rem;
+  }
+
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) > a[href]::before {
+    flex-basis: 2.25rem;
+    inline-size: 2.25rem;
+    block-size: 2.25rem;
+    font-size: .95rem;
+  }
+
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) > p {
+    padding-inline-start: 2.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]),
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]) > a[href] {
+    transition: none;
+  }
+
+  #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid > :is(li, [role="listitem"]):hover {
+    transform: none;
+  }
+}

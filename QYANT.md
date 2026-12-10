@@ -49,7 +49,8 @@ Canonical URLs use `https://fancyfonty.com/`, matching the sitemap. The homepage
 
 All 12 tool pages list the same 12 tools in static HTML, with descriptions and an `aria-current="page"` link for the current tool. The homepage lists the same 12 tool destinations separately from its own current-page label.
 
-The homepage Explore text tools section uses a minimal sage palette, thin borders, and compact cards with inline glyphs and titles in both themes.
+The homepage Explore text tools section uses the FontVerse violet palette in both themes, with decorative specimen glyphs beside each tool title and descriptions below.
+The homepage hero pairs a typographic layout with interactive style samples on desktop and a compact centered layout on small screens.
 
 ## Change log
 
@@ -94,3 +95,5 @@ The homepage Explore text tools section uses a minimal sage palette, thin border
 - Updated the Flower Symbols search metadata and added copyable Instagram, Discord, and WhatsApp examples and a visible FAQ at the existing URL.
 - Added a scoped minimal homepage directory stylesheet with compact icon-and-title rows.
 - Added contextual links from Cute Fancy Text, Kaomoji, and Instagram Bio Fonts to the symbol library; removed duplicate Discord examples and stray CSS markers without changing canonical URLs.
+- Refined the homepage hero and generator presentation with responsive style samples, balanced mobile feature chips, and preserved light/dark themes.
+- Redesigned the homepage Text Tools directory with inline specimen icons, responsive cards, and the shared FontVerse theme while preserving its link and text content.
