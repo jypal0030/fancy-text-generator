@@ -63,8 +63,14 @@
   background: var(--fv-accent);
   color: #fff;
 }
+.symbol-page .fv-guide h3 { margin: 1.2rem 0 .4rem; }
+.symbol-page .fv-guide table { width: 100%; margin: .75rem 0; border-collapse: collapse; table-layout: fixed; text-align: left; }
+.symbol-page .fv-guide th, .symbol-page .fv-guide td { padding: .5rem .4rem; border-bottom: 1px solid var(--fv-border); vertical-align: top; overflow-wrap: anywhere; }
+.symbol-page .fv-guide th { background: var(--fv-panel); color: var(--fv-ink); font-size: .875rem; }
+.symbol-page .fv-guide td { color: var(--fv-muted); }
 .symbol-category { display: block; margin-block: 0 .45rem; font: 1.6rem/1.2 system-ui, sans-serif; }
 .symbol-page .fv-tool-directory { margin-top: 1.75rem; border-top: 0; padding-top: 0; }
+.symbol-page .fv-lead { overflow-wrap: anywhere; }
 .symbol-page .fv-tool-directory a[aria-current="page"]::after { background: var(--symbol-wash); }
 
 .symbol-jumps {
