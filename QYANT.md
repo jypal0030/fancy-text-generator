@@ -108,3 +108,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Expanded the transparent text generator page with creation steps, PNG use cases and tips, FAQs, and WebApplication/FAQPage structured data.
 - Expanded the Cross Symbols page with keyboard and Alt-code guidance, Unicode details, and three FAQ/schema entries.
 - Expanded the Discord Symbols page with Discord field rules, symbol examples, compatibility guidance, FAQs, and FAQPage/BreadcrumbList structured data.
+- Versioned shared symbol-page styles to refresh cached responsive table and long-text wrapping rules.
