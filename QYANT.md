@@ -33,7 +33,8 @@ Style definitions are bundled in the browser script. Favorites are stored on the
 - `/type-studio/fancy-letters/` — five copyable Unicode styles for each uppercase letter A–Z.
 - `/symbols/` — copyable Unicode symbol hub with themed grids, combo guides, Alt codes, compatibility tips, Unicode details, FAQs, and links to the symbol collections.
 - `/flower-symbols/` — copyable flower ornaments and emoji with ready-made combos, keyboard guidance, Unicode details, troubleshooting, FAQs, and related collection links.
-- `/cross-symbols/`, `/maths-symbols/`, and `/discord-symbols/` — static copyable symbol collections linked from the hub and listed in the sitemap.
+- `/maths-symbols/` — copyable maths notation with subject-based guides, Alt-code and document instructions, expressions, Unicode details, troubleshooting, FAQs, and related symbol links.
+- `/cross-symbols/` and `/discord-symbols/` — static copyable symbol collections linked from the hub and listed in the sitemap.
 - `robots.txt`, `sitemap.xml`, and `og-image.svg` are static crawl and sharing assets.
 
 ## Environment
@@ -112,3 +113,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Versioned shared symbol-page styles to refresh cached responsive table and long-text wrapping rules.
 - Expanded the Cool Symbols hub with copyable themed grids, guides, combos, troubleshooting, FAQs and schema; fixed the homepage title and diversified child-page links.
 - Expanded Flower Symbols with copyable florettes, emoji, bio combos, keyboard and Unicode guides, troubleshooting, eight FAQs with schema, and freshness content.
+- Expanded Maths Symbols with copyable topic groups, student-focused guides, Alt-code and document instructions, ready-made expressions, Unicode details, troubleshooting, and an eight-question FAQ schema.
