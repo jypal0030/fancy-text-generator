@@ -64,18 +64,15 @@
   text-decoration: none;
 }
 
-#ffg-root .fv-nav-mark {
+#ffg-root .fv-brand-logo {
   box-sizing: border-box;
-  display: grid;
+  display: block;
   flex: 0 0 44px;
   width: 44px;
   height: 44px;
-  place-items: center;
-  border: 1px solid var(--nav-rule);
   border-radius: .65rem;
-  background: var(--nav-violet-bg);
-  color: var(--nav-violet);
-  transition: transform var(--nav-ease), border-color var(--nav-ease);
+  object-fit: contain;
+  transition: transform var(--nav-ease);
 }
 
 #ffg-root .fv-nav-wordmark {
@@ -237,9 +234,8 @@
 #ffg-root .fv-top[data-menu-open] .fv-nav-close-icon { display: block; }
 
 @media (hover: hover) {
-  #ffg-root .fv-nav-brand:hover .fv-nav-mark {
+  #ffg-root .fv-nav-brand:hover .fv-brand-logo {
     transform: translateY(-2px);
-    border-color: var(--nav-violet);
   }
 
   #ffg-root .fv-top :is(.fv-nav-item:not(.fv-nav-studio), .fv-nav-toggle, .fv-nav-theme):hover {
@@ -352,6 +348,6 @@
     transition: none !important;
   }
 
-  #ffg-root .fv-top .fv-nav-brand:hover .fv-nav-mark,
+  #ffg-root .fv-top .fv-nav-brand:hover .fv-brand-logo,
   #ffg-root .fv-top .fv-nav-studio:hover .fv-nav-arrow { transform: none; }
 }

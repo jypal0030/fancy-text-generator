@@ -18,6 +18,7 @@ Style definitions are bundled in the browser script. Favorites are stored on the
 
 - `/` — generator and reference content, including a featured Type Studio link in the intro, the `#generator` section and the `#text-tools` directory immediately after it.
 - `/about/` — About page covering tools, privacy, accessibility standards, and contact details.
+- `/logo.png` — user-provided FancyFonty logo used as the site favicon, navigation logo, and Open Graph image.
 - `/bubble-text-generator/` — outlined and filled Unicode bubble letters.
 - `/cursive-text-generator/` — regular and bold Unicode script previews.
 - `/instagram-bio-fonts/` — bold, italic and fullwidth previews with editable bio examples.
@@ -103,3 +104,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Added page-specific Open Graph and Twitter cards across the sitemap, refined nine titles and three descriptions, and corrected the homepage footer heading outline.
 - Added the homepage Organization JSON-LD schema and retained its existing WebSite schema without duplication.
 - Added the About page, listed its canonical URL in the sitemap, and linked it from every page footer.
+- Added the FancyFonty logo to all page headers, PNG favicons, Open Graph metadata, and the homepage Organization schema.

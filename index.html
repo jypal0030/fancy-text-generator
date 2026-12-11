@@ -192,17 +192,16 @@
 <meta property="og:title" content="Fancy Text Generator ? Stylish Unicode Fonts | FancyFonty">
 <meta property="og:description" content="Use FancyFonty to preview and copy stylish Unicode text, from cursive and bubble letters to bold styles for bios, captions, and messages.">
 <meta property="og:url" content="https://fancyfonty.com/">
-<meta property="og:image" content="https://fancyfonty.com/og-image.svg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://fancyfonty.com/logo.png">
+<meta property="og:image:width" content="768">
+<meta property="og:image:height" content="768">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fancy Text Generator ? Stylish Unicode Fonts | FancyFonty">
 <meta name="twitter:description" content="Use FancyFonty to preview and copy stylish Unicode text, from cursive and bubble letters to bold styles for bios, captions, and messages.">
 <meta name="twitter:image" content="https://fancyfonty.com/og-image.svg">
-
-<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="%238b5cf6"/><stop offset=".5" stop-color="%23d946ef"/><stop offset="1" stop-color="%2322d3ee"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(%23g)"/><text x="32" y="45" font-size="36" font-family="system-ui,sans-serif" font-weight="800" text-anchor="middle" fill="white">F</text></svg>'>
+  <link rel="icon" type="image/png" href="/logo.png">
 
 <!-- Structured data -->
 <script type="application/ld+json">
@@ -523,13 +522,13 @@ html body #ffg-root [data-ffg-results-grid]{
   body{margin:0;background:#0a0a12;}
 </style>
 <link rel="stylesheet" href="./homepage-refinement.css?v=1">
-<!-- TODO: add logo URL and social profile URLs to Organization schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "FancyFonty",
-  "url": "https://fancyfonty.com/"
+  "url": "https://fancyfonty.com/",
+  "logo": "https://fancyfonty.com/logo.png"
 }
 </script>
 
@@ -547,7 +546,8 @@ html body #ffg-root [data-ffg-results-grid]{
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "FancyFonty",
-  "url": "https://fancyfonty.com/"
+  "url": "https://fancyfonty.com/",
+  "logo": "https://fancyfonty.com/logo.png"
 }
 </script>
 </head>
@@ -562,12 +562,7 @@ html body #ffg-root [data-ffg-results-grid]{
   <header class="fv-top">
     <div class="fv-nav-shell">
       <a class="fv-nav-brand" href="#top" aria-label="FancyFonty home">
-        <span class="fv-nav-mark" aria-hidden="true">
-          <svg width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-            <path d="M3 24 10 7l7 17M6 18h8M2 24h5m7 0h4m2.5 3h9"/>
-            <path d="M27.5 24v-7.2c0-3.6-5.5-3.6-6.4-.8m6.4 3.3c-3.8-1.2-6.7.6-6.7 2.6 0 2.7 4.6 3.3 6.7.4"/>
-          </svg>
-        </span>
+        <img class="fv-brand-logo" src="/logo.png" alt="FancyFonty logo" width="40" height="40">
         <span class="fv-nav-wordmark">
           FancyFonty
           <small>Unicode type tools</small>
