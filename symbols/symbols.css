@@ -68,6 +68,23 @@
 .symbol-page .fv-guide th, .symbol-page .fv-guide td { padding: .5rem .4rem; border-bottom: 1px solid var(--fv-border); vertical-align: top; overflow-wrap: anywhere; }
 .symbol-page .fv-guide th { background: var(--fv-panel); color: var(--fv-ink); font-size: .875rem; }
 .symbol-page .fv-guide td { color: var(--fv-muted); }
+.symbol-page .fv-guide td .symbol-glyph { display: inline-block; font-size: 1.2rem; vertical-align: middle; }
+.symbol-page .fv-guide [data-symbol-copy] {
+  min-height: 2.5rem;
+  margin: .2rem 0;
+  padding: .35rem .5rem;
+  border: 1px solid var(--fv-border);
+  border-radius: .55rem;
+  background: var(--fv-panel);
+  color: var(--fv-accent);
+  font: inherit;
+  font-size: .8rem;
+  cursor: pointer;
+}
+.symbol-page .fv-guide [data-symbol-copy]:not(:disabled):is(:hover, :focus-visible, [data-copied]) {
+  background: var(--fv-accent);
+  color: #fff;
+}
 .symbol-category { display: block; margin-block: 0 .45rem; font: 1.6rem/1.2 system-ui, sans-serif; }
 .symbol-page .fv-tool-directory { margin-top: 1.75rem; border-top: 0; padding-top: 0; }
 .symbol-page .fv-lead { overflow-wrap: anywhere; }
@@ -93,6 +110,26 @@
 }
 .symbol-jumps a:first-child { background: var(--fv-accent); color: #fff; }
 .symbol-jumps a:is(:hover, :focus-visible) { text-decoration: underline; }
+.symbol-jumps.toc {
+  display: block;
+  margin: .5rem 0 1.25rem;
+  padding: .85rem;
+  border: 1px solid var(--fv-border);
+  border-radius: .85rem;
+  background: var(--symbol-wash);
+}
+.symbol-jumps.toc h2 { margin: 0 0 .55rem; font-size: 1.1rem; }
+.symbol-jumps.toc ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.symbol-jumps.toc li { min-width: 0; }
+.symbol-jumps.toc a { min-height: 40px; padding: .3rem .6rem; font-size: .85rem; overflow-wrap: anywhere; }
+.symbol-jumps.toc a:first-child { background: var(--fv-panel); color: var(--fv-accent); }
 
 /* Collection cards: a glyph specimen, a description and a clear navigation action. */
 .symbol-collections ul {

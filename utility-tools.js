@@ -135,7 +135,7 @@ function init() {
     };
 
     for (const button of symbols.querySelectorAll('[data-symbol-copy]')) {
-      const tile = button.closest('li');
+      const tile = button.closest('li, tr');
       const glyph = tile.querySelector('.symbol-glyph');
       const name = tile.querySelector('.symbol-name').textContent;
       button.disabled = false;

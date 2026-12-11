@@ -31,7 +31,7 @@ Style definitions are bundled in the browser script. Favorites are stored on the
 - `/type-studio/` — separate typography workspace with a live system Font Tester, linked from the homepage header, intro and Text Tools directory.
 - `/type-studio/transparent-text-generator/` — browser-rendered transparent PNG export with font, size, colour and padding controls, plus usage guidance and FAQs.
 - `/type-studio/fancy-letters/` — five copyable Unicode styles for each uppercase letter A–Z.
-- `/symbols/` — copyable Unicode symbol hub, linked from the homepage Text Tools directory.
+- `/symbols/` — copyable Unicode symbol hub with themed grids, combo guides, Alt codes, compatibility tips, Unicode details, FAQs, and links to the symbol collections.
 - `/cross-symbols/`, `/flower-symbols/`, `/maths-symbols/`, and `/discord-symbols/` — static copyable symbol collections linked from the hub and listed in the sitemap.
 - `robots.txt`, `sitemap.xml`, and `og-image.svg` are static crawl and sharing assets.
 
@@ -109,3 +109,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Expanded the Cross Symbols page with keyboard and Alt-code guidance, Unicode details, and three FAQ/schema entries.
 - Expanded the Discord Symbols page with Discord field rules, symbol examples, compatibility guidance, FAQs, and FAQPage/BreadcrumbList structured data.
 - Versioned shared symbol-page styles to refresh cached responsive table and long-text wrapping rules.
+- Expanded the Cool Symbols hub with copyable themed grids, guides, combos, troubleshooting, FAQs and schema; fixed the homepage title and diversified child-page links.
