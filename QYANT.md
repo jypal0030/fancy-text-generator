@@ -29,7 +29,7 @@ Style definitions are bundled in the browser script. Favorites are stored on the
 - `/gothic-font-generator/` — five live previews with copy controls: regular and bold Fraktur plus three decorative frames.
 - `/bold-font-generator/` — five live previews with copy controls: bold serif and sans serif, italic variants of both, and underlined bold sans serif.
 - `/type-studio/` — separate typography workspace with a live system Font Tester, linked from the homepage header, intro and Text Tools directory.
-- `/type-studio/transparent-text-generator/` — browser-rendered transparent PNG export with font, size, colour and padding controls.
+- `/type-studio/transparent-text-generator/` — browser-rendered transparent PNG export with font, size, colour and padding controls, plus usage guidance and FAQs.
 - `/type-studio/fancy-letters/` — five copyable Unicode styles for each uppercase letter A–Z.
 - `/symbols/` — copyable Unicode symbol hub, linked from the homepage Text Tools directory.
 - `/flower-symbols/`, `/maths-symbols/`, and `/discord-symbols/` — static copyable symbol collections linked from the hub and listed in the sitemap.
@@ -105,3 +105,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Added the homepage Organization JSON-LD schema and retained its existing WebSite schema without duplication.
 - Added the About page, listed its canonical URL in the sitemap, and linked it from every page footer.
 - Added the FancyFonty logo to all page headers, PNG favicons, Open Graph metadata, and the homepage Organization schema.
+- Expanded the transparent text generator page with creation steps, PNG use cases and tips, FAQs, and WebApplication/FAQPage structured data.
