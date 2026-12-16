@@ -21,7 +21,7 @@ Style definitions are bundled in the browser script. Favorites are stored on the
 - `/logo.png` — user-provided FancyFonty logo used as the site favicon, navigation logo, and Open Graph image.
 - `/bubble-text-generator/` — outlined and filled Unicode bubble letters.
 - `/cursive-text-generator/` — regular and bold Unicode script previews, with a cursive generator vs cursive font comparison and a static cursive letters A–Z table.
-- `/instagram-bio-fonts/` — bold, italic and fullwidth previews with editable bio examples.
+- `/instagram-bio-fonts/` — Instagram font generator with bold, italic and fullwidth previews, editable bio examples, an Instagram bio fonts guide and an IG fonts style table.
 - `/brackets-boxed-text-generator/` — live previews and copy controls for decorative brackets and outlined or filled square letters.
 - `/case-converter/` — nine live case previews with individual copy buttons, plus a dropdown for extra conversions and text cleanup; uses `utility-tools.js`.
 - `/cute-fancy-text/` — live previews and copy controls for hearts, stars, bows and floral cursive.
@@ -60,6 +60,8 @@ Footer navigation renders each related-tool label as one complete anchor, follow
 Every page keeps `og:title` and `twitter:title` byte-identical to its `<title>`, and titles stay within 60 rendered characters so the SERP does not truncate them. `sitemap.xml` carries a `lastmod` date for every URL.
 
 Each tool page owns one primary query in its title, H1 and lead. The `/cursive-text-generator/` URL targets "cursive generator" while keeping "cursive text generator" and "cursive letters" in the lead, and supports the query with a static cursive letters A–Z table and a generator-vs-font comparison. Guide tables on tool pages share the `.fv-guide table` styles in `text-tools.css`.
+
+`/instagram-bio-fonts/` targets "instagram font" and "IG fonts" on the same URL instead of splitting them into a new page; its title, H1 and lead use the generator phrasing while the "Instagram bio fonts" section retains the existing query.
 
 The homepage Explore text tools section uses the FancyFonty violet palette in both themes, with decorative specimen glyphs beside each tool title and descriptions below.
 The homepage hero pairs a typographic layout with interactive style samples on desktop and a compact centered layout on small screens.
@@ -123,3 +125,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Fixed invalid nested anchors in 11 page footers where the About link had been injected inside a related-tool link, restoring truncated labels such as "Gothic Font Generator" and rendering About as a separate sibling link.
 - Repaired 21 mis-encoded title strings across seven pages, shortened three overlong titles, added the missing space in the homepage H1, removed the duplicate WebSite and Organization JSON-LD blocks, and added a `lastmod` date to every sitemap URL.
 - Retargeted `/cursive-text-generator/` toward "cursive generator" with a new title, H1, lead, a generator-vs-font comparison and a static cursive letters A–Z table, and added shared guide-table styles to `text-tools.css`.
+- Retargeted `/instagram-bio-fonts/` toward "instagram font" and "IG fonts" with a new title, H1, lead, an Instagram bio fonts section, an IG fonts style table and contextual links to the cursive, bold and cute text tools.
