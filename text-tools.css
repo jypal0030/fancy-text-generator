@@ -161,6 +161,9 @@
   --fv-accent: #633c96;
   --fv-border: #d9cde6;
   --fv-panel: #fff;
+  --fv-wash: #f0e9f6;
+  --fv-field: #9f8ab1;
+  --fv-on-accent: #fff;
   --fv-radius: 14px;
   font-family: system-ui, sans-serif;
   line-height: 1.6;
@@ -199,15 +202,16 @@
 .fv-tool h1 { font-size: clamp(2.2rem, 6vw, 4.5rem); margin: 0; letter-spacing: -.045em; text-wrap: balance; }
 .fv-kicker { margin: 0 0 .65rem; color: var(--fv-accent); font-weight: 750; text-transform: uppercase; font-size: .78rem; letter-spacing: .12em; }
 .fv-lead { max-width: 57ch; color: var(--fv-muted); margin: .9rem 0 1.6rem; }
-.fv-workbench { margin: 0; padding: clamp(.85rem, 3vw, 1.6rem); border: 1px solid var(--fv-border); border-radius: var(--fv-radius); background: #f0e9f6; }
+.fv-workbench { margin: 0; padding: clamp(.85rem, 3vw, 1.6rem); border: 1px solid var(--fv-border); border-radius: var(--fv-radius); background: var(--fv-wash); }
+.fv-workbench > h2 { margin: 0 0 .65rem; font-size: clamp(1.35rem, 4vw, 1.8rem); }
 .fv-workbench label { display: block; margin-bottom: .4rem; font-weight: 700; }
-.fv-workbench textarea { display: block; width: 100%; resize: vertical; border: 1px solid #9f8ab1; border-radius: 9px; background: var(--fv-panel); color: var(--fv-ink); font: inherit; padding: .65rem .8rem; }
+.fv-workbench textarea { display: block; width: 100%; resize: vertical; border: 1px solid var(--fv-field); border-radius: 9px; background: var(--fv-panel); color: var(--fv-ink); font: inherit; padding: .65rem .8rem; }
 .fv-results, .fv-tools-directory ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: .75rem; }
 .fv-results { margin-top: .85rem; }
 .fv-result { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding: .9rem; background: var(--fv-panel); border: 1px solid var(--fv-border); border-radius: 10px; }
-.fv-result h2 { margin: 0; font-size: 1.16rem; }
+.fv-result :is(h2, h3) { margin: 0; font-size: 1.16rem; }
 .fv-preview { width: 100%; margin: .65rem 0 .8rem; font-size: clamp(1.1rem, 2.5vw, 1.55rem); white-space: pre-wrap; overflow-wrap: anywhere; }
-.fv-workbench button { min-height: 44px; max-width: 100%; padding: .45rem .85rem; border: 1px solid var(--fv-accent); border-radius: 8px; color: #fff; background: var(--fv-accent); font: inherit; cursor: pointer; }
+.fv-workbench button { min-height: 44px; max-width: 100%; padding: .45rem .85rem; border: 1px solid var(--fv-accent); border-radius: 8px; color: var(--fv-on-accent); background: var(--fv-accent); font: inherit; cursor: pointer; }
 .fv-result button { margin-top: auto; }
 .fv-workbench button:disabled { opacity: .65; cursor: default; }
 .fv-examples { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; }
@@ -447,7 +451,7 @@
   margin-inline-start: .5rem;
   padding: .1rem .35rem;
   border-radius: 4px;
-  background: #f0e9f6;
+  background: var(--fv-wash);
   font-size: .65rem;
   font-weight: 750;
   letter-spacing: .04em;
@@ -502,7 +506,7 @@
   width: 100%;
   min-height: 44px;
   padding: .45rem .65rem;
-  border: 1px solid #9f8ab1;
+  border: 1px solid var(--fv-field);
   border-radius: 9px;
   background: var(--fv-panel);
   color: var(--fv-ink);
@@ -607,25 +611,27 @@
   line-height: 1.45;
 }
 
-*/
 #ffg-root #text-tools :is(.fv-home-tool-grid a, .fv-home-tool-current):focus-visible {
   outline: 2px solid var(--catalog-accent);
   outline-offset: 3px;
-/*
-=======
-=======
+}
+
 #ffg-root #text-tools .fv-home-tool-grid li:is(:hover, :focus-within) {
   border-color: var(--catalog-accent);
 }
 
-#ffg-root #text-tools :is(.fv-home-tool-grid a, .fv-home-tool-current):focus-visible {
-  outline: 2px solid var(--catalog-accent);
-  outline-offset: 3px;
+/* Night mode for standalone tool pages, following the device colour scheme. */
+@media (prefers-color-scheme: dark) {
+  .fv-tool {
+    --fv-paper: #17121f;
+    --fv-panel: #21192b;
+    --fv-ink: #f5ecfa;
+    --fv-muted: #cec1db;
+    --fv-accent: #d8aff2;
+    --fv-border: #4b3a59;
+    --fv-wash: #241b30;
+    --fv-field: #8a72a3;
+    --fv-on-accent: #1d1427;
+    color-scheme: dark;
+  }
 }
-=======
-*/
-#ffg-root #text-tools :is(.fv-home-tool-grid a, .fv-home-tool-current):focus-visible {
-  outline: 2px solid var(--catalog-accent);
-  outline-offset: 3px;
-/*
-=======

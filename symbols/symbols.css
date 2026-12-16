@@ -192,3 +192,33 @@
   .symbol-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .symbol-grid-examples { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Night mode: fern-green surfaces and dark ink on accent controls. */
+@media (prefers-color-scheme: dark) {
+  .symbol-page {
+    --fv-paper: #111b16;
+    --fv-panel: #1a2921;
+    --fv-ink: #edf5ec;
+    --fv-accent: #afe0bc;
+    --fv-muted: #bfcec2;
+    --fv-border: #5d7566;
+    --fv-wash: #192b23;
+    --fv-field: #5d7566;
+    --fv-on-accent: #14231b;
+    --symbol-wash: #192b23;
+    color-scheme: dark;
+  }
+  .symbol-workbench [data-symbol-copy]:not(:disabled):is(:hover, :focus-visible, [data-copied]),
+  .symbol-page .fv-guide [data-symbol-copy]:not(:disabled):is(:hover, :focus-visible, [data-copied]) {
+    color: #14231b;
+  }
+  .symbol-jumps a:first-child,
+  .symbol-page .symbol-collections li a {
+    background: var(--fv-accent);
+    color: #14231b;
+  }
+  .symbol-page .symbol-collections li a:is(:hover, :focus-visible) {
+    background: #c9eed5;
+  }
+  .symbol-collections li { box-shadow: 0 3px 0 #0006, 0 8px 20px #0004; }
+}

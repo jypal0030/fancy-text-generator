@@ -55,7 +55,11 @@ Type Studio keeps Back and the three tool tabs on one row from 40rem upward. Bel
 
 Canonical URLs use `https://fancyfonty.com/`, matching the sitemap. The homepage covers broad fancy-text queries; separate pages target distinct tools, not keyword variants. Seasonal pages and additional utility pages are future candidates.
 
-All 12 tool pages list the same 12 tools in static HTML, with descriptions and an `aria-current="page"` link for the current tool. The homepage lists the same 12 tool destinations separately from its own current-page label.
+All 13 tool pages list the same 13 tools in static HTML, with descriptions and an `aria-current="page"` link for the current tool. The homepage lists 14 destinations (the same 13 tools plus the Cool Symbols hub) separately from its own current-page label.
+
+`/tiny-text-generator/` targets "tiny text generator" and "small text generator" with small caps, superscript and subscript previews. The shared converter uses explicit lookup tables because Unicode has no complete tiny alphabet, and characters without a tiny form stay plain.
+
+Standalone tool, symbol and Kaomoji pages follow `prefers-color-scheme: dark` with contrast-checked palettes; the homepage keeps its `ffg_theme` toggle. Accent buttons switch to dark ink in dark mode because the accent itself becomes light.
 
 Footer navigation renders each related-tool label as one complete anchor, followed by a separate `About FancyFonty` sibling link. The About link must never be placed inside another anchor, because browsers drop the nesting and truncate the tool's anchor text.
 
@@ -137,3 +141,8 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Expanded `/infinity-symbol/` with alternative names (lemniscate, lazy eight, sideways eight, figure eight on its side, infinite sign), six copyable example tiles, a last-updated line and a link to the homepage generator.
 - Rebuilt `/heart-symbols/` around "heart symbol copy and paste": expanded the copy grid from 6 to 26 heart symbols and emoji, added a heart symbol combos grid, heart emoji meanings table, platform notes for Instagram, TikTok, Discord and WhatsApp, expanded the FAQ from 6 to 8 questions with matching FAQPage schema, and crossed 2,000 words with contextual links to the cute text, Instagram font, infinity and flower pages.
 - Retargeted `/type-studio/fancy-letters/` toward "fancy letters" with a Copy & Paste title, updated meta description and schema, a static 26-row A–Z table (bold serif, bold script, blackletter, circled, boxed) in a `.table-scroll` wrapper, Fancy letters copy and paste and Fancy letters for names and bios sections with examples, lowercase and platform guidance, and grew the page from ~405 to ~1,300 words.
+- Added `/tiny-text-generator/` with small caps, superscript and subscript previews, comparison and example tables, Instagram/Discord/TikTok/gaming guidance, box troubleshooting, a six-question FAQ with matching FAQPage schema, and contextual links from the cursive, bold, gothic, Instagram bio and symbols pages.
+- Grew the shared tool directory to 13 tools and the homepage catalog to 14 links including the Cool Symbols hub, and added the Tiny Text Generator to the sitemap with a 2026-12-16 lastmod.
+- Added prefers-color-scheme dark palettes for standalone tool, symbol and Kaomoji pages, replaced hardcoded light control colors with shared variables, and cleaned the malformed tail of `text-tools.css`.
+- Extended `text-tools.js` with small caps, superscript and subscript lookup tables, left q plain in superscript on both the new page and homepage Tiny Caps, and made result labels accept `h2` or `h3`.
+- Added the missing Twitter card metadata to `/about/` so its `twitter:title` matches its title like the rest of the site.

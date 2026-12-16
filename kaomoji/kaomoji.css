@@ -57,3 +57,20 @@
 #face-workbench [hidden] {
   display: none !important;
 }
+
+@media (prefers-color-scheme: dark) {
+  #face-workbench {
+    --face-accent: #e0a9d2;
+    --face-tint: #32203a;
+    --face-border: #5a3f66;
+  }
+  #face-search {
+    background: var(--fv-panel);
+    border-color: var(--face-accent);
+  }
+  #face-workbench section button {
+    background: var(--fv-panel);
+    color: var(--fv-ink);
+    border-color: var(--face-border);
+  }
+}

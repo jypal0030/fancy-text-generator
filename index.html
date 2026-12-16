@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fancy Text Generator - Stylish Unicode Fonts | FancyFonty</title>
 <meta name="description" content="Use FancyFonty to preview and copy stylish Unicode text, from cursive and bubble letters to bold styles for bios, captions, and messages.">
-<link rel="stylesheet" href="./text-tools.css?v=studio-compact-2">
+<link rel="stylesheet" href="./text-tools.css?v=night-mode-1">
 <link rel="stylesheet" href="./home-tools-minimal.css">
 <link rel="stylesheet" href="./home-tool-directory.css">
 <style>
@@ -693,6 +693,7 @@ html body #ffg-root [data-ffg-results-grid]{
           <li><a href="https://fancyfonty.com/instagram-bio-fonts/">Instagram Bio Fonts</a><p>Try readable styles on editable profile bio examples.</p></li>
           <li><a href="https://fancyfonty.com/case-converter/">Case Converter</a><p>Compare and copy uppercase, title case, snake case and more.</p></li>
           <li><a href="https://fancyfonty.com/cute-fancy-text/">Cute Fancy Text</a><p>Decorate captions and messages with hearts, stars, bows or soft script.</p></li>
+          <li><a href="https://fancyfonty.com/tiny-text-generator/">Tiny Text Generator</a><p>Turn text into small caps, superscript or subscript.</p></li>
           <li><a href="https://fancyfonty.com/kaomoji/">Kaomoji &amp; Japanese Emoticons</a><p>Search and copy Japanese smileys, Lenny faces and other text reactions.</p></li>
           <li><a href="https://fancyfonty.com/gothic-font-generator/">Gothic Font Generator</a><p>Compare regular and bold Fraktur blackletter.</p></li>
           <li><a href="https://fancyfonty.com/bold-font-generator/">Bold Font Generator</a><p>Copy bold serif, sans serif or italic text.</p></li>
@@ -973,7 +974,7 @@ html body #ffg-root [data-ffg-results-grid]{
   var EXC_FRAKTUR = { 'C':'\u212D','H':'\u210C','I':'\u2111','R':'\u211C','Z':'\u2128' };
   var EXC_DS = { 'C':'\u2102','H':'\u210D','N':'\u2115','P':'\u2119','Q':'\u211A','R':'\u211D','Z':'\u2124' };
   var EXC_ITALIC = { 'h':'\u210E' };
-  var TBL_SUPER = { 'a':'\u1D43','b':'\u1D47','c':'\u1D9C','d':'\u1D48','e':'\u1D49','f':'\u1DA0','g':'\u1D4D','h':'\u02B0','i':'\u2071','j':'\u02B2','k':'\u1D4F','l':'\u02E1','m':'\u1D50','n':'\u207F','o':'\u1D52','p':'\u1D56','q':'\u1D43','r':'\u02B3','s':'\u02E2','t':'\u1D57','u':'\u1D58','v':'\u1D5B','w':'\u02B7','x':'\u02E3','y':'\u02B8','z':'\u1DBB','0':'\u2070','1':'\u00B9','2':'\u00B2','3':'\u00B3','4':'\u2074','5':'\u2075','6':'\u2076','7':'\u2077','8':'\u2078','9':'\u2079','+':'\u207A','-':'\u207B','=':'\u207C','(':'\u207D',')':'\u207E' };
+  var TBL_SUPER = { 'a':'\u1D43','b':'\u1D47','c':'\u1D9C','d':'\u1D48','e':'\u1D49','f':'\u1DA0','g':'\u1D4D','h':'\u02B0','i':'\u2071','j':'\u02B2','k':'\u1D4F','l':'\u02E1','m':'\u1D50','n':'\u207F','o':'\u1D52','p':'\u1D56','q':'q','r':'\u02B3','s':'\u02E2','t':'\u1D57','u':'\u1D58','v':'\u1D5B','w':'\u02B7','x':'\u02E3','y':'\u02B8','z':'\u1DBB','0':'\u2070','1':'\u00B9','2':'\u00B2','3':'\u00B3','4':'\u2074','5':'\u2075','6':'\u2076','7':'\u2077','8':'\u2078','9':'\u2079','+':'\u207A','-':'\u207B','=':'\u207C','(':'\u207D',')':'\u207E' };
   var TBL_SUB = { 'a':'\u2090','e':'\u2091','h':'\u2095','i':'\u1D62','j':'\u2C7C','k':'\u2096','l':'\u2097','m':'\u2098','n':'\u2099','o':'\u2092','p':'\u209A','r':'\u1D63','s':'\u209B','t':'\u209C','u':'\u1D64','v':'\u1D65','x':'\u2093','0':'\u2080','1':'\u2081','2':'\u2082','3':'\u2083','4':'\u2084','5':'\u2085','6':'\u2086','7':'\u2087','8':'\u2088','9':'\u2089' };
   var TBL_SMALLCAPS = { 'A':'\u1D00','B':'\u0299','C':'\u1D04','D':'\u1D05','E':'\u1D07','F':'\uA730','G':'\u0262','H':'\u029C','I':'\u026A','J':'\u1D0A','K':'\u1D0B','L':'\u029F','M':'\u1D0D','N':'\u0274','O':'\u1D0F','P':'\u1D18','Q':'\u01EB','R':'\u0280','S':'\uA731','T':'\u1D1B','U':'\u1D1C','V':'\u1D20','W':'\u1D21','X':'x','Y':'\u028F','Z':'\u1D22','a':'\u1D00','b':'\u0299','c':'\u1D04','d':'\u1D05','e':'\u1D07','f':'\uA730','g':'\u0262','h':'\u029C','i':'\u026A','j':'\u1D0A','k':'\u1D0B','l':'\u029F','m':'\u1D0D','n':'\u0274','o':'\u1D0F','p':'\u1D18','q':'\u01EB','r':'\u0280','s':'\uA731','t':'\u1D1B','u':'\u1D1C','v':'\u1D20','w':'\u1D21','x':'x','y':'\u028F','z':'\u1D22' };
   var TBL_FLIP = { 'a':'\u0250','b':'q','c':'\u0254','d':'p','e':'\u01DD','f':'\u025F','g':'\u0183','h':'\u0265','i':'\u1D09','j':'\u027E','k':'\u029E','l':'l','m':'\u026F','n':'u','o':'o','p':'d','q':'b','r':'\u0279','s':'s','t':'\u0287','u':'n','v':'\u028C','w':'\u028D','x':'x','y':'\u028E','z':'z','A':'\u2200','B':'\uD801\uDC12','C':'\u0186','D':'\u15E1','E':'\u018E','F':'\u2132','G':'\u2141','H':'H','I':'I','J':'\u017F','K':'\u22CA','L':'\u02E5','M':'W','N':'N','O':'O','P':'\u0500','Q':'O','R':'\u1D1A','S':'S','T':'\u22A5','U':'\u2229','V':'\u039B','W':'M','X':'X','Y':'\u2144','Z':'Z','0':'0','1':'\u0196','2':'\u1105','3':'\u0190','4':'\u3123','5':'\u03DB','6':'9','7':'\u3125','8':'8','9':'6','.':'\u02D9',',':"'","'":',','"':'\u201E','?':'\u00BF','!':'\u00A1','[':']',']':'[','(':')',')':'(','{':'}','}':'{','<':'>','>':'<','&':'\u214B','_':'\u203E',';':'\u061B' };
