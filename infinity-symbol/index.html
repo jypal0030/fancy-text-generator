@@ -71,14 +71,14 @@
   <header class="fv-tool-header">
     <nav class="fv-shell" aria-label="Main navigation"><a class="fv-brand" href="../"><img class="fv-brand-logo" src="/logo.png" alt="FancyFonty logo" width="36" height="36">FancyFonty</a><a class="fv-back" href="../symbols/">All symbols</a></nav>
   </header>
-  <main class="fv-shell">
+  <main class="fv-shell" data-symbol-picker>
     <nav aria-label="Breadcrumb">
       <ol class="symbol-breadcrumb"><li><a href="../">Home</a></li><li><a href="../symbols/">Cool Symbols</a></li><li><span aria-current="page">Infinity Symbol</span></li></ol>
     </nav>
     <p class="fv-kicker">Symbol library / Infinity</p>
     <h1>Infinity Symbol to Copy and Paste</h1>
     <p class="fv-lead">Copy the standard infinity sign for maths or choose an emoji or decorative variant for a message.</p>
-    <section class="fv-workbench symbol-workbench" aria-labelledby="infinity-picker" data-symbol-picker>
+    <section class="fv-workbench symbol-workbench" aria-labelledby="infinity-picker">
       <h2 id="infinity-picker">Copy an infinity symbol</h2>
       <p class="symbol-status" role="status" aria-atomic="true"></p>
       <ul class="symbol-grid">
@@ -93,6 +93,18 @@
       <h2>Which infinity character should I use?</h2>
       <p>For maths, copy and paste <code>∞</code> (U+221E), as in <code>x → ∞</code> or the interval <code>[0, ∞)</code>. For a message or bio, use <code>♾️</code> (U+267E followed by U+FE0F), which can appear in colour depending on the app. If you’re writing a LaTeX equation, type <code>\infty</code> in maths mode instead.</p>
       <p>For a decorative caption, try <code>Always ♾️</code>. For a plain-text divider, try <code>∞ Notes ∞</code>. The less common variants may show up as empty boxes on devices without a supporting font.</p>
+    </section>
+    <section class="fv-guide" aria-labelledby="infinity-names">
+      <h2 id="infinity-names">Other names for the infinity symbol</h2>
+      <p>The infinity symbol is known by several names depending on whether you are in a maths lesson, a design studio or a group chat. The shape itself is a <strong>lemniscate</strong> — a curve that crosses itself at the centre like a figure eight laid on its side.</p>
+      <ul>
+        <li><strong>Lemniscate</strong> — the mathematical name for the curve; the infinity symbol is its best-known example.</li>
+        <li><strong>Lazy eight</strong> — a common nickname for a sideways figure eight, especially in typography and symbol input tools.</li>
+        <li><strong>Sideways eight</strong> — the descriptive name used in keyboard and emoji pickers.</li>
+        <li><strong>Figure eight on its side</strong> — the longer phrase people search for when they need the symbol quickly.</li>
+        <li><strong>Infinite sign</strong> — a straightforward alternative name for ∞ in plain text.</li>
+      </ul>
+      <p>In Unicode it is officially the <strong>infinity sign</strong> (U+221E, INFINITY). The emoji version ♾️ is also called <strong>infinity</strong>, but it carries an emoji presentation selector.</p>
     </section>
     <section class="fv-guide" aria-label="How to type the infinity symbol">
       <p><strong>To type the infinity symbol on Windows, hold Alt and type 236 on the numeric keypad (Alt+236). On Mac, press Option+5. On Linux, press Ctrl+Shift+U, then type 221E and press Enter. On phones, copy the ∞ symbol from this page instead.</strong></p>
@@ -192,6 +204,19 @@
       <h3>Why does ∞ show as a box (□) on some devices?</h3>
       <p>The displaying font lacks the U+221E glyph. This is rare for ∞, but decorative variants like ⧜ and ⧝ need newer system fonts — test before posting, or stick to the standard ∞.</p>
     </section>
+    <section class="fv-workbench symbol-workbench" aria-labelledby="infinity-examples">
+      <h2 id="infinity-examples">Infinity symbol examples to copy</h2>
+      <p>Ready-made combinations for equations, notes, bios and captions. Press Copy on a tile to copy the whole text exactly as shown.</p>
+      <ul class="symbol-grid symbol-grid-examples">
+        <li><span class="symbol-glyph">∞</span><p class="symbol-name">Infinity sign</p><button type="button" data-symbol-copy disabled aria-label="Copy infinity sign" title="Copy infinity sign">Copy</button></li>
+        <li><span class="symbol-glyph">∞∞</span><p class="symbol-name">Double infinity</p><button type="button" data-symbol-copy disabled aria-label="Copy double infinity" title="Copy double infinity">Copy</button></li>
+        <li><span class="symbol-glyph">∞♡∞</span><p class="symbol-name">Infinity hearts</p><button type="button" data-symbol-copy disabled aria-label="Copy infinity hearts" title="Copy infinity hearts">Copy</button></li>
+        <li><span class="symbol-glyph">x → ∞</span><p class="symbol-name">Limit to infinity</p><button type="button" data-symbol-copy disabled aria-label="Copy limit to infinity" title="Copy limit to infinity">Copy</button></li>
+        <li><span class="symbol-glyph">[0, ∞)</span><p class="symbol-name">Half-open interval</p><button type="button" data-symbol-copy disabled aria-label="Copy half-open interval" title="Copy half-open interval">Copy</button></li>
+        <li><span class="symbol-glyph">∞ Notes ∞</span><p class="symbol-name">Infinity notes divider</p><button type="button" data-symbol-copy disabled aria-label="Copy infinity notes divider" title="Copy infinity notes divider">Copy</button></li>
+      </ul>
+      <p><em>Last updated: December 2026</em></p>
+    </section>
     <nav class="fv-tool-directory" aria-label="Related symbol collections">
       <ul>
         <li><a href="../symbols/">Cool symbols hub</a><p>Browse stars, arrows, and other Unicode characters.</p></li>
@@ -205,6 +230,7 @@
         <li><a href="/maths-symbols/">Maths symbols</a> — ×, ÷, √, π for equations</li>
         <li><a href="/heart-symbols/">Heart symbols</a> — pair ∞ with ♡ for bios and captions</li>
         <li><a href="/symbols/">All symbol collections</a> — browse the full library</li>
+        <li><a href="/">Fancy Text Generator</a> — turn any phrase into 50+ stylish Unicode fonts</li>
       </ul>
     </section>
   </main>

@@ -34,6 +34,8 @@ Style definitions are bundled in the browser script. Favorites are stored on the
 - `/symbols/` — copyable Unicode symbol hub with themed grids, combo guides, Alt codes, compatibility tips, Unicode details, FAQs, and links to the symbol collections.
 - `/flower-symbols/` — copyable flower ornaments and emoji with ready-made combos, keyboard guidance, Unicode details, troubleshooting, FAQs, and related collection links.
 - `/maths-symbols/` — copyable maths notation with subject-based guides, Alt-code and document instructions, expressions, Unicode details, troubleshooting, FAQs, and related symbol links.
+- `/infinity-symbol/` — copyable infinity sign, emoji and variants, typing and LaTeX guides, alternative names and six copyable example tiles.
+- `/heart-symbols/` — copyable heart symbols and emoji, keyboard guidance, meanings and usage ideas.
 - `/cross-symbols/` and `/discord-symbols/` — static copyable symbol collections linked from the hub and listed in the sitemap.
 - `robots.txt`, `sitemap.xml`, and `og-image.svg` are static crawl and sharing assets.
 
@@ -62,6 +64,8 @@ Every page keeps `og:title` and `twitter:title` byte-identical to its `<title>`,
 Each tool page owns one primary query in its title, H1 and lead. The `/cursive-text-generator/` URL targets "cursive generator" while keeping "cursive text generator" and "cursive letters" in the lead, and supports the query with a static cursive letters A–Z table and a generator-vs-font comparison. Guide tables on tool pages share the `.fv-guide table` styles in `text-tools.css`.
 
 `/instagram-bio-fonts/` targets "instagram font" and "IG fonts" on the same URL instead of splitting them into a new page; its title, H1 and lead use the generator phrasing while the "Instagram bio fonts" section retains the existing query.
+
+Symbol pages that add multiple copy grids put `data-symbol-picker` on `<main>` so every `[data-symbol-copy]` button on the page is wired by `utility-tools.js`; every copy tile keeps a `.symbol-glyph` and `.symbol-name` inside the button's `li` or `tr`.
 
 The homepage Explore text tools section uses the FancyFonty violet palette in both themes, with decorative specimen glyphs beside each tool title and descriptions below.
 The homepage hero pairs a typographic layout with interactive style samples on desktop and a compact centered layout on small screens.
@@ -126,3 +130,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Repaired 21 mis-encoded title strings across seven pages, shortened three overlong titles, added the missing space in the homepage H1, removed the duplicate WebSite and Organization JSON-LD blocks, and added a `lastmod` date to every sitemap URL.
 - Retargeted `/cursive-text-generator/` toward "cursive generator" with a new title, H1, lead, a generator-vs-font comparison and a static cursive letters A–Z table, and added shared guide-table styles to `text-tools.css`.
 - Retargeted `/instagram-bio-fonts/` toward "instagram font" and "IG fonts" with a new title, H1, lead, an Instagram bio fonts section, an IG fonts style table and contextual links to the cursive, bold and cute text tools.
+- Expanded `/infinity-symbol/` with alternative names (lemniscate, lazy eight, sideways eight, figure eight on its side, infinite sign), six copyable example tiles, a last-updated line and a link to the homepage generator.
