@@ -146,6 +146,9 @@ canvas{max-width:100%;height:auto}
 .guide th,.guide td{padding:.55rem .6rem;border-bottom:1px solid var(--fern-rule);vertical-align:top;overflow-wrap:anywhere}
 .guide th{background:var(--fern-tile);color:var(--ink);font-size:.875rem}
 .guide td{color:var(--muted)}
+.guide .table-scroll{overflow-x:auto;margin-top:.75rem}
+.guide .table-scroll table{margin-top:0;min-width:34rem}
+.guide td.glyph-cell{color:var(--ink);font-size:1.05rem}
 .guide-answer{margin:0 0 1.5rem;padding:1rem 1.1rem;border-inline-start:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;background:var(--fern-wash);color:var(--ink)}
 
 /* Crawlable FancyFonty directory shared by every Type Studio page. */

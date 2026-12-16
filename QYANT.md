@@ -30,7 +30,7 @@ Style definitions are bundled in the browser script. Favorites are stored on the
 - `/bold-font-generator/` — five live previews with copy controls: bold serif and sans serif, italic variants of both, and underlined bold sans serif.
 - `/type-studio/` — separate typography workspace with a live system Font Tester, linked from the homepage header, intro and Text Tools directory.
 - `/type-studio/transparent-text-generator/` — browser-rendered transparent PNG export with font, size, colour and padding controls, plus usage guidance and FAQs.
-- `/type-studio/fancy-letters/` — five copyable Unicode styles for each uppercase letter A–Z.
+- `/type-studio/fancy-letters/` — five copyable Unicode styles for each uppercase letter A–Z, a static A–Z table, name and bio examples, style guidance and lowercase guidance.
 - `/symbols/` — copyable Unicode symbol hub with themed grids, combo guides, Alt codes, compatibility tips, Unicode details, FAQs, and links to the symbol collections.
 - `/flower-symbols/` — copyable flower ornaments and emoji with ready-made combos, keyboard guidance, Unicode details, troubleshooting, FAQs, and related collection links.
 - `/maths-symbols/` — copyable maths notation with subject-based guides, Alt-code and document instructions, expressions, Unicode details, troubleshooting, FAQs, and related symbol links.
@@ -68,6 +68,8 @@ Each tool page owns one primary query in its title, H1 and lead. The `/cursive-t
 Symbol pages that add multiple copy grids put `data-symbol-picker` on `<main>` so every `[data-symbol-copy]` button on the page is wired by `utility-tools.js`; every copy tile keeps a `.symbol-glyph` and `.symbol-name` inside the button's `li` or `tr`.
 
 `/heart-symbols/` keeps the title and H1 on "Heart Symbols to Copy and Paste", puts the exact phrase "heart symbol copy and paste" in the first paragraph, and carries two copy grids (26 hearts and 8 combos). When the visible FAQ changes, rebuild the FAQPage JSON-LD from the visible questions and answers so the schema answers stay identical to the on-page text.
+
+`/type-studio/fancy-letters/` targets "fancy letters" with the title "Fancy Letters A–Z – Copy & Paste", keeps the interactive letter picker, and adds a static JavaScript-independent A–Z table (five styles per letter) inside a scrollable `.table-scroll` wrapper, plus name and bio examples and style guidance. The page keeps Instagram and TikTok usernames plain while noting that display names and bios accept Unicode, and states that boxed letters exist only as capitals.
 
 The homepage Explore text tools section uses the FancyFonty violet palette in both themes, with decorative specimen glyphs beside each tool title and descriptions below.
 The homepage hero pairs a typographic layout with interactive style samples on desktop and a compact centered layout on small screens.
@@ -134,3 +136,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Retargeted `/instagram-bio-fonts/` toward "instagram font" and "IG fonts" with a new title, H1, lead, an Instagram bio fonts section, an IG fonts style table and contextual links to the cursive, bold and cute text tools.
 - Expanded `/infinity-symbol/` with alternative names (lemniscate, lazy eight, sideways eight, figure eight on its side, infinite sign), six copyable example tiles, a last-updated line and a link to the homepage generator.
 - Rebuilt `/heart-symbols/` around "heart symbol copy and paste": expanded the copy grid from 6 to 26 heart symbols and emoji, added a heart symbol combos grid, heart emoji meanings table, platform notes for Instagram, TikTok, Discord and WhatsApp, expanded the FAQ from 6 to 8 questions with matching FAQPage schema, and crossed 2,000 words with contextual links to the cute text, Instagram font, infinity and flower pages.
+- Retargeted `/type-studio/fancy-letters/` toward "fancy letters" with a Copy & Paste title, updated meta description and schema, a static 26-row A–Z table (bold serif, bold script, blackletter, circled, boxed) in a `.table-scroll` wrapper, Fancy letters copy and paste and Fancy letters for names and bios sections with examples, lowercase and platform guidance, and grew the page from ~405 to ~1,300 words.
