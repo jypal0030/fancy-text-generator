@@ -55,6 +55,10 @@ Canonical URLs use `https://fancyfonty.com/`, matching the sitemap. The homepage
 
 All 12 tool pages list the same 12 tools in static HTML, with descriptions and an `aria-current="page"` link for the current tool. The homepage lists the same 12 tool destinations separately from its own current-page label.
 
+Footer navigation renders each related-tool label as one complete anchor, followed by a separate `About FancyFonty` sibling link. The About link must never be placed inside another anchor, because browsers drop the nesting and truncate the tool's anchor text.
+
+Every page keeps `og:title` and `twitter:title` byte-identical to its `<title>`, and titles stay within 60 rendered characters so the SERP does not truncate them. `sitemap.xml` carries a `lastmod` date for every URL.
+
 The homepage Explore text tools section uses the FancyFonty violet palette in both themes, with decorative specimen glyphs beside each tool title and descriptions below.
 The homepage hero pairs a typographic layout with interactive style samples on desktop and a compact centered layout on small screens.
 
@@ -114,3 +118,5 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Expanded the Cool Symbols hub with copyable themed grids, guides, combos, troubleshooting, FAQs and schema; fixed the homepage title and diversified child-page links.
 - Expanded Flower Symbols with copyable florettes, emoji, bio combos, keyboard and Unicode guides, troubleshooting, eight FAQs with schema, and freshness content.
 - Expanded Maths Symbols with copyable topic groups, student-focused guides, Alt-code and document instructions, ready-made expressions, Unicode details, troubleshooting, and an eight-question FAQ schema.
+- Fixed invalid nested anchors in 11 page footers where the About link had been injected inside a related-tool link, restoring truncated labels such as "Gothic Font Generator" and rendering About as a separate sibling link.
+- Repaired 21 mis-encoded title strings across seven pages, shortened three overlong titles, added the missing space in the homepage H1, removed the duplicate WebSite and Organization JSON-LD blocks, and added a `lastmod` date to every sitemap URL.

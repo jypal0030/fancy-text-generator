@@ -2,53 +2,88 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fancyfonty.com/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://fancyfonty.com/bubble-text-generator/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/cursive-text-generator/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/instagram-bio-fonts/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/brackets-boxed-text-generator/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/case-converter/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/cute-fancy-text/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/kaomoji/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/gothic-font-generator/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/bold-font-generator/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/type-studio/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/type-studio/transparent-text-generator/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/type-studio/fancy-letters/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
-  <url><loc>https://fancyfonty.com/symbols/</loc></url>
-  <url><loc>https://fancyfonty.com/cross-symbols/</loc></url>
-  <url><loc>https://fancyfonty.com/infinity-symbol/</loc></url>
-  <url><loc>https://fancyfonty.com/heart-symbols/</loc></url>
-  <url><loc>https://fancyfonty.com/flower-symbols/</loc></url>
-  <url><loc>https://fancyfonty.com/maths-symbols/</loc></url>
-  <url><loc>https://fancyfonty.com/discord-symbols/</loc></url>
+  <url>
+    <loc>https://fancyfonty.com/symbols/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://fancyfonty.com/cross-symbols/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://fancyfonty.com/infinity-symbol/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://fancyfonty.com/heart-symbols/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://fancyfonty.com/flower-symbols/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://fancyfonty.com/maths-symbols/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://fancyfonty.com/discord-symbols/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
   <url>
     <loc>https://fancyfonty.com/about/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>
