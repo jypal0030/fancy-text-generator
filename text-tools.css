@@ -514,6 +514,13 @@
   .fv-case-section select { width: min(100%, 23rem); }
 }
 
+/* Guide tables on tool pages: readable reference tables that wrap inside narrow screens. */
+.fv-guide table { width: 100%; margin: .75rem 0; border-collapse: collapse; table-layout: fixed; text-align: left; }
+.fv-guide th, .fv-guide td { padding: .5rem .55rem; border-bottom: 1px solid var(--fv-border); vertical-align: top; overflow-wrap: anywhere; }
+.fv-guide th { background: var(--fv-panel); color: var(--fv-ink); font-size: .875rem; }
+.fv-guide td { color: var(--fv-muted); }
+.fv-guide .fv-script { font-size: 1.15rem; line-height: 1.4; }
+
 /* Homepage catalog: fern-green specimen cards, following Type Studio. */
 #ffg-root #text-tools:has(.fv-home-tool-catalog) {
   --catalog-paper: #edf2e9;
