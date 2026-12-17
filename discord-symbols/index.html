@@ -70,14 +70,14 @@
       ]
     }
   </script>
-  <link rel="stylesheet" href="../text-tools.css?v=night-mode-1">
+  <link rel="stylesheet" href="../text-tools.css?v=ux-2">
   <link rel="stylesheet" href="../symbols/symbols.css?v=night-mode-1">
   <script src="../utility-tools.js?v=symbol-picker-1" defer></script>
   <link rel="icon" type="image/png" href="/logo.png">
 </head>
 <body class="fv-tool symbol-page">
   <header class="fv-tool-header">
-    <nav class="fv-shell" aria-label="Main navigation"><a class="fv-brand" href="../"><img class="fv-brand-logo" src="/logo.png" alt="FancyFonty logo" width="36" height="36">FancyFonty</a><a class="fv-back" href="../symbols/">All symbols</a></nav>
+    <nav class="fv-shell" aria-label="Main navigation"><a class="fv-brand" href="../"><img class="fv-brand-logo" src="/logo.png" alt="FancyFonty logo" width="36" height="36">FancyFonty</a><a class="fv-back" href="../symbols/"><span aria-hidden="true">←</span> All symbols</a></nav>
   </header>
   <main class="fv-shell">
     <nav aria-label="Breadcrumb">
@@ -244,8 +244,18 @@
     </section>
   </main>
   <footer class="fv-shell fv-tool-footer">
-    <nav aria-label="Site information">
-      <a href="/about/">About FancyFonty</a>
+    <div class="fv-footer-brand">
+      <img class="fv-brand-logo" src="/logo.png" alt="" width="36" height="36">
+      <div><strong>FancyFonty</strong><p>Free text and symbol tools that run in your browser.</p></div>
+    </div>
+    <nav class="fv-footer-nav" aria-label="Site information">
+      <div class="fv-footer-group">
+        <p class="fv-footer-label">FancyFonty</p>
+        <div class="fv-footer-pills">
+          <a href="../#text-tools">All text tools</a>
+          <a href="/about/">About FancyFonty</a>
+        </div>
+      </div>
     </nav>
   </footer>
 

@@ -6,7 +6,7 @@
   const status = form.querySelector('[role="status"]');
   const ranges = {
     bubble: [0x24B6, 0x24D0, '⓪①②③④⑤⑥⑦⑧⑨'],
-    filled: [0x1F157, 0x1F157, '⓿❶❷❸❹❺❻❼❽❾'],
+    filled: [0x1F150, 0x1F150, '⓿❶❷❸❹❺❻❼❽❾'],
     square: [0x1F130, 0x1F130],
     filledSquare: [0x1F170, 0x1F170],
     script: [0x1D49C, 0x1D4B6],
@@ -19,6 +19,8 @@
     fraktur: [0x1D504, 0x1D51E],
     boldFraktur: [0x1D56C, 0x1D586],
     italic: [0x1D608, 0x1D622],
+    doubleStruck: [0x1D538, 0x1D552, '𝟘𝟙𝟚𝟛𝟜𝟝𝟞𝟟𝟠𝟡'],
+    mono: [0x1D670, 0x1D68A, '𝟶𝟷𝟸𝟹𝟺𝟻𝟼𝟽𝟾𝟿'],
     wide: [0xFF21, 0xFF41, '０１２３４５６７８９']
   };
   const scriptExceptions = {
@@ -27,6 +29,8 @@
   };
 
   const frakturExceptions = { C: 'ℭ', H: 'ℌ', I: 'ℑ', R: 'ℜ', Z: 'ℨ' };
+
+  const doubleStruckExceptions = { C: 'ℂ', H: 'ℍ', N: 'ℕ', P: 'ℙ', Q: 'ℚ', R: 'ℝ', Z: 'ℤ' };
 
   const TABLES = {
     tiny: {
@@ -55,6 +59,20 @@
     if (TABLES[style]) {
       return Array.from(text).map(ch => TABLES[style][ch] ?? ch).join('');
     }
+    if (style === 'superAll' || style === 'subAll') {
+      const table = style === 'superAll' ? TABLES.tiny : TABLES.sub;
+      return Array.from(text).map(ch => {
+        const lower = ch >= 'A' && ch <= 'Z' ? ch.toLowerCase() : ch;
+        return table[lower] ?? lower;
+      }).join('');
+    }
+    if (style === 'spacedSmallCaps') {
+      return text.split(/\r?\n/).map(line => line.trim().split(/\s+/).filter(Boolean).map(word => Array.from(word, ch => TABLES.smallcaps[ch] ?? ch).join(' ')).join('   ')).join('\n');
+    }
+    if (style === 'dottedSmallCaps') {
+      return text.split(/(\s+)/).map(part => /^\s+$/.test(part) ? part : Array.from(part, ch => TABLES.smallcaps[ch] ?? ch).join('·')).join('');
+    }
+    if (style === 'bracketedSmallCaps') return `「${convert(text, 'smallcaps')}」`;
     if (style === 'cornerBrackets') return `「${text}」`;
     if (style === 'boldBrackets') return `【${text}】`;
     if (style === 'cuteHearts') return `♡ ${text} ♡`;
@@ -71,6 +89,7 @@
     return text.replace(/[A-Za-z0-9]/g, letter => {
       if (style === 'script' && Object.hasOwn(scriptExceptions, letter)) return scriptExceptions[letter];
       if (style === 'fraktur' && Object.hasOwn(frakturExceptions, letter)) return frakturExceptions[letter];
+      if (style === 'doubleStruck' && Object.hasOwn(doubleStruckExceptions, letter)) return doubleStruckExceptions[letter];
       const code = letter.charCodeAt(0);
       if (code >= 97) return String.fromCodePoint(lower + code - 97);
       if (code >= 65) return String.fromCodePoint(upper + code - 65);
@@ -81,7 +100,7 @@
   const cards = Array.from(form.querySelectorAll('[data-style]'), card => {
     const preview = card.querySelector('.fv-preview');
     const button = card.querySelector('button');
-    const label = card.querySelector('h2, h3').textContent;
+    const label = card.querySelector('h2, h3, h4').textContent;
     const style = card.dataset.style;
 
     button.addEventListener('click', async () => {

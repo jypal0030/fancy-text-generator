@@ -78,6 +78,8 @@ Symbol pages that add multiple copy grids put `data-symbol-picker` on `<main>` s
 The homepage Explore text tools section uses the FancyFonty violet palette in both themes, with decorative specimen glyphs beside each tool title and descriptions below.
 The homepage hero pairs a typographic layout with interactive style samples on desktop and a compact centered layout on small screens.
 
+`/tiny-text-generator/` presents 22 styles in two groups: eight tiny/small styles and 14 fancy styles. Result cards stay compact, standalone header secondary links use the `.fv-back` button style, tool directories use an underline-free icon-card layout with the root `tool-icons.svg` sprite, and footers use a shared brand-plus-pill-button layout across all 17 standalone pages.
+
 ## Change log
 
 - Memory file added to an existing project; pending reconstruction.
@@ -146,3 +148,5 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Added prefers-color-scheme dark palettes for standalone tool, symbol and Kaomoji pages, replaced hardcoded light control colors with shared variables, and cleaned the malformed tail of `text-tools.css`.
 - Extended `text-tools.js` with small caps, superscript and subscript lookup tables, left q plain in superscript on both the new page and homepage Tiny Caps, and made result labels accept `h2` or `h3`.
 - Added the missing Twitter card metadata to `/about/` so its `twitter:title` matches its title like the rest of the site.
+- Upgraded `/tiny-text-generator/` to 22 copyable styles in two groups, compact result cards, updated descriptions/metadata, expanded WebApplication featureList, seven-question FAQ with matching FAQPage schema, two style tables, examples, usage and troubleshooting sections, and contextual internal links.
+- Added the root `tool-icons.svg` sprite, underline-free icon-card tool directories on all 10 tool pages and four symbol related-lists, button-style `.fv-back` header links on all 17 standalone pages, shared brand-plus-pill-button footers, and cache-busted `text-tools.css`/`text-tools.js` as `ux-2`.

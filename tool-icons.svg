@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-bubble" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="8.5"/>
+    <path d="M9.4 15.5 12 8.5l2.6 7M10.2 13.4h3.6"/>
+  </symbol>
+  <symbol id="i-brackets" viewBox="0 0 24 24">
+    <path d="M8 5H5v14h3M16 5h3v14h-3"/>
+    <rect x="9.5" y="9" width="5" height="6" rx="1"/>
+  </symbol>
+  <symbol id="i-cursive" viewBox="0 0 24 24">
+    <path d="M4 16c2.2-6.5 5.2-9 6.6-7.2s-.8 7.4 1.6 7.4S16.8 10 20 7"/>
+    <path d="M6 19h12"/>
+  </symbol>
+  <symbol id="i-bio" viewBox="0 0 24 24">
+    <rect x="3.5" y="5" width="17" height="14" rx="2.5"/>
+    <circle cx="8.5" cy="11" r="2"/>
+    <path d="M5.8 16c.6-1.4 1.6-2 2.7-2s2.1.6 2.7 2M14 10h4M14 13.5h3"/>
+  </symbol>
+  <symbol id="i-case" viewBox="0 0 24 24">
+    <path d="M5 8h13M15 5l3 3-3 3M19 16H6M9 13l-3 3 3 3"/>
+  </symbol>
+  <symbol id="i-cute" viewBox="0 0 24 24">
+    <path d="M12 19.5s-6.8-4.2-6.8-9.1A3.9 3.9 0 0 1 12 7.8a3.9 3.9 0 0 1 6.8 2.6c0 4.9-6.8 9.1-6.8 9.1z"/>
+    <path d="M19 3.5v3M17.5 5h3"/>
+  </symbol>
+  <symbol id="i-tiny" viewBox="0 0 24 24">
+    <path d="M4 18 8 8l4 10M5.5 15h5"/>
+    <circle cx="16.8" cy="14.5" r="2"/>
+    <path d="M18.8 12.5v4"/>
+  </symbol>
+  <symbol id="i-kaomoji" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="8.5"/>
+    <circle cx="9" cy="10" r="1" fill="currentColor" stroke="none"/>
+    <circle cx="15" cy="10" r="1" fill="currentColor" stroke="none"/>
+    <path d="M8.5 14.2c1 1.8 2.2 2.7 3.5 2.7s2.5-.9 3.5-2.7"/>
+  </symbol>
+  <symbol id="i-studio" viewBox="0 0 24 24">
+    <path d="M4 7h7M17 7h3M4 12h2M12 12h8M4 17h9M19 17h1"/>
+    <circle cx="14" cy="7" r="2.3"/>
+    <circle cx="9" cy="12" r="2.3"/>
+    <circle cx="16" cy="17" r="2.3"/>
+  </symbol>
+  <symbol id="i-transparent" viewBox="0 0 24 24">
+    <rect x="4" y="4" width="16" height="16" rx="2.5"/>
+    <rect x="8" y="8" width="4" height="4" fill="currentColor" stroke="none"/>
+    <rect x="12" y="12" width="4" height="4" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-letters" viewBox="0 0 24 24">
+    <path d="M4 18 7.5 8l3.5 10M5.3 15h4.4M14 9h5l-5 9h5"/>
+  </symbol>
+  <symbol id="i-gothic" viewBox="0 0 24 24">
+    <path d="M6 19V10c0-2 2.2-4 6-5.5 3.8 1.5 6 3.5 6 5.5v9M6 19h12M12 5.5V19"/>
+  </symbol>
+  <symbol id="i-bold" viewBox="0 0 24 24">
+    <path style="stroke-width:2.6" d="M7.5 5.5h4.8a3.2 3.2 0 0 1 0 6.4H7.5zM7.5 11.9h5.5a3.4 3.4 0 0 1 0 6.8H7.5z"/>
+  </symbol>
+  <symbol id="i-symbols" viewBox="0 0 24 24">
+    <path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+  </symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24">
+    <path d="M12 4v16M6.5 9.5h11"/>
+  </symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24">
+    <path d="M12 19.5s-6.8-4.2-6.8-9.1A3.9 3.9 0 0 1 12 7.8a3.9 3.9 0 0 1 6.8 2.6c0 4.9-6.8 9.1-6.8 9.1z"/>
+  </symbol>
+  <symbol id="i-infinity" viewBox="0 0 24 24">
+    <path d="M8.2 15.5C5.8 15.5 4 13.9 4 12s1.8-3.5 4.2-3.5c3.1 0 4.6 7 7.6 7 2.4 0 4.2-1.6 4.2-3.5s-1.8-3.5-4.2-3.5c-3 0-4.5 7-7.6 7z"/>
+  </symbol>
+  <symbol id="i-flower" viewBox="0 0 24 24">
+    <circle cx="12" cy="7.5" r="2.6"/>
+    <circle cx="16.2" cy="10.6" r="2.6"/>
+    <circle cx="14.6" cy="15.5" r="2.6"/>
+    <circle cx="9.4" cy="15.5" r="2.6"/>
+    <circle cx="7.8" cy="10.6" r="2.6"/>
+    <circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-math" viewBox="0 0 24 24">
+    <path d="M5 7h6M8 4v6M15 7h5M5.5 15.5 10 20M10 15.5 5.5 20M15 16h5M15 19h5"/>
+  </symbol>
+</svg>

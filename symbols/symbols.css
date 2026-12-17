@@ -7,6 +7,7 @@
   --fv-muted: #455c4d;
   --fv-border: #a8bcac;
   --symbol-wash: #edf2e9;
+  --fv-wash: var(--symbol-wash);
 }
 
 .symbol-page main { padding-top: clamp(1.5rem, 4vw, 3rem); }
@@ -88,7 +89,6 @@
 .symbol-category { display: block; margin-block: 0 .45rem; font: 1.6rem/1.2 system-ui, sans-serif; }
 .symbol-page .fv-tool-directory { margin-top: 1.75rem; border-top: 0; padding-top: 0; }
 .symbol-page .fv-lead { overflow-wrap: anywhere; }
-.symbol-page .fv-tool-directory a[aria-current="page"]::after { background: var(--symbol-wash); }
 
 .symbol-jumps {
   display: flex;
