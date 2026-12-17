@@ -34,6 +34,8 @@ Style definitions are bundled in the browser script. Favorites are stored on the
 - `/symbols/` — copyable Unicode symbol hub with themed grids, combo guides, Alt codes, compatibility tips, Unicode details, FAQs, and links to the symbol collections.
 - `/flower-symbols/` — copyable flower ornaments and emoji with ready-made combos, keyboard guidance, Unicode details, troubleshooting, FAQs, and related collection links.
 - `/maths-symbols/` — copyable maths notation with subject-based guides, Alt-code and document instructions, expressions, Unicode details, troubleshooting, FAQs, and related symbol links.
+- `/plus-minus-symbol/` — Copy and paste tile grid for ± ∓ and related maths signs, ± meaning and ± vs ∓ guide, Alt+0177 / Mac / Word / LaTeX / HTML table, Unicode details, copyable examples, usage, troubleshooting and eight-question FAQ with schema.
+- `/star-symbols/` — grouped copy grids for classic stars, sparkles and star operators, star bursts and asterisks, star emoji and aesthetic combinations, star rating lines, keyboard and Unicode tables, usage, troubleshooting and eight-question FAQ with schema.
 - `/infinity-symbol/` — copyable infinity sign, emoji and variants, typing and LaTeX guides, alternative names and six copyable example tiles.
 - `/heart-symbols/` - 26-tile heart copy grid, keyboard and app guidance, every heart symbol and emoji table, heart emoji meanings, platform notes and eight copyable combos.
 - `/cross-symbols/` and `/discord-symbols/` — static copyable symbol collections linked from the hub and listed in the sitemap.
@@ -79,6 +81,8 @@ The homepage Explore text tools section uses the FancyFonty violet palette in bo
 The homepage hero pairs a typographic layout with interactive style samples on desktop and a compact centered layout on small screens.
 
 `/tiny-text-generator/` presents 22 styles in two groups: eight tiny/small styles and 14 fancy styles. Result cards stay compact, standalone header secondary links use the `.fv-back` button style, tool directories use an underline-free icon-card layout with the root `tool-icons.svg` sprite, and footers use a shared brand-plus-pill-button layout across all 17 standalone pages.
+
+`/plus-minus-symbol/` targets "plus minus symbol" and `/star-symbols/` targets "star symbols"; both follow the `flower-symbols` symbol-page template with grouped copy grids, keyboard and Unicode tables, troubleshooting, a single `role="status"` element, clean unique FAQs that match their FAQPage JSON-LD, and four- or six-item icon directories using the new `i-plus-minus` and `i-star` sprite symbols. Both are wired into the Cool Symbols hub, the sitemap, and contextual links from Maths Symbols.
 
 ## Change log
 
@@ -150,3 +154,4 @@ The homepage hero pairs a typographic layout with interactive style samples on d
 - Added the missing Twitter card metadata to `/about/` so its `twitter:title` matches its title like the rest of the site.
 - Upgraded `/tiny-text-generator/` to 22 copyable styles in two groups, compact result cards, updated descriptions/metadata, expanded WebApplication featureList, seven-question FAQ with matching FAQPage schema, two style tables, examples, usage and troubleshooting sections, and contextual internal links.
 - Added the root `tool-icons.svg` sprite, underline-free icon-card tool directories on all 10 tool pages and four symbol related-lists, button-style `.fv-back` header links on all 17 standalone pages, shared brand-plus-pill-button footers, and cache-busted `text-tools.css`/`text-tools.js` as `ux-2`.
+- Added `/plus-minus-symbol/` and `/star-symbols/` with copy grids, keyboard and Unicode tables, troubleshooting, clean unique FAQs matched to FAQPage schema, and WebApplication + BreadcrumbList schema; linked both from the Cool Symbols hub cards, added a contextual ± link on Maths Symbols, added `i-star` and `i-plus-minus` to `tool-icons.svg`, and listed both URLs in `sitemap.xml` (24 URLs).

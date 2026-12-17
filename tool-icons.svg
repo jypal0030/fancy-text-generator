@@ -77,4 +77,10 @@
   <symbol id="i-math" viewBox="0 0 24 24">
     <path d="M5 7h6M8 4v6M15 7h5M5.5 15.5 10 20M10 15.5 5.5 20M15 16h5M15 19h5"/>
   </symbol>
+  <symbol id="i-star" viewBox="0 0 24 24">
+    <path d="M12 3.5l2.6 5.5 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.8l5.9-.8z"/>
+  </symbol>
+  <symbol id="i-plus-minus" viewBox="0 0 24 24">
+    <path d="M12 4v6M9 7h6M8 16h8"/>
+  </symbol>
 </svg>
