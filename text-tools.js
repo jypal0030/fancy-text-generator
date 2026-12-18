@@ -10,14 +10,14 @@
     square: [0x1F130, 0x1F130],
     filledSquare: [0x1F170, 0x1F170],
     script: [0x1D49C, 0x1D4B6],
-    boldScript: [0x1D4D0, 0x1D4EA],
+    boldScript: [0x1D4D0, 0x1D4EA, '𝟎𝟏𝟐𝟑𝟒𝟓𝟔𝟕𝟖𝟗'],
     bold: [0x1D5D4, 0x1D5EE],
     boldSans: [0x1D5D4, 0x1D5EE, '𝟬𝟭𝟮𝟯𝟰𝟱𝟲𝟳𝟴𝟵'],
     boldSerif: [0x1D400, 0x1D41A, '𝟎𝟏𝟐𝟑𝟒𝟓𝟔𝟕𝟖𝟗'],
-    boldItalic: [0x1D468, 0x1D482],
-    boldItalicSans: [0x1D63C, 0x1D656],
+    boldItalic: [0x1D468, 0x1D482, '𝟎𝟏𝟐𝟑𝟒𝟓𝟔𝟕𝟖𝟗'],
+    boldItalicSans: [0x1D63C, 0x1D656, '𝟬𝟭𝟮𝟯𝟰𝟱𝟲𝟳𝟴𝟵'],
     fraktur: [0x1D504, 0x1D51E],
-    boldFraktur: [0x1D56C, 0x1D586],
+    boldFraktur: [0x1D56C, 0x1D586, '𝟎𝟏𝟐𝟑𝟒𝟓𝟔𝟕𝟖𝟗'],
     italic: [0x1D608, 0x1D622],
     doubleStruck: [0x1D538, 0x1D552, '𝟘𝟙𝟚𝟛𝟜𝟝𝟞𝟟𝟠𝟡'],
     mono: [0x1D670, 0x1D68A, '𝟶𝟷𝟸𝟹𝟺𝟻𝟼𝟽𝟾𝟿'],
@@ -93,8 +93,14 @@
       const code = letter.charCodeAt(0);
       if (code >= 97) return String.fromCodePoint(lower + code - 97);
       if (code >= 65) return String.fromCodePoint(upper + code - 65);
-      return digits ? digits[code - 48] : letter;
+      return digits ? [...digits][code - 48] : letter;
     });
+  }
+
+  let copiedTimer = 0;
+  function clearCopied() {
+    clearTimeout(copiedTimer);
+    for (const { button } of cards) delete button.dataset.copied;
   }
 
   const cards = Array.from(form.querySelectorAll('[data-style]'), card => {
@@ -107,9 +113,15 @@
       if (button.disabled) return;
       const text = preview.textContent;
       status.textContent = '';
+      clearCopied();
       try {
         await navigator.clipboard.writeText(text);
         status.textContent = `${label} copied.`;
+        if (preview.textContent === text) {
+          clearCopied();
+          button.dataset.copied = '';
+          copiedTimer = setTimeout(() => { delete button.dataset.copied; }, 1800);
+        }
       } catch {
         const selection = window.getSelection();
         if (selection && preview.textContent === text) {
@@ -130,6 +142,7 @@
   });
 
   function render() {
+    clearCopied();
     const hasText = Boolean(input.value.trim());
     for (const { preview, button, style } of cards) {
       preview.textContent = hasText ? convert(input.value, style) : 'Your preview will appear here.';

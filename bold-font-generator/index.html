@@ -4,72 +4,468 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bold Font Generator – Copy and Paste Bold Text | FancyFonty</title>
-  <meta name="description" content="Make bold Unicode text to copy and paste. Compare five live styles, including bold serif, bold sans serif, italic versions and underlined bold.">
+  <meta name="description" content="Make bold text to copy and paste with 7 styles: bold serif, sans serif, bold italic, script, Fraktur and underlined bold. Free and numbers included.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FancyFonty">
   <meta property="og:title" content="Bold Font Generator – Copy and Paste Bold Text | FancyFonty">
-  <meta property="og:description" content="Make bold Unicode text to copy and paste. Compare five live styles, including bold serif, bold sans serif, italic versions and underlined bold.">
+  <meta property="og:description" content="Make bold text to copy and paste with 7 styles: bold serif, sans serif, bold italic, script, Fraktur and underlined bold. Free and numbers included.">
   <meta property="og:url" content="https://fancyfonty.com/bold-font-generator/">
   <meta property="og:image" content="https://fancyfonty.com/logo.png">
   <meta property="og:image:width" content="768">
   <meta property="og:image:height" content="768">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Bold Font Generator – Copy and Paste Bold Text | FancyFonty">
-  <meta name="twitter:description" content="Make bold Unicode text to copy and paste. Compare five live styles, including bold serif, bold sans serif, italic versions and underlined bold.">
+  <meta name="twitter:description" content="Make bold text to copy and paste with 7 styles: bold serif, sans serif, bold italic, script, Fraktur and underlined bold. Free and numbers included.">
   <meta name="twitter:image" content="https://fancyfonty.com/og-image.svg">
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17121f" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://fancyfonty.com/bold-font-generator/">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Bold Font Generator",
-    "url": "https://fancyfonty.com/bold-font-generator/",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Any (web browser)",
-    "description": "Preview and copy five bold Unicode styles, including serif, sans serif, bold italic, and underlined bold lettering."
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Bold Font Generator",
+        "url": "https://fancyfonty.com/bold-font-generator/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (web browser)",
+        "description": "Turn plain text into 7 copy-and-paste bold Unicode styles, including bold serif, bold sans serif, bold italic, bold script, bold Fraktur and underlined bold, with numbers included.",
+        "featureList": [
+          "Bold Serif",
+          "Bold Sans Serif",
+          "Bold Italic Serif",
+          "Bold Italic Sans Serif",
+          "Underlined Bold Sans",
+          "Bold Script",
+          "Bold Fraktur"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fancyfonty.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Text Tools",
+            "item": "https://fancyfonty.com/#text-tools"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Bold Font Generator",
+            "item": "https://fancyfonty.com/bold-font-generator/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I use this bold font generator?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Type or paste your text in the box above, compare the seven live previews, then select Copy under the style you like and paste it into your bio, caption, display name or message. The button briefly shows Copied and the style name is announced for screen readers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this bold font generator free to use?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It is free, needs no signup and runs entirely in your browser. Your text is never uploaded, so you can make as many bold names, bios and captions as you like."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the generator make numbers bold too?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. All seven styles convert digits 0–9 as well as A–Z letters, so a phrase such as Studio 24 stays bold in the numbers too. Accented letters, punctuation, emoji and other scripts stay as typed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between Unicode bold and Ctrl+B?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Unicode bold swaps letters for characters that already look bold and paste as plain text wherever those characters are allowed. Ctrl+B or Cmd+B applies rich-text formatting stored by the app, which is better for documents and long passages; Unicode bold is for bios, captions and display names."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does bold text work on Instagram?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Pasted Unicode bold works in Instagram bios, captions, comments and stories, which have no bold button. Your @username and links stay in ordinary characters, so keep styled phrases short and easy to read."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does bold text work on Discord and WhatsApp?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On Discord, Unicode bold works in display names, server nicknames and messages, and messages also accept native **bold** Markdown. On WhatsApp, use native *bold* in chats or paste Unicode bold; profile fields and older phones may render it differently."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do some bold characters show as boxes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Boxes mean the device or app font is missing a glyph. Bold serif and bold sans are the safest picks; bold script, Fraktur and underlined bold use less common characters, so test them on the device where you plan to post."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do my accented letters and emoji stay normal?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Unicode has no bold versions for accented letters, emoji or most punctuation, so the generator leaves them unchanged. Only A–Z letters and 0–9 digits are replaced, which is why Café 24 becomes 𝐂𝐚𝐟é 𝟐𝟒 rather than a fully bold string."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use bold text in usernames and handles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Instagram, TikTok, Discord, X and YouTube usernames or handles only accept standard letters, numbers and a few punctuation marks. Unicode bold is meant for display names, bios, captions, comments and messages instead."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is underlined bold safe to paste everywhere?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Underlined bold adds a combining underline to each bold sans letter and digit. It can look uneven, clip or add extra line spacing depending on the app font, so check it after pasting and switch to Bold Sans if the underline looks broken."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will bold text affect search or screen readers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Unicode bold letters are separate characters, so in-app search and hashtags may not match them and screen readers may read them letter by letter. Keep names, links, prices and important instructions in normal text and use bold for short accents."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use bold text in Roblox or game names?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Some games and Roblox display names allow Unicode bold, but filters and length limits vary and change. Usernames usually reject it, so test a free display name or chat message before spending a rename token."
+        }
+      }
+    ]
   }
   </script>
   <link rel="stylesheet" href="../text-tools.css?v=ux-2">
-  <script src="../text-tools.js?v=ux-2" defer></script>
-
+  <link rel="stylesheet" href="./bold.css?v=bold-1">
+  <script src="../text-tools.js?v=ux-3" defer></script>
   <link rel="icon" type="image/png" href="/logo.png">
 </head>
-<body class="fv-tool">
+<body class="fv-tool bold-page">
   <header class="fv-tool-header"><nav class="fv-shell" aria-label="Main navigation">
-    <a class="fv-brand" href="../"><img class="fv-brand-logo" src="/logo.png" alt="FancyFonty logo" width="36" height="36">FancyFonty</a><a class="fv-back" href="../#text-tools"><span aria-hidden="true">←</span> Back to Text Tools</a>
+    <a class="fv-brand" href="../"><img class="fv-brand-logo" src="/logo.png" alt="FancyFonty logo" width="36" height="36">FancyFonty</a><a class="fv-back" href="../#text-tools"><span aria-hidden="true">←</span> All text tools</a>
   </nav></header>
   <main class="fv-shell">
-    <p class="fv-kicker">Bold lettering specimens</p>
-    <h1>Bold Font Generator</h1>
-    <p class="fv-lead">Make bold text you can copy and paste. Compare five live styles: serif, sans serif, italic versions of both, and underlined bold.</p>
-    <form class="fv-workbench" data-tool>
+    <nav aria-label="Breadcrumb">
+      <ol class="bold-breadcrumb">
+        <li><a href="../">Home</a></li>
+        <li><a href="../#text-tools">Text Tools</a></li>
+        <li><span aria-current="page">Bold Font Generator</span></li>
+      </ol>
+    </nav>
+
+    <section class="bold-hero" aria-labelledby="bold-title">
+      <div class="bold-hero-copy">
+        <p class="fv-kicker">Bold lettering specimens · 7 styles</p>
+        <h1 id="bold-title">Bold Font Generator – Make Bold Text to Copy and Paste</h1>
+        <p class="fv-lead">Type once and copy bold text in seven Unicode styles: <strong>bold serif</strong>, <strong>bold sans serif</strong>, <strong>bold italic</strong>, <strong>underlined bold</strong>, <strong>bold script</strong> and <strong>bold Fraktur</strong>. Every style converts numbers too, and nothing leaves your browser.</p>
+        <p class="bold-meta"><span>7 bold styles</span><span>Numbers 0–9 included</span><span>Free, no signup</span><span>Last updated: December 2026</span></p>
+      </div>
+      <div class="bold-masthead" aria-hidden="true">
+        <span class="bold-masthead-tag">Specimen · Aa to Zz</span>
+        <span class="bold-masthead-word">𝐁𝐎𝐋𝐃</span>
+        <span class="bold-masthead-strip"><span>𝐁𝐨𝐥𝐝</span><span>𝗕𝗼𝗹𝗱</span><span>𝑩𝒐𝒍𝒅</span><span>𝘽𝙤𝙡𝙙</span><span>𝓑𝓸𝓵𝓭</span><span>𝕭𝖔𝖑𝖉</span></span>
+        <span class="bold-masthead-foot">Copy &amp; paste · works as plain text</span>
+      </div>
+    </section>
+
+    <form class="fv-workbench bold-workbench" data-tool aria-labelledby="preview-heading">
+      <h2 id="preview-heading">Bold Text Generator: Preview 7 Styles</h2>
       <label for="source">Text to make bold</label>
-      <textarea id="source" rows="2" maxlength="500">Hello 24</textarea>
+      <textarea id="source" name="source" rows="2" maxlength="500">Hello 24</textarea>
       <div class="fv-examples" role="group" aria-label="Load an editable example">
         <button type="button" data-example="New today">Caption opener</button>
         <button type="button" data-example="Studio 24">Display name</button>
+        <button type="button" data-example="Bold bio 2026">Bio line</button>
+        <button type="button" data-example="Café 24">Accent check</button>
       </div>
-      <div class="fv-results">
-        <article class="fv-result" data-style="boldSerif"><h2>Bold serif</h2><p class="fv-preview">𝐇𝐞𝐥𝐥𝐨 𝟐𝟒</p><button type="button">Copy <span class="fv-sr">bold serif</span></button></article>
-        <article class="fv-result" data-style="boldSans"><h2>Bold sans serif</h2><p class="fv-preview">𝗛𝗲𝗹𝗹𝗼 𝟮𝟰</p><button type="button">Copy <span class="fv-sr">bold sans serif</span></button></article>
-        <article class="fv-result" data-style="boldItalic"><h2>Bold italic serif</h2><p class="fv-preview">𝑯𝒆𝒍𝒍𝒐 24</p><button type="button">Copy <span class="fv-sr">bold italic serif</span></button></article>
-        <article class="fv-result" data-style="boldItalicSans"><h2>Bold italic sans serif</h2><p class="fv-preview">𝙃𝙚𝙡𝙡𝙤 24</p><button type="button">Copy <span class="fv-sr">bold italic sans serif</span></button></article>
-        <article class="fv-result" data-style="boldUnderline"><h2>Underlined bold sans serif</h2><p class="fv-preview">𝗛̲𝗲̲𝗹̲𝗹̲𝗼̲ 𝟮̲𝟰̲</p><button type="button">Copy <span class="fv-sr">underlined bold sans serif</span></button></article>
+      <div class="fv-results bold-style-grid">
+        <article class="fv-result" data-style="boldSerif">
+          <div class="bold-card-head"><span class="bold-ordinal" aria-hidden="true">01</span><h3>Bold Serif</h3><span class="bold-best"><span class="fv-sr">Best for </span>Headlines</span></div>
+          <p class="fv-preview">𝐇𝐞𝐥𝐥𝐨 𝟐𝟒</p>
+          <button type="button">Copy <span class="fv-sr">bold serif</span></button>
+        </article>
+        <article class="fv-result" data-style="boldSans">
+          <div class="bold-card-head"><span class="bold-ordinal" aria-hidden="true">02</span><h3>Bold Sans Serif</h3><span class="bold-best"><span class="fv-sr">Best for </span>Captions</span></div>
+          <p class="fv-preview">𝗛𝗲𝗹𝗹𝗼 𝟮𝟰</p>
+          <button type="button">Copy <span class="fv-sr">bold sans serif</span></button>
+        </article>
+        <article class="fv-result" data-style="boldItalic">
+          <div class="bold-card-head"><span class="bold-ordinal" aria-hidden="true">03</span><h3>Bold Italic Serif</h3><span class="bold-best"><span class="fv-sr">Best for </span>Quotes</span></div>
+          <p class="fv-preview">𝑯𝒆𝒍𝒍𝒐 𝟐𝟒</p>
+          <button type="button">Copy <span class="fv-sr">bold italic serif</span></button>
+        </article>
+        <article class="fv-result" data-style="boldItalicSans">
+          <div class="bold-card-head"><span class="bold-ordinal" aria-hidden="true">04</span><h3>Bold Italic Sans Serif</h3><span class="bold-best"><span class="fv-sr">Best for </span>Taglines</span></div>
+          <p class="fv-preview">𝙃𝙚𝙡𝙡𝙤 𝟮𝟰</p>
+          <button type="button">Copy <span class="fv-sr">bold italic sans serif</span></button>
+        </article>
+        <article class="fv-result" data-style="boldUnderline">
+          <div class="bold-card-head"><span class="bold-ordinal" aria-hidden="true">05</span><h3>Underlined Bold Sans</h3><span class="bold-best"><span class="fv-sr">Best for </span>Emphasis</span></div>
+          <p class="fv-preview">𝗛̲𝗲̲𝗹̲𝗹̲𝗼̲ 𝟮̲𝟰̲</p>
+          <button type="button">Copy <span class="fv-sr">underlined bold sans</span></button>
+        </article>
+        <article class="fv-result" data-style="boldScript">
+          <div class="bold-card-head"><span class="bold-ordinal" aria-hidden="true">06</span><h3>Bold Script</h3><span class="bold-best"><span class="fv-sr">Best for </span>Names</span></div>
+          <p class="fv-preview">𝓗𝓮𝓵𝓵𝓸 𝟐𝟒</p>
+          <button type="button">Copy <span class="fv-sr">bold script</span></button>
+        </article>
+        <article class="fv-result" data-style="boldFraktur">
+          <div class="bold-card-head"><span class="bold-ordinal" aria-hidden="true">07</span><h3>Bold Fraktur</h3><span class="bold-best"><span class="fv-sr">Best for </span>Gaming</span></div>
+          <p class="fv-preview">𝕳𝖊𝖑𝖑𝖔 𝟐𝟒</p>
+          <button type="button">Copy <span class="fv-sr">bold Fraktur</span></button>
+        </article>
       </div>
       <p class="fv-status" role="status"></p>
-      <noscript><p>Enable JavaScript for live previews. You can still select and copy the samples above.</p></noscript>
+      <noscript><p>Enable JavaScript for live previews and copy buttons. You can still select and copy the samples above.</p></noscript>
     </form>
-    <section class="fv-guide" aria-labelledby="bold-guide">
-      <h2 id="bold-guide">Which bold style should I copy?</h2>
-      <ul>
-        <li><strong>Bold serif:</strong> <code>𝐒𝐭𝐮𝐝𝐢𝐨 𝟐𝟒</code> gives a display name a traditional look.</li>
-        <li><strong>Bold sans serif:</strong> <code>𝗡𝗲𝘄 𝘁𝗼𝗱𝗮𝘆</code> makes a clean caption opener.</li>
-        <li><strong>Bold italic serif:</strong> <code>𝑵𝒆𝒘 𝒕𝒐𝒅𝒂𝒚</code> adds slanted emphasis with serif letterforms.</li>
-        <li><strong>Bold italic sans serif:</strong> <code>𝙉𝙚𝙬 𝙩𝙤𝙙𝙖𝙮</code> gives the same phrase a simpler slanted look. Both italic styles leave digits unchanged.</li>
-        <li><strong>Underlined bold:</strong> <code>𝗡̲𝗲̲𝘄̲</code> adds a Unicode underline to bold letters and digits. Check it after pasting, since the underline can render differently across apps.</li>
+
+    <section class="fv-guide bold-guide-wide bold-examples-section" id="bold-examples" aria-labelledby="bold-examples-heading">
+      <h2 id="bold-examples-heading">Ready-to-Copy Bold Text Examples</h2>
+      <p>These fourteen lines show how the bold font generator handles real bios, captions and names. Click or tap a line to select the whole phrase, then copy it — or type your own wording in the generator above for all seven styles.</p>
+      <ul class="bold-examples">
+          <li><span class="bold-example-use">Instagram caption</span><code>𝗡𝗲𝘄 𝗱𝗿𝗼𝗽 𝘁𝗼𝗱𝗮𝘆</code></li>
+          <li><span class="bold-example-use">Display name</span><code>𝐒𝐭𝐮𝐝𝐢𝐨 𝟐𝟒</code></li>
+          <li><span class="bold-example-use">Profile intro</span><code>𝙒𝙚𝙡𝙘𝙤𝙢𝙚 𝙩𝙤 𝙢𝙮 𝙥𝙖𝙜𝙚</code></li>
+          <li><span class="bold-example-use">Story header</span><code>𝗡̲𝗼̲𝘄̲ 𝗯̲𝗼̲𝗼̲𝗸̲𝗶̲𝗻̲𝗴̲ 𝟮̲𝟬̲𝟮̲𝟲̲</code></li>
+          <li><span class="bold-example-use">Name signature</span><code>𝓐𝓵𝓮𝔁 𝓡𝓲𝓿𝓮𝓻𝓪</code></li>
+          <li><span class="bold-example-use">Gaming tag</span><code>𝕹𝖎𝖌𝖍𝖙 𝕽𝖆𝖎𝖉</code></li>
+          <li><span class="bold-example-use">Bio line</span><code>𝐆𝐨𝐨𝐝 𝐯𝐢𝐛𝐞𝐬 𝐨𝐧𝐥𝐲</code></li>
+          <li><span class="bold-example-use">TikTok hook</span><code>𝑹𝒆𝒂𝒅 𝒕𝒉𝒆 𝒄𝒂𝒑𝒕𝒊𝒐𝒏</code></li>
+          <li><span class="bold-example-use">YouTube banner</span><code>𝗖𝗵𝗮𝗽𝘁𝗲𝗿 𝟮</code></li>
+          <li><span class="bold-example-use">Discord status</span><code>𝗟𝗲𝘃𝗲𝗹 𝟭𝟬</code></li>
+          <li><span class="bold-example-use">Sale post</span><code>𝟓𝟎% 𝐨𝐟𝐟 𝐞𝐧𝐝𝐬 𝟏𝟐/𝟐𝟒</code></li>
+          <li><span class="bold-example-use">Story countdown</span><code>𝓗𝓪𝓹𝓹𝔂 𝓝𝓮𝔀 𝓨𝓮𝓪𝓻 𝟐𝟎𝟐𝟕</code></li>
+          <li><span class="bold-example-use">Fitness bio</span><code>𝑮𝒚𝒎 𝑫𝒂𝒚 𝟏</code></li>
+          <li><span class="bold-example-use">Link in bio</span><code>𝙇𝙞𝙣𝙠 𝙞𝙣 𝙗𝙞𝙤</code></li>
       </ul>
-      <p>These styles use Unicode characters, not rich-text formatting. They convert A–Z letters and leave punctuation and accented letters as typed. If your app offers native bold formatting, use that for longer text: it keeps the underlying letters unchanged for search and assistive technology. Need smaller lettering? The <a href="../tiny-text-generator/">Tiny Text Generator</a> makes small caps, superscript and subscript.</p>
+      <p>Each line mixes letters and digits in a single style; percentages and slashes stay exactly as typed, so a sale line such as <code>𝟓𝟎% 𝐨𝐟𝐟 𝐞𝐧𝐝𝐬 𝟏𝟐/𝟐𝟒</code> keeps its punctuation.</p>
     </section>
+
+    <section class="fv-guide bold-guide-wide" id="bold-letters-az" aria-labelledby="bold-letters-az-heading">
+      <h2 id="bold-letters-az-heading">Bold Fonts A–Z: Every Letter in 7 Styles</h2>
+      <p>Use this chart as a quick bold alphabet reference. Every row shows the uppercase and lowercase form of a letter in all seven styles, from bold serif and bold sans serif to bold script and bold Fraktur. Type above to preview a whole word, or copy single characters from the table.</p>
+      <div class="table-scroll" role="region" aria-label="Bold letters A to Z in seven styles, scroll horizontally" tabindex="0">
+        <table class="bold-az-table">
+          <thead>
+            <tr><th scope="col">Letter</th><th scope="col">Bold Serif</th><th scope="col">Bold Sans Serif</th><th scope="col">Bold Italic Serif</th><th scope="col">Bold Italic Sans Serif</th><th scope="col">Underlined Bold Sans</th><th scope="col">Bold Script</th><th scope="col">Bold Fraktur</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">A a</th><td><span class="fv-script">𝐀 𝐚</span></td><td><span class="fv-script">𝗔 𝗮</span></td><td><span class="fv-script">𝑨 𝒂</span></td><td><span class="fv-script">𝘼 𝙖</span></td><td><span class="fv-script">𝗔̲ 𝗮̲</span></td><td><span class="fv-script">𝓐 𝓪</span></td><td><span class="fv-script">𝕬 𝖆</span></td></tr>
+            <tr><th scope="row">B b</th><td><span class="fv-script">𝐁 𝐛</span></td><td><span class="fv-script">𝗕 𝗯</span></td><td><span class="fv-script">𝑩 𝒃</span></td><td><span class="fv-script">𝘽 𝙗</span></td><td><span class="fv-script">𝗕̲ 𝗯̲</span></td><td><span class="fv-script">𝓑 𝓫</span></td><td><span class="fv-script">𝕭 𝖇</span></td></tr>
+            <tr><th scope="row">C c</th><td><span class="fv-script">𝐂 𝐜</span></td><td><span class="fv-script">𝗖 𝗰</span></td><td><span class="fv-script">𝑪 𝒄</span></td><td><span class="fv-script">𝘾 𝙘</span></td><td><span class="fv-script">𝗖̲ 𝗰̲</span></td><td><span class="fv-script">𝓒 𝓬</span></td><td><span class="fv-script">𝕮 𝖈</span></td></tr>
+            <tr><th scope="row">D d</th><td><span class="fv-script">𝐃 𝐝</span></td><td><span class="fv-script">𝗗 𝗱</span></td><td><span class="fv-script">𝑫 𝒅</span></td><td><span class="fv-script">𝘿 𝙙</span></td><td><span class="fv-script">𝗗̲ 𝗱̲</span></td><td><span class="fv-script">𝓓 𝓭</span></td><td><span class="fv-script">𝕯 𝖉</span></td></tr>
+            <tr><th scope="row">E e</th><td><span class="fv-script">𝐄 𝐞</span></td><td><span class="fv-script">𝗘 𝗲</span></td><td><span class="fv-script">𝑬 𝒆</span></td><td><span class="fv-script">𝙀 𝙚</span></td><td><span class="fv-script">𝗘̲ 𝗲̲</span></td><td><span class="fv-script">𝓔 𝓮</span></td><td><span class="fv-script">𝕰 𝖊</span></td></tr>
+            <tr><th scope="row">F f</th><td><span class="fv-script">𝐅 𝐟</span></td><td><span class="fv-script">𝗙 𝗳</span></td><td><span class="fv-script">𝑭 𝒇</span></td><td><span class="fv-script">𝙁 𝙛</span></td><td><span class="fv-script">𝗙̲ 𝗳̲</span></td><td><span class="fv-script">𝓕 𝓯</span></td><td><span class="fv-script">𝕱 𝖋</span></td></tr>
+            <tr><th scope="row">G g</th><td><span class="fv-script">𝐆 𝐠</span></td><td><span class="fv-script">𝗚 𝗴</span></td><td><span class="fv-script">𝑮 𝒈</span></td><td><span class="fv-script">𝙂 𝙜</span></td><td><span class="fv-script">𝗚̲ 𝗴̲</span></td><td><span class="fv-script">𝓖 𝓰</span></td><td><span class="fv-script">𝕲 𝖌</span></td></tr>
+            <tr><th scope="row">H h</th><td><span class="fv-script">𝐇 𝐡</span></td><td><span class="fv-script">𝗛 𝗵</span></td><td><span class="fv-script">𝑯 𝒉</span></td><td><span class="fv-script">𝙃 𝙝</span></td><td><span class="fv-script">𝗛̲ 𝗵̲</span></td><td><span class="fv-script">𝓗 𝓱</span></td><td><span class="fv-script">𝕳 𝖍</span></td></tr>
+            <tr><th scope="row">I i</th><td><span class="fv-script">𝐈 𝐢</span></td><td><span class="fv-script">𝗜 𝗶</span></td><td><span class="fv-script">𝑰 𝒊</span></td><td><span class="fv-script">𝙄 𝙞</span></td><td><span class="fv-script">𝗜̲ 𝗶̲</span></td><td><span class="fv-script">𝓘 𝓲</span></td><td><span class="fv-script">𝕴 𝖎</span></td></tr>
+            <tr><th scope="row">J j</th><td><span class="fv-script">𝐉 𝐣</span></td><td><span class="fv-script">𝗝 𝗷</span></td><td><span class="fv-script">𝑱 𝒋</span></td><td><span class="fv-script">𝙅 𝙟</span></td><td><span class="fv-script">𝗝̲ 𝗷̲</span></td><td><span class="fv-script">𝓙 𝓳</span></td><td><span class="fv-script">𝕵 𝖏</span></td></tr>
+            <tr><th scope="row">K k</th><td><span class="fv-script">𝐊 𝐤</span></td><td><span class="fv-script">𝗞 𝗸</span></td><td><span class="fv-script">𝑲 𝒌</span></td><td><span class="fv-script">𝙆 𝙠</span></td><td><span class="fv-script">𝗞̲ 𝗸̲</span></td><td><span class="fv-script">𝓚 𝓴</span></td><td><span class="fv-script">𝕶 𝖐</span></td></tr>
+            <tr><th scope="row">L l</th><td><span class="fv-script">𝐋 𝐥</span></td><td><span class="fv-script">𝗟 𝗹</span></td><td><span class="fv-script">𝑳 𝒍</span></td><td><span class="fv-script">𝙇 𝙡</span></td><td><span class="fv-script">𝗟̲ 𝗹̲</span></td><td><span class="fv-script">𝓛 𝓵</span></td><td><span class="fv-script">𝕷 𝖑</span></td></tr>
+            <tr><th scope="row">M m</th><td><span class="fv-script">𝐌 𝐦</span></td><td><span class="fv-script">𝗠 𝗺</span></td><td><span class="fv-script">𝑴 𝒎</span></td><td><span class="fv-script">𝙈 𝙢</span></td><td><span class="fv-script">𝗠̲ 𝗺̲</span></td><td><span class="fv-script">𝓜 𝓶</span></td><td><span class="fv-script">𝕸 𝖒</span></td></tr>
+            <tr><th scope="row">N n</th><td><span class="fv-script">𝐍 𝐧</span></td><td><span class="fv-script">𝗡 𝗻</span></td><td><span class="fv-script">𝑵 𝒏</span></td><td><span class="fv-script">𝙉 𝙣</span></td><td><span class="fv-script">𝗡̲ 𝗻̲</span></td><td><span class="fv-script">𝓝 𝓷</span></td><td><span class="fv-script">𝕹 𝖓</span></td></tr>
+            <tr><th scope="row">O o</th><td><span class="fv-script">𝐎 𝐨</span></td><td><span class="fv-script">𝗢 𝗼</span></td><td><span class="fv-script">𝑶 𝒐</span></td><td><span class="fv-script">𝙊 𝙤</span></td><td><span class="fv-script">𝗢̲ 𝗼̲</span></td><td><span class="fv-script">𝓞 𝓸</span></td><td><span class="fv-script">𝕺 𝖔</span></td></tr>
+            <tr><th scope="row">P p</th><td><span class="fv-script">𝐏 𝐩</span></td><td><span class="fv-script">𝗣 𝗽</span></td><td><span class="fv-script">𝑷 𝒑</span></td><td><span class="fv-script">𝙋 𝙥</span></td><td><span class="fv-script">𝗣̲ 𝗽̲</span></td><td><span class="fv-script">𝓟 𝓹</span></td><td><span class="fv-script">𝕻 𝖕</span></td></tr>
+            <tr><th scope="row">Q q</th><td><span class="fv-script">𝐐 𝐪</span></td><td><span class="fv-script">𝗤 𝗾</span></td><td><span class="fv-script">𝑸 𝒒</span></td><td><span class="fv-script">𝙌 𝙦</span></td><td><span class="fv-script">𝗤̲ 𝗾̲</span></td><td><span class="fv-script">𝓠 𝓺</span></td><td><span class="fv-script">𝕼 𝖖</span></td></tr>
+            <tr><th scope="row">R r</th><td><span class="fv-script">𝐑 𝐫</span></td><td><span class="fv-script">𝗥 𝗿</span></td><td><span class="fv-script">𝑹 𝒓</span></td><td><span class="fv-script">𝙍 𝙧</span></td><td><span class="fv-script">𝗥̲ 𝗿̲</span></td><td><span class="fv-script">𝓡 𝓻</span></td><td><span class="fv-script">𝕽 𝖗</span></td></tr>
+            <tr><th scope="row">S s</th><td><span class="fv-script">𝐒 𝐬</span></td><td><span class="fv-script">𝗦 𝘀</span></td><td><span class="fv-script">𝑺 𝒔</span></td><td><span class="fv-script">𝙎 𝙨</span></td><td><span class="fv-script">𝗦̲ 𝘀̲</span></td><td><span class="fv-script">𝓢 𝓼</span></td><td><span class="fv-script">𝕾 𝖘</span></td></tr>
+            <tr><th scope="row">T t</th><td><span class="fv-script">𝐓 𝐭</span></td><td><span class="fv-script">𝗧 𝘁</span></td><td><span class="fv-script">𝑻 𝒕</span></td><td><span class="fv-script">𝙏 𝙩</span></td><td><span class="fv-script">𝗧̲ 𝘁̲</span></td><td><span class="fv-script">𝓣 𝓽</span></td><td><span class="fv-script">𝕿 𝖙</span></td></tr>
+            <tr><th scope="row">U u</th><td><span class="fv-script">𝐔 𝐮</span></td><td><span class="fv-script">𝗨 𝘂</span></td><td><span class="fv-script">𝑼 𝒖</span></td><td><span class="fv-script">𝙐 𝙪</span></td><td><span class="fv-script">𝗨̲ 𝘂̲</span></td><td><span class="fv-script">𝓤 𝓾</span></td><td><span class="fv-script">𝖀 𝖚</span></td></tr>
+            <tr><th scope="row">V v</th><td><span class="fv-script">𝐕 𝐯</span></td><td><span class="fv-script">𝗩 𝘃</span></td><td><span class="fv-script">𝑽 𝒗</span></td><td><span class="fv-script">𝙑 𝙫</span></td><td><span class="fv-script">𝗩̲ 𝘃̲</span></td><td><span class="fv-script">𝓥 𝓿</span></td><td><span class="fv-script">𝖁 𝖛</span></td></tr>
+            <tr><th scope="row">W w</th><td><span class="fv-script">𝐖 𝐰</span></td><td><span class="fv-script">𝗪 𝘄</span></td><td><span class="fv-script">𝑾 𝒘</span></td><td><span class="fv-script">𝙒 𝙬</span></td><td><span class="fv-script">𝗪̲ 𝘄̲</span></td><td><span class="fv-script">𝓦 𝔀</span></td><td><span class="fv-script">𝖂 𝖜</span></td></tr>
+            <tr><th scope="row">X x</th><td><span class="fv-script">𝐗 𝐱</span></td><td><span class="fv-script">𝗫 𝘅</span></td><td><span class="fv-script">𝑿 𝒙</span></td><td><span class="fv-script">𝙓 𝙭</span></td><td><span class="fv-script">𝗫̲ 𝘅̲</span></td><td><span class="fv-script">𝓧 𝔁</span></td><td><span class="fv-script">𝖃 𝖝</span></td></tr>
+            <tr><th scope="row">Y y</th><td><span class="fv-script">𝐘 𝐲</span></td><td><span class="fv-script">𝗬 𝘆</span></td><td><span class="fv-script">𝒀 𝒚</span></td><td><span class="fv-script">𝙔 𝙮</span></td><td><span class="fv-script">𝗬̲ 𝘆̲</span></td><td><span class="fv-script">𝓨 𝔂</span></td><td><span class="fv-script">𝖄 𝖞</span></td></tr>
+            <tr><th scope="row">Z z</th><td><span class="fv-script">𝐙 𝐳</span></td><td><span class="fv-script">𝗭 𝘇</span></td><td><span class="fv-script">𝒁 𝒛</span></td><td><span class="fv-script">𝙕 𝙯</span></td><td><span class="fv-script">𝗭̲ 𝘇̲</span></td><td><span class="fv-script">𝓩 𝔃</span></td><td><span class="fv-script">𝖅 𝖟</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="bold-table-note">On a phone, swipe the table sideways to see all seven style columns. The Letter column stays pinned while you scroll.</p>
+    </section>
+
+    <section class="fv-guide" id="what-is-bold-font-generator" aria-labelledby="what-is-bold-font-generator-heading">
+      <h2 id="what-is-bold-font-generator-heading">What Is a Bold Font Generator?</h2>
+      <p>A bold font generator is a browser tool that turns ordinary letters into Unicode characters that already look bold. Instead of changing the font on your device, it swaps each A–Z letter and 0–9 digit for a bold-style character from the Unicode Mathematical Alphanumeric Symbols block. The result is still plain text, so you can copy and paste it into a bio, caption, comment or display name that has no bold button.</p>
+      <p>FancyFonty’s bold text generator previews seven styles at once: bold serif, bold sans serif, bold italic serif, bold italic sans serif, underlined bold sans, bold script and bold Fraktur. Because the output is made of characters rather than a downloadable font file, there is nothing to install and no account to create. You can also use it as a bold name generator for profile names, gamer tags and story headers.</p>
+      <p>What stays the same? Spaces, punctuation, emoji, accented letters such as é and letters from other alphabets are left as typed, because Unicode does not define bold forms for them. Only basic Latin letters and Western digits are converted. That trade-off is why bold text is best for short, eye-catching phrases — and why important details such as links, prices and contact information should stay in normal lettering.</p>
+    </section>
+
+    <section class="fv-guide bold-guide-wide" id="bold-vs-bold-formatting" aria-labelledby="bold-vs-bold-heading">
+      <h2 id="bold-vs-bold-heading">Bold Font vs Bold Formatting: What’s the Difference?</h2>
+      <p>Unicode bold and native bold formatting look similar on screen but behave very differently after you hit send or save. This table compares the bold copy-and-paste method used above with the bold button in apps such as Word, Google Docs and Notion, plus Markdown.</p>
+      <div class="table-scroll" role="region" aria-label="Unicode bold versus native bold formatting table, scroll horizontally" tabindex="0">
+        <table class="bold-compare-table">
+          <colgroup><col class="bold-col-thin"><col><col></colgroup>
+          <thead>
+            <tr><th scope="col">Question</th><th scope="col">Unicode bold (this generator)</th><th scope="col">Native bold formatting (Ctrl/Cmd+B or Markdown)</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">What it is</th><td>Real Unicode characters that look bold, such as 𝐁𝐨𝐥𝐝</td><td>Formatting saved on ordinary letters, such as <strong>Bold</strong></td></tr>
+            <tr><th scope="row">How to apply it</th><td>Copy a preview from this generator and paste it as plain text</td><td><code>Ctrl+B</code> / <code>Cmd+B</code>, the Format menu, or Markdown <code>**text**</code></td></tr>
+            <tr><th scope="row">Works in</th><td>Instagram bio, TikTok caption, Discord display name, chat fields that accept Unicode</td><td>Word, Google Docs, Notion, email, Discord messages, Reddit and WhatsApp formatted text</td></tr>
+            <tr><th scope="row">Numbers</th><td>Digits 0–9 become bold in all seven styles on this page</td><td>Bold applies to whatever you select, including numbers</td></tr>
+            <tr><th scope="row">Search &amp; screen readers</th><td>May be read oddly or fail to match in-app search and hashtags</td><td>Normal letters, so search, hashtags and screen readers work as usual</td></tr>
+            <tr><th scope="row">Fields that reject it</th><td>Usernames, handles, some games and forms that filter non-standard characters</td><td>Plain-text fields that do not support rich formatting</td></tr>
+            <tr><th scope="row">Best for</th><td>Short labels, bios, captions, display names and comments</td><td>Long text, documents, prices and anything important</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="bold-table-note">In Markdown apps such as Discord, Reddit, GitHub and Notion, wrap words in double asterisks like <code>**bold text**</code> for native bold. In WhatsApp, single asterisks such as <code>*bold*</code> do the job.</p>
+      <p>Use Unicode bold for short accents in plain-text fields. Use native bold for documents, long paragraphs, prices and anything people need to search, copy accurately or hear clearly in a screen reader.</p>
+    </section>
+
+    <section class="fv-guide" id="bold-styles-explained" aria-labelledby="bold-styles-heading">
+      <h2 id="bold-styles-heading">Bold Styles Explained: Serif, Sans, Italic, Script and Fraktur</h2>
+      <p>All seven styles convert A–Z letters and 0–9 digits; they differ in personality and how widely devices render them. Start with bold serif or bold sans serif when you want maximum compatibility, then move to the decorative styles for names and headings.</p>
+      <h3>01 · Bold Serif</h3>
+      <p><code>𝐁𝐨𝐥𝐝 𝐒𝐞𝐫𝐢𝐟 𝟐𝟒</code> — a classic bookish weight with visible serifs, close to a heavy Times or Georgia. It suits display names, quote graphics and headings that need a traditional, trustworthy tone. Because the letter shapes stay close to normal text, bold serif is one of the two safest choices across phones and apps.</p>
+      <h3>02 · Bold Sans Serif</h3>
+      <p><code>𝗕𝗼𝗹𝗱 𝗦𝗮𝗻𝘀 𝟮𝟰</code> — a clean, modern weight without serifs. It is the most readable bold style at small sizes, so it works well for captions, comments, Discord display names and short emphasis inside a message. If you only remember one style, pick this one.</p>
+      <h3>03 · Bold Italic Serif</h3>
+      <p><code>𝑩𝒐𝒍𝒅 𝑰𝒕𝒂𝒍𝒊𝒄 𝟐𝟒</code> — slanted bold serif letters with a strong editorial voice. Use it for quotes, taglines and pull lines where you want emphasis plus movement. Digits reuse the bold serif forms, so <code>24</code> becomes <code>𝟐𝟒</code> rather than staying plain.</p>
+      <h3>04 · Bold Italic Sans Serif</h3>
+      <p><code>𝘽𝙤𝙡𝙙 𝙄𝙩𝙖𝙡𝙞𝙘 𝙎𝙖𝙣𝙨 𝟮𝟰</code> — the sans serif counterpart: slanted, bold and geometric. It gives short labels and hooks a punchy, poster-like look without the fuss of script. Keep it to a few words, since long italic passages slow reading at phone size.</p>
+      <h3>05 · Underlined Bold Sans</h3>
+      <p><code>𝗨̲𝗻̲𝗱̲𝗲̲𝗿̲𝗹̲𝗶̲𝗻̲𝗲̲𝗱̲ 𝗕̲𝗼̲𝗹̲𝗱̲ 𝟮̲𝟰̲</code> — bold sans serif with a combining low line attached under every converted letter and digit. It reads like a hand-underlined heading, which makes it useful for story headers and warnings. The underline relies on combining marks, so check it after pasting: some apps render it unevenly, add line spacing or drop it.</p>
+      <h3>06 · Bold Script</h3>
+      <p><code>𝓑𝓸𝓵𝓭 𝓢𝓬𝓻𝓲𝓹𝓽 𝟐𝟒</code> — thick, connected brush script that feels like hand lettering. It shines in signatures, names, logos and short bio lines. Compare it with the regular-weight <a href="../cursive-text-generator/">Cursive Text Generator</a> if you want the same flowing shapes with thinner strokes; bold script is heavier but less legible in long sentences.</p>
+      <h3>07 · Bold Fraktur</h3>
+      <p><code>𝕭𝖔𝖑𝖉 𝕱𝖗𝖆𝖐𝖙𝖚𝖗 𝟐𝟒</code> — heavy blackletter also known as bold Gothic or bold Fraktur. It brings medieval and tattoo-style character to gaming names, merch and short titles. It is the hardest of the seven to read at small sizes, so reserve it for a couple of words. The <a href="../gothic-font-generator/">Gothic Font Generator</a> compares regular and bold Fraktur with decorative frames, and the <a href="../tiny-text-generator/">Tiny Text Generator</a> covers small caps, superscript and subscript if you want the opposite effect.</p>
+      <p>Stroke weight aside, the main practical difference is coverage: all seven styles cover the full alphabet and digits, while accented letters, punctuation, emoji and non-Latin scripts remain unchanged. For more bio-ready wording, browse the <a href="../instagram-bio-fonts/">Instagram Bio Fonts</a> page.</p>
+    </section>
+
+    <section class="fv-guide" id="how-to-make-bold-text" aria-labelledby="how-to-heading">
+      <h2 id="how-to-heading">How to Make Bold Text and Copy It</h2>
+      <ol>
+        <li><strong>Type or paste your words</strong> in the text box above, up to 500 characters. Tap an example button to load an editable sample.</li>
+        <li><strong>Compare the seven previews.</strong> Each card shows the same phrase in a different bold style, with numbers converted too.</li>
+        <li><strong>Press Copy under the style you like.</strong> The button flashes “Copied” for about two seconds and the status line announces which style was copied.</li>
+        <li><strong>Paste it into your app.</strong> On a phone, tap and hold the field and choose Paste; on a computer, press <code>Ctrl+V</code> or <code>Cmd+V</code>. Check the result before saving, especially with underlined bold, script and Fraktur.</li>
+      </ol>
+      <h3>If automatic copy is blocked</h3>
+      <p>Some browsers restrict clipboard access. When that happens, the status line says automatic copy failed and the preview text is selected instead — use your device’s copy command. You can also select the preview manually with a mouse or long-press.</p>
+      <h3>Bold text on phones and computers</h3>
+      <p>On iPhone, iPad and Android, paste into a bio, caption or chat field with the standard tap-and-hold menu. On Windows and Mac, use <code>Ctrl+V</code> or <code>Cmd+V</code>. If the text pastes as plain letters, the destination may strip Unicode; try a different field or use the app’s own bold button for that spot.</p>
+    </section>
+
+    <section class="fv-guide bold-guide-wide" id="where-bold-text-works" aria-labelledby="where-bold-works-heading">
+      <h2 id="where-bold-works-heading">Where Bold Text Works (and Where It Doesn’t)</h2>
+      <p>Unicode bold pastes into most fields that accept plain text, but each app decides whether it keeps those characters after saving. Native bold buttons are often better for long text; the table below covers where the copy-and-paste styles are most useful.</p>
+      <div class="table-scroll" role="region" aria-label="Where bold text works by app, scroll horizontally" tabindex="0">
+        <table class="bold-platform-table">
+          <colgroup><col class="bold-col-app"><col><col></colgroup>
+          <thead>
+            <tr><th scope="col">App</th><th scope="col">Where Unicode bold works</th><th scope="col">Limits and native options</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Instagram</th><td>Bio, captions, comments and stories</td><td>No bold button, and @usernames plus links stay in plain characters. Keep the styled phrase short; long bold lines wrap and are slower to read.</td></tr>
+            <tr><th scope="row">TikTok</th><td>Bio, captions and comments</td><td>Usernames stay plain. The bio limit is short (80 characters), so spend it on a few words rather than a whole sentence.</td></tr>
+            <tr><th scope="row">Discord</th><td>Display names, server nicknames and messages</td><td>Usernames stay plain, and nicknames cap at 32 characters. Messages also support native Markdown: wrap words in double asterisks, like <code>**bold**</code>.</td></tr>
+            <tr><th scope="row">WhatsApp</th><td>Messages and status text</td><td>Chats have native bold with single asterisks, like <code>*bold*</code>. Profile names and older phones may show styled letters differently.</td></tr>
+            <tr><th scope="row">Telegram</th><td>Messages, profile names and channel titles</td><td>Messages support native bold via <code>**text**</code> or the formatting menu. Unicode bold is handy for names and channel titles where formatting is unavailable.</td></tr>
+            <tr><th scope="row">X (Twitter)</th><td>Display name, posts and bio</td><td>Handles only accept letters, numbers and underscores. Keep the styled part to a name or a short hook in the post itself.</td></tr>
+            <tr><th scope="row">Facebook</th><td>Posts, comments and bio</td><td>Profile names follow real-name rules and restrict special characters. Styled text works in post copy and comments instead.</td></tr>
+            <tr><th scope="row">YouTube</th><td>Channel names, video titles and comments</td><td>Handles stay plain. Keep video titles readable; save bold for one emphasis word so click-through and search are not hurt.</td></tr>
+            <tr><th scope="row">Roblox &amp; games</th><td>Some display names, chat and guild tags</td><td>Usernames usually reject Unicode. Filters, length limits and font support vary by game, so test a free display name before buying a rename.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="bold-table-note">Rules change as apps update their filters. Test a short phrase in the exact field you plan to use, and keep usernames, handles and links in ordinary characters.</p>
+    </section>
+
+    <section class="fv-guide" id="bold-text-not-working" aria-labelledby="bold-fixes-heading">
+      <h2 id="bold-fixes-heading">Bold Text Not Working? Fixes for Common Problems</h2>
+      <p>If the bold letters look wrong or disappear, the tool almost never is the cause. Here are the usual reasons and the quickest fix for each.</p>
+      <h3>Boxes, question marks or blank spaces</h3>
+      <p>Empty rectangles mean the font on that device or inside that app does not include the bold glyph. Bold serif and bold sans serif live in the most widely supported Unicode blocks and rarely fail on current phones and computers. Bold script, bold Fraktur and underlined bold use less common characters, so test them on the phone or computer where you will post and switch back to Bold Sans if needed.</p>
+      <h3>Some letters stay normal or accented letters do not change</h3>
+      <p>The converter only replaces A–Z letters and 0–9 digits. Accented letters such as é, punctuation, emoji and other scripts have no bold counterparts in this block, so they stay exactly as typed. <code>Café 24</code> therefore becomes <code>𝐂𝐚𝐟é 𝟐𝟒</code> in bold serif, not a fully bold string.</p>
+      <h3>An app strips or rejects the bold text</h3>
+      <p>Usernames, handles, real-name fields and some games filter out non-standard characters when you save. If the text reverts to normal letters after you tap Done or Save, that field blocks Unicode — use plain letters there and put the bold phrase in a bio, caption, display name or message instead.</p>
+      <h3>Underlined bold looks broken or uneven</h3>
+      <p>Underlined bold adds a combining low line (U+0332) to every letter and digit. Depending on the app’s font, the line can sit at slightly different heights, break around spaces or add extra line spacing. If it looks messy, copy the phrase in Bold Sans Serif; you can underline it with the app’s own formatting if you need a line.</p>
+      <h3>Copied text pastes as plain letters</h3>
+      <p>First check that the button showed “Copied” and the status line named the style. If it did, the destination field is probably stripping or normalizing the characters. Rich-text editors sometimes convert styled characters back to ordinary letters; paste into a plain-text field, or use native bold in that app. Re-copy from the preview if you edited your text afterwards.</p>
+      <h3>Search, hashtags or screen readers skip the phrase</h3>
+      <p>Unicode bold letters are technically different characters from normal ones. In-app search and hashtags may not match them, and screen readers can read them letter by letter or skip them. Keep your name, links, key search terms and important instructions in normal text, and limit bold to a short accent.</p>
+    </section>
+
+    <section class="fv-guide" id="bold-faq" aria-labelledby="bold-faq-heading">
+      <h2 id="bold-faq-heading">Bold Font Generator FAQ</h2>
+      <h3>How do I use this bold font generator?</h3>
+      <p>Type or paste your text in the box above, compare the seven live previews, then select Copy under the style you like and paste it into your bio, caption, display name or message. The button briefly shows Copied and the style name is announced for screen readers.</p>
+      <h3>Is this bold font generator free to use?</h3>
+      <p>Yes. It is free, needs no signup and runs entirely in your browser. Your text is never uploaded, so you can make as many bold names, bios and captions as you like.</p>
+      <h3>Does the generator make numbers bold too?</h3>
+      <p>Yes. All seven styles convert digits 0–9 as well as A–Z letters, so a phrase such as Studio 24 stays bold in the numbers too. Accented letters, punctuation, emoji and other scripts stay as typed.</p>
+      <h3>What is the difference between Unicode bold and Ctrl+B?</h3>
+      <p>Unicode bold swaps letters for characters that already look bold and paste as plain text wherever those characters are allowed. Ctrl+B or Cmd+B applies rich-text formatting stored by the app, which is better for documents and long passages; Unicode bold is for bios, captions and display names.</p>
+      <h3>Does bold text work on Instagram?</h3>
+      <p>Yes. Pasted Unicode bold works in Instagram bios, captions, comments and stories, which have no bold button. Your @username and links stay in ordinary characters, so keep styled phrases short and easy to read.</p>
+      <h3>Does bold text work on Discord and WhatsApp?</h3>
+      <p>On Discord, Unicode bold works in display names, server nicknames and messages, and messages also accept native **bold** Markdown. On WhatsApp, use native *bold* in chats or paste Unicode bold; profile fields and older phones may render it differently.</p>
+      <h3>Why do some bold characters show as boxes?</h3>
+      <p>Boxes mean the device or app font is missing a glyph. Bold serif and bold sans are the safest picks; bold script, Fraktur and underlined bold use less common characters, so test them on the device where you plan to post.</p>
+      <h3>Why do my accented letters and emoji stay normal?</h3>
+      <p>Unicode has no bold versions for accented letters, emoji or most punctuation, so the generator leaves them unchanged. Only A–Z letters and 0–9 digits are replaced, which is why Café 24 becomes 𝐂𝐚𝐟é 𝟐𝟒 rather than a fully bold string.</p>
+      <h3>Can I use bold text in usernames and handles?</h3>
+      <p>No. Instagram, TikTok, Discord, X and YouTube usernames or handles only accept standard letters, numbers and a few punctuation marks. Unicode bold is meant for display names, bios, captions, comments and messages instead.</p>
+      <h3>Is underlined bold safe to paste everywhere?</h3>
+      <p>Underlined bold adds a combining underline to each bold sans letter and digit. It can look uneven, clip or add extra line spacing depending on the app font, so check it after pasting and switch to Bold Sans if the underline looks broken.</p>
+      <h3>Will bold text affect search or screen readers?</h3>
+      <p>Unicode bold letters are separate characters, so in-app search and hashtags may not match them and screen readers may read them letter by letter. Keep names, links, prices and important instructions in normal text and use bold for short accents.</p>
+      <h3>Can I use bold text in Roblox or game names?</h3>
+      <p>Some games and Roblox display names allow Unicode bold, but filters and length limits vary and change. Usernames usually reject it, so test a free display name or chat message before spending a rename token.</p>
+    </section>
+
+    <nav class="fv-tool-directory bold-related" aria-labelledby="bold-related-heading">
+      <h2 id="bold-related-heading">Related text tools to pair with bold fonts</h2>
+      <p>Keep the bold phrase short and use these tools for the rest of the bio, caption or message.</p>
+      <ul>
+        <li><a href="../tiny-text-generator/"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-tiny"></use></svg>Tiny Text Generator</a><p>Pair bold headings with small caps, superscript or subscript lines.</p></li>
+        <li><a href="../cursive-text-generator/"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-cursive"></use></svg>Cursive Text Generator</a><p>Compare regular and bold Unicode script for names and signatures.</p></li>
+        <li><a href="../gothic-font-generator/"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-gothic"></use></svg>Gothic Font Generator</a><p>Try regular and bold Fraktur with brackets, diamonds or frames.</p></li>
+        <li><a href="../instagram-bio-fonts/"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-bio"></use></svg>Instagram Bio Fonts</a><p>See editable bio examples and which styles paste safely.</p></li>
+        <li><a href="../cute-fancy-text/"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-cute"></use></svg>Cute Fancy Text</a><p>Frame captions with hearts, stars, bows and soft script.</p></li>
+        <li><a href="../kaomoji/"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-kaomoji"></use></svg>Kaomoji &amp; Japanese Emoticons</a><p>Add text faces and reactions beside your bold lines.</p></li>
+      </ul>
+    </nav>
+
     <nav class="fv-tool-directory" aria-labelledby="tool-directory-heading">
       <h2 id="tool-directory-heading">Find the right style for your text</h2>
       <p>Pick a tool, try your own words, and copy a style you like.</p>
@@ -86,7 +482,7 @@
         <li><a href="../type-studio/transparent-text-generator/"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-transparent"></use></svg>Transparent Text Generator</a><p>Preview and download your lettering as a transparent PNG.</p></li>
         <li><a href="../type-studio/fancy-letters/"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-letters"></use></svg>Fancy Letters A–Z</a><p>Choose an uppercase letter and copy it in one of five Unicode styles.</p></li>
         <li><a href="../gothic-font-generator/"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-gothic"></use></svg>Gothic Font Generator</a><p>Compare regular and bold Fraktur blackletter.</p></li>
-        <li><a href="./" aria-current="page"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-bold"></use></svg>Bold Font Generator</a><p>Copy bold serif, sans serif or italic text.</p></li>
+        <li><a href="./" aria-current="page"><svg class="fv-tool-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../tool-icons.svg#i-bold"></use></svg>Bold Font Generator</a><p>Copy 7 bold Unicode styles, numbers included.</p></li>
       </ul>
     </nav>
   </main>
@@ -99,8 +495,8 @@
       <div class="fv-footer-group">
         <p class="fv-footer-label">Related tools</p>
         <div class="fv-footer-pills">
+          <a href="../tiny-text-generator/">Tiny Text Generator</a>
           <a href="../instagram-bio-fonts/">Instagram Bio Fonts</a>
-          <a href="../gothic-font-generator/">Gothic Font Generator</a>
         </div>
       </div>
       <div class="fv-footer-group">
