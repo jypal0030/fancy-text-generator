@@ -156,9 +156,25 @@ function init() {
   const faces = document.querySelector('#face-workbench');
   if (faces) {
     const status = faces.querySelector('#face-status');
-    faces.addEventListener('click', (event) => {
-      const button = event.target.closest('button');
-      if (button) copyText(button.textContent, status, button);
+    let activeFace;
+    let faceTimer;
+    let faceRequest = 0;
+    const resetFace = () => {
+      if (!activeFace) return;
+      activeFace.removeAttribute('data-copied');
+      activeFace = null;
+    };
+    faces.addEventListener('click', async (event) => {
+      const button = event.target.closest('button[data-face]');
+      if (!button || !faces.contains(button)) return;
+      const request = ++faceRequest;
+      clearTimeout(faceTimer);
+      resetFace();
+      const copied = await copyText(button.dataset.face ?? button.textContent, status, button, button.dataset.name || 'Kaomoji');
+      if (!copied || request !== faceRequest) return;
+      activeFace = button;
+      button.setAttribute('data-copied', '');
+      faceTimer = setTimeout(resetFace, 1800);
     });
   }
 }

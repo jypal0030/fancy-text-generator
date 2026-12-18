@@ -2,61 +2,82 @@ function initSearch() {
   const workbench = document.getElementById('face-workbench');
   const input = document.getElementById('face-search');
   const empty = document.getElementById('face-empty');
+  const count = document.getElementById('face-count');
   const results = document.getElementById('face-results-status');
-  if (!workbench || !input || !empty || !results) return;
+  const copyStatus = document.getElementById('face-status');
+  if (!workbench || !input || !empty || !count || !results) return;
 
-  const normalize = value => value.normalize('NFC').toLowerCase().trim();
-  const individualTags = new Map([
-    ['(=^･ω･^=)', 'cat kitten'],
-    ['U･ᴥ･U', 'dog puppy'],
-    ['ʕ•ᴥ•ʔ', 'bear'],
-    ['ᕕ( ᐛ )ᕗ', 'run running'],
-    ['(⊃‿⊂)', 'hide hiding'],
-    ['(・∀・)ゞ', 'salute roger that'],
-    ['¯\\_(ツ)_/¯', 'shrug confused']
-  ]);
-  const groups = Array.from(workbench.querySelectorAll('section[data-tags]'), section => ({
-    section,
-    buttons: Array.from(section.querySelectorAll('button'), button => {
-      const face = normalize(button.textContent);
-      const specific = individualTags.get(face);
-      const shared = section.dataset.tags;
-      const category = shared.startsWith('animals') ? 'animal animals cute' : 'action actions reaction reactions';
-      return { button, face, tags: normalize(specific ? `${category} ${specific}` : shared) };
-    })
-  }));
+  const normalize = (value) => value.normalize('NFC').toLowerCase().trim();
+  const allButtons = workbench.querySelectorAll('button[data-face]');
+  const totalFaces = allButtons.length;
+  const groups = Array.from(workbench.querySelectorAll('section.face-group[data-tags]'), (section) => {
+    const chip = workbench.querySelector(`.face-jumps a[href="#${section.id}"]`);
+    const buttons = Array.from(section.querySelectorAll('button[data-face]'), (button) => ({
+      button,
+      tile: button.parentElement,
+      text: normalize(`${button.dataset.face} ${button.dataset.tags || ''} ${button.dataset.name || ''}`),
+    }));
+    return { section, chip, buttons };
+  });
 
   function filter() {
-    const query = normalize(input.value);
-    const terms = query.split(/\s+/);
+    const raw = input.value.trim();
+    const terms = normalize(raw).split(/\s+/).filter(Boolean);
     let total = 0;
-    for (const { section, buttons } of groups) {
-      let count = 0;
-      for (const { button, face, tags } of buttons) {
-        const matches = !query || face.includes(query) || terms.every(term => tags.includes(term));
+    let visibleGroups = 0;
+    for (const { section, chip, buttons } of groups) {
+      let groupCount = 0;
+      for (const { button, tile, text } of buttons) {
+        const matches = terms.every((term) => text.includes(term));
         button.hidden = !matches;
-        if (matches) count++;
+        tile.hidden = !matches;
+        if (matches) groupCount++;
       }
-      section.hidden = count === 0;
-      total += count;
+      section.hidden = groupCount === 0;
+      if (chip) chip.hidden = groupCount === 0;
+      if (groupCount) visibleGroups++;
+      total += groupCount;
     }
     empty.hidden = total !== 0;
-    return total;
+    if (!raw) {
+      count.textContent = `${totalFaces} faces across ${groups.length} moods.`;
+    } else if (total === 1) {
+      count.textContent = `1 of ${totalFaces} faces matches “${raw}”.`;
+    } else {
+      count.textContent = `${total} of ${totalFaces} faces match “${raw}”.`;
+    }
+    return { total, visibleGroups, raw };
   }
 
   let announcement;
-  input.addEventListener('input', () => {
-    workbench.querySelector('#face-status').textContent = '';
-    const total = filter();
+  function announce(state) {
     clearTimeout(announcement);
     announcement = setTimeout(() => {
-      const message = total === 0
-        ? empty.textContent
-        : `${total} ${total === 1 ? 'face' : 'faces'} ${input.value.trim() ? 'found' : 'available'}.`;
+      const message = state.total === 0 ? empty.textContent.trim() : count.textContent;
       if (results.textContent !== message) results.textContent = message;
     }, 250);
+  }
+
+  function update(resetAnnouncement) {
+    if (copyStatus) copyStatus.textContent = '';
+    const state = filter();
+    if (resetAnnouncement) {
+      clearTimeout(announcement);
+      results.textContent = state.total === 0 ? empty.textContent.trim() : count.textContent;
+    } else {
+      announce(state);
+    }
+  }
+
+  input.addEventListener('input', () => update(false));
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && input.value) {
+      event.preventDefault();
+      input.value = '';
+      update(true);
+    }
   });
-  filter();
+  update(true);
 }
 
 document.addEventListener('DOMContentLoaded', initSearch);
