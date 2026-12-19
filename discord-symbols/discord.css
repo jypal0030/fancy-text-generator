@@ -1,0 +1,482 @@
+/* Discord Symbols: a copy-ready field guide on the shared cream and fern symbol palette. */
+.discord-page main { padding-block: clamp(1rem, 2.5vw, 1.75rem) clamp(1.5rem, 4vw, 2.5rem); }
+
+/* Hero: title and rules beside a CSS-only Discord profile card */
+.discord-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  margin: 0 0 clamp(1.25rem, 3vw, 2rem);
+}
+.discord-hero-copy { min-width: 0; }
+.discord-hero h1 {
+  font-size: clamp(2rem, 4.3vw, 3.4rem);
+  letter-spacing: -.04em;
+  line-height: 1.06;
+}
+.discord-hero .fv-kicker {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  margin: 0 0 .7rem;
+}
+.discord-hero .fv-kicker::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 1.7rem;
+  height: .22rem;
+  border-radius: 99px;
+  background: var(--fv-accent);
+}
+.discord-hero .fv-lead {
+  max-width: 54ch;
+  margin: .85rem 0 1.05rem;
+  font-size: clamp(1rem, 1.4vw, 1.08rem);
+  line-height: 1.65;
+}
+.discord-hero .fv-lead strong {
+  color: var(--fv-ink);
+  font-weight: 750;
+  text-decoration: underline;
+  text-decoration-color: var(--fv-accent);
+  text-decoration-thickness: .13em;
+  text-underline-offset: .16em;
+}
+.discord-nowrap { white-space: nowrap; }
+.discord-meta { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; }
+.discord-meta span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.9rem;
+  padding: .18rem .7rem;
+  border: 1px solid var(--fv-border);
+  border-radius: 999px;
+  background: var(--fv-panel);
+  color: var(--fv-muted);
+  font-size: .78rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+.discord-meta span:first-child {
+  border-color: var(--fv-accent);
+  background: var(--fv-accent);
+  color: var(--fv-on-accent);
+  font-weight: 750;
+}
+
+/* Profile preview: built from text so it needs no image or script */
+.discord-card {
+  display: flex;
+  flex-direction: column;
+  gap: .7rem;
+  min-width: 0;
+  padding: clamp(1rem, 2.6vw, 1.45rem);
+  border: 2px solid var(--fv-ink);
+  border-radius: 1.1rem;
+  background: var(--fv-ink);
+  color: var(--fv-paper);
+  box-shadow: .5rem .5rem 0 var(--fv-accent);
+}
+.discord-card-tag {
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  opacity: .82;
+}
+.discord-card-id {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  min-width: 0;
+}
+.discord-card-avatar {
+  position: relative;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 3.3rem;
+  height: 3.3rem;
+  border-radius: 50%;
+  background: var(--fv-accent);
+  color: var(--fv-on-accent);
+  font: 800 1.35rem/1 system-ui, sans-serif;
+}
+.discord-card-dot {
+  position: absolute;
+  right: -.05rem;
+  bottom: -.05rem;
+  width: .95rem;
+  height: .95rem;
+  border: 2px solid var(--fv-paper);
+  border-radius: 50%;
+  background: #3ba55d;
+}
+.discord-card-names {
+  display: grid;
+  gap: .12rem;
+  min-width: 0;
+}
+.discord-card-name {
+  font: 750 clamp(1.1rem, 2vw, 1.35rem)/1.25 system-ui, "Segoe UI", sans-serif;
+  letter-spacing: -.01em;
+  overflow-wrap: anywhere;
+}
+.discord-card-handle {
+  font-size: .82rem;
+  line-height: 1.4;
+  letter-spacing: .01em;
+  opacity: .8;
+}
+.discord-card-body {
+  display: grid;
+  gap: .35rem;
+  min-width: 0;
+  padding-top: .65rem;
+  border-top: 1px dashed var(--fv-border);
+}
+.discord-card-divider {
+  font-size: .95rem;
+  line-height: 1.4;
+  letter-spacing: .14em;
+  opacity: .78;
+  white-space: nowrap;
+}
+.discord-card-body p {
+  margin: 0;
+  font-size: .92rem;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.discord-card-foot {
+  font-size: .75rem;
+  line-height: 1.45;
+  opacity: .82;
+}
+
+/* Jump chips: anchor buttons for the guide sections */
+.discord-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: 0 0 clamp(1.5rem, 3.5vw, 2.25rem);
+}
+.discord-jumps a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .3rem .85rem;
+  border: 1px solid var(--fv-border);
+  border-radius: 999px;
+  background: var(--fv-panel);
+  color: var(--fv-accent);
+  font-size: .82rem;
+  font-weight: 750;
+  line-height: 1.25;
+  text-decoration: none;
+}
+.discord-jumps a:is(:hover, :focus-visible) {
+  border-color: var(--fv-accent);
+  background: var(--fv-accent);
+  color: var(--fv-on-accent);
+}
+
+/* Workbench: a framed field-guide sheet */
+.discord-page .discord-workbench {
+  padding: clamp(.85rem, 2.6vw, 1.6rem);
+  border: 2px solid var(--fv-ink);
+  border-radius: 1.15rem;
+  background: var(--fv-panel);
+  box-shadow: .4rem .4rem 0 var(--fv-border);
+  scroll-margin-top: 1rem;
+}
+.discord-page .discord-workbench > h2 {
+  margin: 0 0 .2rem;
+  font-size: clamp(1.45rem, 3.2vw, 2rem);
+  letter-spacing: -.02em;
+  line-height: 1.15;
+}
+.discord-page .discord-workbench > p { margin: 0 0 .65rem; color: var(--fv-muted); }
+.discord-page .discord-workbench .symbol-status { min-height: 1.6em; margin: 0 0 .65rem; }
+.discord-group + .discord-group {
+  margin-top: 1.4rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--fv-border);
+}
+.discord-group-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .35rem .55rem;
+  margin: 0 0 .3rem;
+  scroll-margin-top: 1rem;
+}
+.discord-num {
+  color: var(--fv-accent);
+  font: 700 .72rem/1 ui-monospace, "Cascadia Mono", Consolas, monospace;
+  letter-spacing: .06em;
+}
+.discord-group-head h3 {
+  margin: 0;
+  font: 700 clamp(1rem, 1.8vw, 1.15rem)/1.25 Georgia, "Times New Roman", serif;
+  letter-spacing: -.01em;
+}
+.discord-count {
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.7rem;
+  padding: .12rem .5rem;
+  border: 1px solid var(--fv-border);
+  border-radius: 999px;
+  background: var(--fv-wash);
+  color: var(--fv-accent);
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.discord-group-note {
+  margin: 0 0 .65rem;
+  color: var(--fv-muted);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+.discord-page .discord-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: .55rem;
+}
+.discord-page .discord-grid li {
+  grid-template-rows: auto 1fr auto;
+  align-content: stretch;
+  padding: .7rem .4rem .5rem;
+  border-radius: .75rem;
+  box-shadow: 0 2px 0 var(--fv-border);
+}
+.discord-page .discord-grid .symbol-glyph {
+  font-size: clamp(2rem, 3.2vw, 2.45rem);
+  line-height: 1.15;
+}
+.discord-page .discord-grid .symbol-name {
+  min-height: 2.4em;
+  margin: .2rem 0 .3rem;
+  font-size: .78rem;
+  line-height: 1.3;
+}
+.discord-page .discord-grid [data-symbol-copy] {
+  min-height: 44px;
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+/* Ready-made names and lines: left-aligned so the words stay readable */
+.discord-examples-group {
+  margin-top: 1.4rem;
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--fv-ink);
+}
+.discord-examples-group h3 {
+  margin: 0 0 .3rem;
+  font: 700 clamp(1.05rem, 2vw, 1.25rem)/1.25 Georgia, "Times New Roman", serif;
+  scroll-margin-top: 1rem;
+}
+.discord-examples-group > p { margin: 0 0 .7rem; color: var(--fv-muted); font-size: .9rem; }
+.discord-page .discord-example-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .55rem;
+}
+.discord-page .discord-example-grid li {
+  grid-template-rows: auto 1fr auto;
+  align-content: stretch;
+  justify-items: stretch;
+  padding: .65rem .7rem .6rem;
+  border-radius: .75rem;
+  text-align: left;
+}
+.discord-page .discord-example-grid .symbol-glyph {
+  font-size: 1.08rem;
+  line-height: 1.5;
+}
+.discord-page .discord-example-grid .symbol-name {
+  min-height: 0;
+  margin: .15rem 0 .45rem;
+  font-size: .76rem;
+}
+.discord-page .discord-example-grid [data-symbol-copy] { width: 100%; }
+
+/* Guide sections: ledger rules, serif headings and field notes */
+.discord-page .fv-guide {
+  margin-top: clamp(1.75rem, 4.5vw, 2.8rem);
+  scroll-margin-top: 1rem;
+}
+.discord-page .fv-guide h2 {
+  margin: 0 0 .65rem;
+  padding-top: .6rem;
+  border-top: 2px solid var(--fv-ink);
+  font-size: clamp(1.45rem, 3.2vw, 1.95rem);
+  letter-spacing: -.025em;
+  line-height: 1.12;
+}
+.discord-page .fv-guide h3 {
+  margin: 1.35rem 0 .3rem;
+  color: var(--fv-ink);
+  font: 700 clamp(1.05rem, 1.8vw, 1.2rem)/1.3 Georgia, "Times New Roman", serif;
+  letter-spacing: -.01em;
+  scroll-margin-top: 1rem;
+}
+.discord-page .fv-guide p { margin: .55rem 0; line-height: 1.68; }
+.discord-page .fv-guide strong { color: var(--fv-ink); font-weight: 750; }
+.discord-page .fv-guide code {
+  padding: .1rem .38rem;
+  border: 1px solid var(--fv-border);
+  border-radius: .4rem;
+  background: var(--fv-wash);
+  color: var(--fv-ink);
+  font-family: inherit;
+  font-size: .98em;
+  overflow-wrap: anywhere;
+}
+.discord-page .fv-guide kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: .08rem .35rem;
+  border: 1px solid var(--fv-border);
+  border-bottom-width: 2px;
+  border-radius: .35rem;
+  background: var(--fv-panel);
+  color: var(--fv-ink);
+  font: 600 .82em/1.4 ui-monospace, "Cascadia Mono", Consolas, monospace;
+  text-align: center;
+}
+.discord-page .fv-guide ul,
+.discord-page .fv-guide ol {
+  margin: .55rem 0;
+  padding-inline-start: 1.35rem;
+  color: var(--fv-muted);
+}
+.discord-page .fv-guide li { margin: .35rem 0; line-height: 1.65; }
+.discord-page .fv-guide li::marker { color: var(--fv-accent); font-weight: 700; }
+.discord-page .discord-guide-wide { max-width: none; }
+.discord-page .discord-guide-wide > p { max-width: 66ch; }
+.discord-note {
+  margin: 1rem 0;
+  padding: .75rem .9rem;
+  border: 1px solid var(--fv-border);
+  border-left: 4px solid var(--fv-accent);
+  border-radius: .65rem;
+  background: var(--fv-wash);
+  color: var(--fv-muted);
+  line-height: 1.6;
+}
+.discord-note strong { color: var(--fv-ink); }
+
+/* Reference tables: sticky first column, ink headers and scroll regions */
+.discord-page .table-scroll {
+  margin: .85rem 0;
+  overflow-x: auto;
+  border: 1px solid var(--fv-border);
+  border-radius: .9rem;
+  background: var(--fv-panel);
+  overscroll-behavior-x: contain;
+}
+.discord-page .table-scroll:focus-visible { outline: 3px solid var(--fv-accent); outline-offset: 3px; }
+.discord-page .table-scroll table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: left;
+}
+.discord-page .table-scroll thead th {
+  padding: .6rem .65rem;
+  border-bottom: 1px solid var(--fv-border);
+  background: var(--fv-ink);
+  color: var(--fv-paper);
+  font: 800 .76rem/1.3 system-ui, sans-serif;
+  letter-spacing: .01em;
+  vertical-align: bottom;
+  overflow-wrap: anywhere;
+}
+.discord-page .table-scroll td {
+  padding: .55rem .65rem;
+  border-bottom: 1px solid var(--fv-border);
+  color: var(--fv-muted);
+  font-size: .88rem;
+  line-height: 1.55;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.discord-page .table-scroll tbody th[scope="row"] {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  padding: .55rem .65rem;
+  border-bottom: 1px solid var(--fv-border);
+  border-right: 1px solid var(--fv-border);
+  background: var(--fv-panel);
+  color: var(--fv-ink);
+  font: 700 .88rem/1.4 system-ui, sans-serif;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.discord-page .table-scroll tbody tr:last-child > * { border-bottom: 0; }
+.discord-page .table-scroll tbody tr:hover > * { background: var(--fv-wash); }
+.discord-page .table-scroll td code { font-size: .95em; }
+.discord-page .table-scroll .symbol-glyph { display: inline-block; font-size: 1.2rem; vertical-align: middle; }
+.discord-field-table { min-width: 46rem; }
+.discord-field-table thead th:first-child,
+.discord-field-table tbody th[scope="row"] { width: 9rem; }
+.discord-budget-table { min-width: 46rem; }
+.discord-budget-table thead th:first-child,
+.discord-budget-table tbody th[scope="row"] { width: 13.5rem; }
+.discord-budget-table thead th:nth-child(2) { width: 11rem; }
+.discord-budget-table thead th:nth-child(3) { width: 6.5rem; }
+.discord-budget-table tbody th[scope="row"] code { padding: .12rem .38rem; }
+.discord-budget-table td code { white-space: nowrap; }
+.discord-render-table { min-width: 48rem; }
+.discord-render-table thead th:first-child,
+.discord-render-table tbody th[scope="row"] { width: 8rem; text-align: center; }
+.discord-render-table tbody th .symbol-glyph { font-size: 1.6rem; }
+.discord-code-table { min-width: 48rem; }
+.discord-code-table thead th:first-child,
+.discord-code-table tbody th[scope="row"] { width: 5.5rem; text-align: center; }
+.discord-code-table thead th:nth-child(2) { width: 12rem; }
+.discord-code-table thead th:nth-child(3) { width: 10rem; }
+.discord-code-table thead th:nth-child(4) { width: 9.5rem; }
+.discord-code-table tbody th .symbol-glyph { font-size: 1.45rem; }
+.discord-code-table td:nth-child(2) { font-size: .8rem; letter-spacing: .01em; }
+.discord-code-table td code { white-space: nowrap; }
+.discord-code-scroll { max-height: min(70vh, 34rem); overflow: auto; }
+.discord-code-scroll thead th { position: sticky; top: 0; z-index: 3; }
+.discord-code-scroll thead th:first-child { left: 0; z-index: 4; }
+.discord-fixes-table { min-width: 46rem; }
+.discord-fixes-table thead th:first-child,
+.discord-fixes-table tbody th[scope="row"] { width: 11rem; }
+.discord-table-note { margin: .35rem 0 0; color: var(--fv-muted); font-size: .85rem; }
+
+/* Related collections */
+.discord-page .discord-related { margin-top: clamp(2rem, 5vw, 3.2rem); }
+
+@media (max-width: 52rem) {
+  .discord-hero { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
+  .discord-card { box-shadow: .35rem .35rem 0 var(--fv-accent); }
+}
+@media (max-width: 34rem) {
+  .discord-group-head { grid-template-columns: auto minmax(0, 1fr); }
+  .discord-count { grid-column: 2; justify-self: start; }
+  .discord-page .discord-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .discord-page .discord-example-grid { grid-template-columns: minmax(0, 1fr); }
+  .discord-card { padding: .95rem; }
+  .discord-card-avatar { width: 2.9rem; height: 2.9rem; font-size: 1.2rem; }
+  .discord-card-divider { font-size: .85rem; letter-spacing: .1em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .discord-page .discord-grid li { transition: none; }
+  .discord-jumps a { transition: none; }
+}
