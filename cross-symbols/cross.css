@@ -1,0 +1,399 @@
+/* Cross Symbols: a heraldic field guide on the shared cream and fern symbol palette. */
+.cross-page main { padding-block: clamp(1rem, 2.5vw, 1.75rem) clamp(1.5rem, 4vw, 2.5rem); }
+
+/* Hero: a title beside a printed specimen plate */
+.cross-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  margin: 0 0 clamp(1.5rem, 3.5vw, 2.25rem);
+}
+.cross-hero-copy { min-width: 0; }
+.cross-hero h1 {
+  font-size: clamp(2rem, 4.3vw, 3.4rem);
+  letter-spacing: -.04em;
+  line-height: 1.06;
+}
+.cross-hero .fv-kicker {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  margin: 0 0 .7rem;
+}
+.cross-hero .fv-kicker::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 1.7rem;
+  height: .22rem;
+  border-radius: 99px;
+  background: var(--fv-accent);
+}
+.cross-hero .fv-lead {
+  max-width: 54ch;
+  margin: .85rem 0 1.05rem;
+  font-size: clamp(1rem, 1.4vw, 1.08rem);
+  line-height: 1.65;
+}
+.cross-hero .fv-lead strong {
+  color: var(--fv-ink);
+  font-weight: 750;
+  text-decoration: underline;
+  text-decoration-color: var(--fv-accent);
+  text-decoration-thickness: .13em;
+  text-underline-offset: .16em;
+}
+.cross-meta { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; }
+.cross-meta span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.9rem;
+  padding: .18rem .7rem;
+  border: 1px solid var(--fv-border);
+  border-radius: 999px;
+  background: var(--fv-panel);
+  color: var(--fv-muted);
+  font-size: .78rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+.cross-meta span:first-child {
+  border-color: var(--fv-accent);
+  background: var(--fv-accent);
+  color: var(--fv-on-accent);
+  font-weight: 750;
+}
+.cross-plate {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  min-width: 0;
+  padding: clamp(1rem, 2.6vw, 1.5rem);
+  border: 2px solid var(--fv-ink);
+  border-radius: 1.1rem;
+  background: var(--fv-ink);
+  color: var(--fv-paper);
+  box-shadow: .5rem .5rem 0 var(--fv-accent);
+}
+.cross-plate-tag {
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  opacity: .82;
+}
+.cross-plate-glyphs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid var(--fv-accent);
+  border-radius: .75rem;
+  overflow: hidden;
+}
+.cross-plate-glyphs span {
+  display: grid;
+  justify-items: center;
+  gap: .1rem;
+  padding: .75rem .4rem .6rem;
+  text-align: center;
+}
+.cross-plate-glyphs span:nth-child(odd) { border-right: 1px solid var(--fv-accent); }
+.cross-plate-glyphs span:nth-child(-n+2) { border-bottom: 1px solid var(--fv-accent); }
+.cross-plate-glyphs b { font: 400 clamp(2.2rem, 5vw, 3.4rem)/1 system-ui, sans-serif; }
+.cross-plate-glyphs small {
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  opacity: .8;
+}
+.cross-plate-foot { margin-top: .15rem; font-size: .78rem; line-height: 1.45; opacity: .86; }
+
+/* Workbench: a framed field-guide sheet */
+.cross-page .cross-workbench {
+  padding: clamp(.85rem, 2.6vw, 1.6rem);
+  border: 2px solid var(--fv-ink);
+  border-radius: 1.15rem;
+  background: var(--fv-panel);
+  box-shadow: .4rem .4rem 0 var(--fv-border);
+}
+.cross-page .cross-workbench > h2 {
+  margin: 0 0 .2rem;
+  font-size: clamp(1.45rem, 3.2vw, 2rem);
+  letter-spacing: -.02em;
+  line-height: 1.15;
+}
+.cross-page .cross-workbench > p { margin: 0 0 .65rem; color: var(--fv-muted); }
+.cross-page .cross-workbench .symbol-status { min-height: 1.6em; margin: 0 0 .65rem; }
+.cross-group + .cross-group {
+  margin-top: 1.4rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--fv-border);
+}
+.cross-group-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .35rem .55rem;
+  margin: 0 0 .3rem;
+}
+.cross-num {
+  color: var(--fv-accent);
+  font: 700 .72rem/1 ui-monospace, "Cascadia Mono", Consolas, monospace;
+  letter-spacing: .06em;
+}
+.cross-group-head h3 {
+  margin: 0;
+  font: 700 clamp(1rem, 1.8vw, 1.15rem)/1.25 Georgia, "Times New Roman", serif;
+  letter-spacing: -.01em;
+}
+.cross-count {
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.7rem;
+  padding: .12rem .5rem;
+  border: 1px solid var(--fv-border);
+  border-radius: 999px;
+  background: var(--fv-wash);
+  color: var(--fv-accent);
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.cross-group-note {
+  margin: 0 0 .65rem;
+  color: var(--fv-muted);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+.cross-page .cross-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: .55rem;
+}
+.cross-page .cross-grid li {
+  grid-template-rows: auto 1fr auto;
+  align-content: stretch;
+  padding: .7rem .4rem .5rem;
+  border-radius: .75rem;
+  box-shadow: 0 2px 0 var(--fv-border);
+}
+.cross-page .cross-grid .symbol-glyph {
+  font-size: clamp(2rem, 3.2vw, 2.45rem);
+  line-height: 1.15;
+}
+.cross-page .cross-grid .symbol-name {
+  min-height: 2.4em;
+  margin: .2rem 0 .3rem;
+  font-size: .78rem;
+  line-height: 1.3;
+}
+.cross-page .cross-grid [data-symbol-copy] {
+  min-height: 44px;
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+/* Ready-made lines: left-aligned so the words stay readable */
+.cross-examples-group {
+  margin-top: 1.4rem;
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--fv-ink);
+}
+.cross-examples-group h3 {
+  margin: 0 0 .3rem;
+  font: 700 clamp(1.05rem, 2vw, 1.25rem)/1.25 Georgia, "Times New Roman", serif;
+}
+.cross-examples-group > p { margin: 0 0 .7rem; color: var(--fv-muted); font-size: .9rem; }
+.cross-page .cross-example-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .55rem;
+}
+.cross-page .cross-example-grid li {
+  grid-template-rows: auto 1fr auto;
+  align-content: stretch;
+  justify-items: stretch;
+  padding: .65rem .7rem .6rem;
+  border-radius: .75rem;
+  text-align: left;
+}
+.cross-page .cross-example-grid .symbol-glyph {
+  font-size: 1.08rem;
+  line-height: 1.5;
+}
+.cross-page .cross-example-grid .symbol-name {
+  min-height: 0;
+  margin: .15rem 0 .45rem;
+  font-size: .76rem;
+}
+.cross-page .cross-example-grid [data-symbol-copy] { width: 100%; }
+
+/* Guide sections: ledger rules, serif headings and field notes */
+.cross-page .fv-guide { margin-top: clamp(1.75rem, 4.5vw, 2.8rem); }
+.cross-page .fv-guide h2 {
+  margin: 0 0 .65rem;
+  padding-top: .6rem;
+  border-top: 2px solid var(--fv-ink);
+  font-size: clamp(1.45rem, 3.2vw, 1.95rem);
+  letter-spacing: -.025em;
+  line-height: 1.12;
+}
+.cross-page .fv-guide h3 {
+  margin: 1.35rem 0 .3rem;
+  color: var(--fv-ink);
+  font: 700 clamp(1.05rem, 1.8vw, 1.2rem)/1.3 Georgia, "Times New Roman", serif;
+  letter-spacing: -.01em;
+}
+.cross-page .fv-guide p { margin: .55rem 0; line-height: 1.68; }
+.cross-page .fv-guide strong { color: var(--fv-ink); font-weight: 750; }
+.cross-page .fv-guide code {
+  padding: .1rem .38rem;
+  border: 1px solid var(--fv-border);
+  border-radius: .4rem;
+  background: var(--fv-wash);
+  color: var(--fv-ink);
+  font-family: inherit;
+  font-size: .98em;
+  overflow-wrap: anywhere;
+}
+.cross-page .fv-guide kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: .08rem .35rem;
+  border: 1px solid var(--fv-border);
+  border-bottom-width: 2px;
+  border-radius: .35rem;
+  background: var(--fv-panel);
+  color: var(--fv-ink);
+  font: 600 .82em/1.4 ui-monospace, "Cascadia Mono", Consolas, monospace;
+  text-align: center;
+}
+.cross-page .fv-guide ul,
+.cross-page .fv-guide ol {
+  margin: .55rem 0;
+  padding-inline-start: 1.35rem;
+  color: var(--fv-muted);
+}
+.cross-page .fv-guide li { margin: .35rem 0; line-height: 1.65; }
+.cross-page .fv-guide li::marker { color: var(--fv-accent); font-weight: 700; }
+.cross-page .cross-guide-wide { max-width: none; }
+.cross-page .cross-guide-wide > p { max-width: 66ch; }
+.cross-note {
+  margin: 1rem 0;
+  padding: .75rem .9rem;
+  border: 1px solid var(--fv-border);
+  border-left: 4px solid var(--fv-accent);
+  border-radius: .65rem;
+  background: var(--fv-wash);
+  color: var(--fv-muted);
+  line-height: 1.6;
+}
+.cross-note strong { color: var(--fv-ink); }
+
+/* Reference tables: sticky first column, ink headers and scroll regions */
+.cross-page .table-scroll {
+  margin: .85rem 0;
+  overflow-x: auto;
+  border: 1px solid var(--fv-border);
+  border-radius: .9rem;
+  background: var(--fv-panel);
+  overscroll-behavior-x: contain;
+}
+.cross-page .table-scroll:focus-visible { outline: 3px solid var(--fv-accent); outline-offset: 3px; }
+.cross-page .table-scroll table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: left;
+}
+.cross-page .table-scroll thead th {
+  padding: .6rem .65rem;
+  border-bottom: 1px solid var(--fv-border);
+  background: var(--fv-ink);
+  color: var(--fv-paper);
+  font: 800 .76rem/1.3 system-ui, sans-serif;
+  letter-spacing: .01em;
+  vertical-align: bottom;
+  overflow-wrap: anywhere;
+}
+.cross-page .table-scroll td {
+  padding: .55rem .65rem;
+  border-bottom: 1px solid var(--fv-border);
+  color: var(--fv-muted);
+  font-size: .88rem;
+  line-height: 1.55;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.cross-page .table-scroll tbody th[scope="row"] {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  padding: .55rem .65rem;
+  border-bottom: 1px solid var(--fv-border);
+  border-right: 1px solid var(--fv-border);
+  background: var(--fv-panel);
+  color: var(--fv-ink);
+  font: 700 .88rem/1.4 system-ui, sans-serif;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.cross-page .table-scroll tbody tr:last-child > * { border-bottom: 0; }
+.cross-page .table-scroll tbody tr:hover > * { background: var(--fv-wash); }
+.cross-page .table-scroll td code { font-size: .95em; }
+.cross-page .table-scroll .symbol-glyph { display: inline-block; font-size: 1.2rem; vertical-align: middle; }
+.cross-compare-table { min-width: 46rem; }
+.cross-compare-table thead th:first-child,
+.cross-compare-table tbody th[scope="row"] { width: 9rem; }
+.cross-meaning-table { min-width: 44rem; }
+.cross-meaning-table thead th:first-child,
+.cross-meaning-table tbody th[scope="row"] { width: 5.5rem; text-align: center; }
+.cross-meaning-table tbody th .symbol-glyph { font-size: 1.6rem; }
+.cross-platform-table { min-width: 46rem; }
+.cross-platform-table thead th:first-child,
+.cross-platform-table tbody th[scope="row"] { width: 9rem; }
+.cross-code-table { min-width: 44rem; }
+.cross-code-table thead th:first-child,
+.cross-code-table tbody th[scope="row"] { width: 5.5rem; text-align: center; }
+.cross-code-table tbody th .symbol-glyph { font-size: 1.45rem; }
+.cross-code-table td:nth-child(2) { font-size: .8rem; letter-spacing: .01em; }
+.cross-code-table td code { white-space: nowrap; }
+.cross-code-scroll { max-height: min(70vh, 34rem); overflow: auto; }
+.cross-code-scroll thead th { position: sticky; top: 0; z-index: 3; }
+.cross-code-scroll thead th:first-child { left: 0; z-index: 4; }
+.cross-table-note { margin: .35rem 0 0; color: var(--fv-muted); font-size: .85rem; }
+
+/* Related collections */
+.cross-page .cross-related { margin-top: clamp(2rem, 5vw, 3.2rem); }
+
+@media (max-width: 52rem) {
+  .cross-hero { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
+  .cross-plate {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: .2rem 1rem;
+    padding: .8rem 1rem;
+    box-shadow: .35rem .35rem 0 var(--fv-accent);
+  }
+  .cross-plate-tag { grid-column: 1 / -1; }
+  .cross-plate-glyphs { grid-column: 1 / -1; }
+  .cross-plate-foot { grid-column: 1 / -1; margin-top: .1rem; }
+}
+@media (max-width: 34rem) {
+  .cross-plate-glyphs b { font-size: 2rem; }
+  .cross-plate-glyphs span { padding: .5rem .3rem .45rem; }
+  .cross-plate-glyphs small { font-size: .62rem; }
+  .cross-page .cross-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cross-page .cross-example-grid { grid-template-columns: minmax(0, 1fr); }
+  .cross-group-head { grid-template-columns: auto minmax(0, 1fr); }
+  .cross-count { grid-column: 2; justify-self: start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cross-page .cross-grid li { transition: none; }
+}
