@@ -205,6 +205,90 @@ textarea.lt-input { resize: vertical; min-height: 5.2rem; }
 .lettering-page a.lt-btn-secondary { background: var(--fv-panel); color: var(--fv-accent); }
 .lettering-page a.lt-btn-secondary:hover { background: var(--fv-wash); }
 
+/* Phase 2A: bridge pillar themes. Tokens live on main so header and footer stay default. */
+[data-lt-theme] .lt-hero { padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid var(--fv-border); border-radius: 18px; background: linear-gradient(135deg, var(--lt-clay-wash), var(--fv-panel) 64%); }
+[data-lt-theme="signs"] main {
+  --fv-accent: #1e5c3f; --fv-on-accent: #ffffff;
+  --fv-wash: #eef5ef; --fv-panel: #fbfdfa; --fv-border: #c3d6c8;
+  --fv-ink: #15241b; --fv-muted: #3f5648; --fv-field: #6d8a78;
+  --lt-clay: #1e5c3f; --lt-clay-wash: #e6f1e8; --lt-clay-rule: #b7cfbd; --lt-paper: #f3f8f2; --lt-error: #9b1c1c;
+}
+[data-lt-theme="stone"] main {
+  --fv-accent: #3d566e; --fv-on-accent: #ffffff;
+  --fv-wash: #eef1f5; --fv-panel: #fbfcfd; --fv-border: #c6d1dd;
+  --fv-ink: #182029; --fv-muted: #44556a; --fv-field: #72859a;
+  --lt-clay: #3d566e; --lt-clay-wash: #e6ecf3; --lt-clay-rule: #bccbdb; --lt-paper: #f2f5f8; --lt-error: #9b1c1c;
+}
+[data-lt-theme="plate"] main {
+  --fv-accent: #1f3f7a; --fv-on-accent: #ffffff;
+  --fv-wash: #f3f2e9; --fv-panel: #fdfcf7; --fv-border: #d9d5bd;
+  --fv-ink: #1b1a14; --fv-muted: #55523f; --fv-field: #8a8569;
+  --lt-clay: #1f3f7a; --lt-clay-wash: #eceef8; --lt-clay-rule: #c3c8de; --lt-paper: #f7f5ea; --lt-error: #9b1c1c;
+}
+@media (prefers-color-scheme: dark) {
+  [data-lt-theme="signs"] main {
+    --fv-accent: #8fd3aa; --fv-on-accent: #0d1a12;
+    --fv-wash: #16211a; --fv-panel: #1b2820; --fv-border: #3a5243;
+    --fv-ink: #e8f2ea; --fv-muted: #b3cbb9; --fv-field: #7f9c89;
+    --lt-clay: #8fd3aa; --lt-clay-wash: #17251c; --lt-clay-rule: #3d5a47; --lt-paper: #e3eee4; --lt-error: #ffb4ab;
+  }
+  [data-lt-theme="stone"] main {
+    --fv-accent: #a9c4db; --fv-on-accent: #0e1620;
+    --fv-wash: #151c24; --fv-panel: #1a232d; --fv-border: #38495b;
+    --fv-ink: #e7eef6; --fv-muted: #aec0d2; --fv-field: #7e94a8;
+    --lt-clay: #a9c4db; --lt-clay-wash: #18222c; --lt-clay-rule: #3b4e61; --lt-paper: #e3e9f0; --lt-error: #ffb4ab;
+  }
+  [data-lt-theme="plate"] main {
+    --fv-accent: #f4d23c; --fv-on-accent: #1a1a1a;
+    --fv-wash: #1d1c14; --fv-panel: #24231a; --fv-border: #4a4735;
+    --fv-ink: #f2efdf; --fv-muted: #c9c4a9; --fv-field: #948f74;
+    --lt-clay: #f4d23c; --lt-clay-wash: #2a2718; --lt-clay-rule: #5c5636; --lt-paper: #f1eddc; --lt-error: #ffb4ab;
+  }
+}
+
+/* Themed specimen cards: sign board, stone marker and number plate. */
+.lt-signboard { margin: 0; padding: 1.05rem 1rem .9rem; border: 2px solid var(--lt-clay); border-radius: 12px; background: var(--fv-panel); box-shadow: 4px 4px 0 var(--lt-clay-rule); text-align: center; }
+.lt-signboard-word { display: block; color: var(--fv-ink); font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.05; letter-spacing: .05em; }
+.lt-signboard-sub { display: block; margin-top: .35rem; padding-top: .5rem; border-top: 1px dashed var(--fv-border); color: var(--fv-muted); font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.lt-stone { margin: 0; padding: 1.35rem 1rem 1rem; border: 1px solid var(--fv-border); border-radius: 5rem 5rem 10px 10px; background: var(--fv-panel); box-shadow: inset 0 0 0 4px var(--fv-panel), inset 0 0 0 5px var(--lt-clay-rule), 4px 4px 0 var(--lt-clay-rule); text-align: center; }
+.lt-stone-name { display: block; color: var(--fv-ink); font: 700 clamp(1.35rem, 3.2vw, 1.7rem)/1.15 Georgia, "Times New Roman", serif; letter-spacing: .07em; overflow-wrap: anywhere; }
+.lt-stone-dates { display: block; margin-top: .4rem; color: var(--fv-muted); font: 700 .92rem/1.3 "Trebuchet MS", "Segoe UI", sans-serif; letter-spacing: .12em; }
+.lt-stone-note { display: block; margin-top: .45rem; color: var(--fv-muted); font-size: .88rem; font-style: italic; }
+.lt-stone-meta { display: block; margin-top: .65rem; padding-top: .5rem; border-top: 1px dashed var(--fv-border); color: var(--fv-muted); font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.lt-plate { margin: 0; padding: .55rem .8rem .7rem; border: 2px solid #1a1a1a; border-radius: 10px; background: #f4d23c; box-shadow: 4px 4px 0 var(--lt-clay-rule); color: #1a1a1a; text-align: center; }
+.lt-plate-band { display: block; padding-bottom: .3rem; border-bottom: 1px solid #1a1a1a; color: #1a1a1a; font: 700 .66rem/1.2 "Segoe UI", Arial, sans-serif; letter-spacing: .18em; text-transform: uppercase; }
+.lt-plate-reg { display: block; padding: .35rem 0 .15rem; color: #1a1a1a; font: 700 clamp(2.1rem, 5.8vw, 2.9rem)/1 "Arial Black", "Segoe UI", Arial, sans-serif; letter-spacing: .05em; }
+.lt-plate-note { display: block; color: #1a1a1a; font: 700 .68rem/1.3 "Segoe UI", Arial, sans-serif; letter-spacing: .05em; }
+
+/* Phase 2A preview stacks: system fonts only. */
+.lt-s-highway-sans { font-family: "Arial Narrow", "Helvetica Neue", Arial, sans-serif; font-weight: 700; letter-spacing: .03em; }
+.lt-s-humanist-sans { font-family: "Segoe UI", "Trebuchet MS", Verdana, sans-serif; font-weight: 600; }
+.lt-s-geometric-sans { font-family: "Century Gothic", "Avenir Next", "Trebuchet MS", sans-serif; font-weight: 700; }
+.lt-s-slab-serif { font-family: Rockwell, "Roboto Slab", "Bookman Old Style", Georgia, serif; font-weight: 700; }
+.lt-s-script-accent { font-family: "Brush Script MT", "Segoe Script", "Lucida Handwriting", cursive; font-weight: 400; }
+.lt-s-classic-serif { font-family: "Times New Roman", Times, Georgia, serif; font-weight: 700; }
+.lt-s-transitional-serif { font-family: Georgia, "Book Antiqua", "Palatino Linotype", serif; font-weight: 600; }
+.lt-s-old-style-serif { font-family: "Palatino Linotype", "Book Antiqua", Garamond, Georgia, serif; font-weight: 500; }
+.lt-s-engraved-sans { font-family: "Segoe UI", "Gill Sans", "Trebuchet MS", Arial, sans-serif; font-weight: 600; }
+.lt-s-stone-script { font-family: "Segoe Script", "Brush Script MT", "Lucida Handwriting", cursive; font-weight: 400; }
+.lt-s-plate-uk { font-family: "Arial Narrow", "Helvetica Neue", Arial, sans-serif; font-weight: 700; letter-spacing: .06em; }
+.lt-s-plate-block { font-family: "Arial Black", Impact, "Segoe UI", sans-serif; font-weight: 700; }
+.lt-s-boat-block { font-family: "Trebuchet MS", Verdana, Arial, sans-serif; font-weight: 700; letter-spacing: .05em; }
+.lt-s-plate-serif { font-family: Georgia, "Times New Roman", serif; font-weight: 700; letter-spacing: .04em; }
+.lt-s-plate-mono { font-family: Consolas, "Courier New", monospace; font-weight: 700; letter-spacing: .04em; }
+
+/* Inline anatomy diagrams. */
+.lt-diagram { margin: 1rem 0; padding: 1rem; border: 1px solid var(--fv-border); border-radius: 12px; background: var(--fv-panel); }
+.lt-diagram svg { display: block; width: 100%; max-width: 44rem; height: auto; margin: 0 auto; }
+.lt-diagram figcaption { max-width: 65ch; margin: .6rem auto 0; color: var(--fv-muted); font-size: .82rem; }
+.lt-diagram .dg-ink { fill: var(--fv-ink); font-family: Georgia, "Times New Roman", serif; }
+.lt-diagram .dg-muted { fill: var(--fv-muted); }
+.lt-diagram .dg-accent { fill: var(--lt-clay); }
+.lt-diagram .dg-wash { fill: var(--lt-clay-wash); }
+.lt-diagram .dg-line { stroke: var(--lt-clay); fill: none; stroke-width: 2; }
+.lt-diagram .dg-dim { stroke: var(--fv-muted); fill: none; stroke-width: 1.5; stroke-dasharray: 4 3; }
+.lt-diagram text.dg-muted { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; }
+
 @media (prefers-reduced-motion: reduce) {
   .lt-style-card { transition: none; }
 }
