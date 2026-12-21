@@ -600,4 +600,33 @@
     }
     letter.disabled = false;
   }
+
+  if (main.dataset.studio === 'letter-page') {
+    const status = get('lp-status');
+    for (const button of main.querySelectorAll('[data-copy-glyph]')) {
+      button.addEventListener('click', async () => {
+        const text = button.dataset.copyGlyph;
+        const label = button.dataset.copyLabel || 'character';
+        status.textContent = '';
+        try {
+          await navigator.clipboard.writeText(text);
+          status.textContent = `Copied ${label}: ${text}`;
+        } catch {
+          const helper = document.createElement('textarea');
+          helper.value = text;
+          helper.setAttribute('readonly', '');
+          helper.style.position = 'fixed';
+          helper.style.opacity = '0';
+          document.body.appendChild(helper);
+          helper.select();
+          let ok = false;
+          try { ok = document.execCommand('copy'); } catch {}
+          helper.remove();
+          status.textContent = ok
+            ? `Copied ${label}: ${text}`
+            : `Automatic copy failed. Select ${text} and copy it manually.`;
+        }
+      });
+    }
+  }
 })();

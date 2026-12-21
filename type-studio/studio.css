@@ -339,3 +339,95 @@ canvas{max-width:100%;height:auto}
 @media(prefers-reduced-motion:reduce){
   .png-preset,.png-segmented span{transition:none}
 }
+
+/* Fancy Letters by-letter pages and hub cards: cream/fern base with a scoped berry spot. */
+.lp-letter-page,.lp-hub-letters{--berry:#7a3e67;--berry-wash:#f6ecf2;--berry-rule:#dcc0d2;--berry-ink:#fff}
+:root[data-studio-theme="dark"] .lp-letter-page,:root[data-studio-theme="dark"] .lp-hub-letters{--berry:#e3b3d3;--berry-wash:#2a1c25;--berry-rule:#5a3e50;--berry-ink:#241720}
+.lp-letter-page .kicker{color:var(--berry)}
+.lp-intro{align-items:start}
+.lp-intro .intro{max-width:68ch}
+.lp-monogram{display:grid;justify-items:center;gap:.4rem;min-width:10.5rem;padding:1rem 1.15rem .85rem;border:1px solid var(--berry-rule);border-radius:var(--radius);background:var(--berry-wash);box-shadow:4px 4px 0 var(--berry-rule);transform:rotate(-1.2deg)}
+.lp-monogram-main{display:block;color:var(--ink);font-family:"Segoe UI Symbol","Cambria Math","Apple Symbols","Noto Sans Math",serif;font-size:clamp(2.7rem,7vw,4rem);line-height:1.1}
+.lp-monogram-tag{display:block;color:var(--berry);font-size:.7rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase;text-align:center}
+.lp-letter-page h2,.lp-hub-letters h2{margin:0 0 .5rem;font:700 clamp(1.35rem,3vw,1.8rem)/1.2 Georgia,serif;letter-spacing:-.02em;text-wrap:balance}
+.lp-hub-letters h2{font-size:clamp(1.25rem,2.6vw,1.55rem)}
+.lp-letter-page h3{font-family:Georgia,serif;color:var(--ink)}
+.lp-grid-section{margin-top:1.4rem}
+.lp-section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.3rem 1rem;margin-bottom:.3rem}
+.lp-section-head h2{margin:0}
+.lp-status{min-height:1.35em;margin:0;color:var(--accent);font-size:.86rem;font-weight:650;overflow-wrap:anywhere}
+.lp-note{max-width:74ch;margin:.4rem 0 0;color:var(--muted)}
+.lp-family{margin-top:1.4rem}
+.lp-family-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .65rem;margin:0 0 .6rem;padding-bottom:.4rem;border-bottom:1px solid var(--berry-rule)}
+.lp-family-head h3{margin:0;font-size:1.08rem;line-height:1.25}
+.lp-count{color:var(--berry);font-size:.74rem;font-weight:750;letter-spacing:.07em;text-transform:uppercase}
+.lp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,8.5rem),1fr));gap:.65rem}
+.lp-tile{display:flex;flex-direction:column;align-items:stretch;gap:.35rem;min-width:0;padding:.7rem .65rem .65rem;border:1px solid var(--line);border-top:3px solid var(--berry-rule);border-radius:var(--radius);background:var(--panel);box-shadow:var(--card-shadow)}
+.lp-glyph{display:grid;place-items:center;min-height:3.6rem;padding:.3rem;border-radius:calc(var(--radius) - .2rem);background:var(--berry-wash);color:var(--ink);font-family:"Segoe UI Symbol","Cambria Math","Apple Symbols","Noto Sans Math","Noto Sans Symbols 2",system-ui,sans-serif;font-size:2.15rem;line-height:1.1;text-align:center;overflow-wrap:anywhere}
+.lp-tile-name{color:var(--ink);font-size:.8rem;font-weight:700;line-height:1.25}
+.lp-tile-flag{color:var(--berry);font-size:.7rem;font-weight:650;line-height:1.2}
+.lp-tile button,.lp-table button{min-height:44px;border:1px solid var(--accent);border-radius:calc(var(--radius) - .15rem);padding:.4rem .6rem;background:var(--panel);color:var(--accent);font-size:.82rem;font-weight:750;line-height:1.2}
+.lp-tile button{width:100%;margin-top:auto}
+.lp-tile button:hover,.lp-table button:hover{background:var(--accent);border-color:var(--accent);color:var(--action-ink)}
+.lp-tile button:focus-visible,.lp-table button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.lp-hub-letters{margin-top:1.6rem;padding-top:1.3rem;border-top:1px solid var(--berry-rule)}
+.lp-hub-letters>p{max-width:68ch;margin:0;color:var(--muted)}
+.lp-table th a,[data-studio="letters"] .table-scroll th a{display:flex;align-items:center;justify-content:flex-start;width:fit-content;min-width:44px;min-height:44px;margin-block:-.6875rem;color:var(--accent);font-weight:750;text-underline-offset:.16em}
+.lp-letter-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.85rem;margin:.9rem 0 0;padding:0;list-style:none}
+.lp-letter-card{display:flex;flex-direction:column;gap:.3rem;height:100%;padding:.95rem 1.05rem;border:1px solid var(--line);border-top:3px solid var(--berry-rule);border-radius:var(--radius);background:var(--panel);box-shadow:var(--card-shadow);color:var(--ink);text-decoration:none;transition:border-color var(--ease),box-shadow var(--ease),transform var(--ease)}
+.lp-letter-card:hover,.lp-letter-card:focus-visible{border-color:var(--berry);box-shadow:var(--lift);transform:translateY(-2px)}
+.lp-letter-glyphs{color:var(--berry);font-family:"Segoe UI Symbol","Cambria Math","Apple Symbols","Noto Sans Math",system-ui,sans-serif;font-size:1.4rem;line-height:1.25;letter-spacing:.06em;overflow-wrap:anywhere}
+.lp-letter-card strong{font:700 1.1rem/1.25 Georgia,serif;color:var(--ink)}
+.lp-letter-desc{color:var(--muted);font-size:.875rem}
+.lp-letter-cta{margin-top:.2rem;color:var(--accent);font-size:.84rem;font-weight:750}
+.lp-guide{margin-top:clamp(2rem,5vw,3rem)}
+.lp-guide>section{margin-top:clamp(1.6rem,4vw,2.3rem)}
+.lp-guide p,.lp-guide li{max-width:74ch;color:var(--ink)}
+.lp-guide p{margin:.55rem 0 0}
+.lp-guide ul,.lp-guide ol{margin:.6rem 0 0;padding-inline-start:1.35rem}
+.lp-guide li+li{margin-top:.4rem}
+.lp-guide a{color:var(--accent);text-underline-offset:.18em}
+.lp-guide a:hover{color:var(--berry)}
+.lp-answer{margin:1rem 0 0;padding:.85rem 1rem;border-inline-start:4px solid var(--berry);border-radius:0 var(--radius) var(--radius) 0;background:var(--berry-wash)}
+.lp-answer p{margin:0;color:var(--ink)}
+.lp-note-box{margin:1rem 0 0;padding:.85rem 1rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.lp-note-box p{margin:0}
+.lp-note-box p+p{margin-top:.45rem}
+.lp-table-wrap{margin:1rem 0 0;max-width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.lp-table-wrap:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.lp-table{width:100%;min-width:40rem;border-collapse:collapse;font-size:.875rem;text-align:left}
+.lp-table caption{padding:.7rem .85rem;border-bottom:1px solid var(--line);color:var(--muted);font-size:.8rem;text-align:left}
+.lp-table th,.lp-table td{padding:.6rem .75rem;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.lp-table thead th{background:var(--fern-tile);color:var(--ink);font-size:.78rem;letter-spacing:.03em}
+.lp-table tbody th{color:var(--ink);font-weight:700}
+.lp-table tbody tr:last-child>*{border-bottom:0}
+.lp-table .lp-glyph-cell{color:var(--ink);font-family:"Segoe UI Symbol","Cambria Math","Apple Symbols","Noto Sans Math","Noto Sans Symbols 2",system-ui,sans-serif;font-size:1.35rem;line-height:1.3;white-space:nowrap}
+.lp-faq details{margin:0 0 .55rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.lp-faq summary{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:44px;padding:.7rem .85rem;color:var(--ink);font-weight:700;cursor:pointer}
+.lp-faq summary::after{content:"+";flex:none;color:var(--berry);font-size:1.25rem;line-height:1}
+.lp-faq details[open] summary::after{content:"–"}
+.lp-faq summary h3{margin:0;font:700 1rem/1.35 Georgia,serif;color:var(--ink)}
+.lp-faq details>div{padding:0 .85rem .8rem}
+.lp-faq details p{margin:0;color:var(--ink)}
+.lp-sources{margin:.6rem 0 0;padding-inline-start:1.2rem}
+.lp-sources li{margin-top:.35rem}
+.lp-related{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.7rem;margin:.8rem 0 0;padding:0;list-style:none}
+.lp-related li{padding:.8rem .9rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.lp-related a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.lp-related p{margin:.2rem 0 0;color:var(--muted);font-size:.86rem}
+.lp-lastmod{margin-top:1.2rem;color:var(--muted);font-size:.8rem}
+@media (max-width:56rem){
+  .lp-intro{grid-template-columns:minmax(0,1fr)}
+  .lp-monogram{justify-items:start;transform:none;box-shadow:none;width:fit-content;min-width:0;padding:.7rem .95rem}
+  .lp-monogram-main{font-size:2.4rem}
+}
+@media (width < 40rem){
+  .lp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  .lp-tile{padding:.6rem .5rem}
+  .lp-glyph{font-size:1.9rem;min-height:3.2rem}
+  .lp-table{font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .lp-letter-card,.lp-tile button{transition:none}
+  .lp-letter-card:hover,.lp-letter-card:focus-visible{transform:none}
+}
