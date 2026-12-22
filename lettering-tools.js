@@ -338,4 +338,149 @@
     guideSelect.addEventListener('change', updateGuide);
     updateGuide();
   }
+
+  const lab = document.getElementById('lab');
+  if (lab) {
+    const phrase = document.getElementById('lab-phrase');
+    const preview = document.getElementById('lab-preview');
+    const meta = document.getElementById('lab-meta');
+    const status = document.getElementById('lab-status');
+    const pins = document.getElementById('lab-pins');
+    const hint = document.getElementById('lab-hint');
+    const addBtn = document.getElementById('lab-add');
+    const shuffleBtn = document.getElementById('lab-shuffle');
+    const copyBtn = document.getElementById('lab-copy');
+    const styleInputs = Array.from(lab.querySelectorAll('input[name="lab-style"]'));
+    const surfaceInputs = Array.from(lab.querySelectorAll('input[name="lab-surface"]'));
+    const shortlist = [];
+    const defaultPhrase = phrase.defaultValue || 'Your text';
+
+    const phraseText = () => phrase.value.replace(/\s+/g, ' ').trim() || defaultPhrase;
+    const currentStyle = () => styleInputs.find(input => input.checked) || styleInputs[0];
+    const styleName = style => style.dataset.name || style.value;
+
+    const renderMeta = style => {
+      if (!meta) return;
+      ['font', 'free', 'best', 'pair'].forEach(key => {
+        const target = meta.querySelector(`[data-meta="${key}"]`);
+        if (target) target.textContent = style.dataset[key] || '';
+      });
+    };
+
+    const renderPins = () => {
+      pins.textContent = '';
+      shortlist.forEach(style => {
+        const li = document.createElement('li');
+        li.className = 'lt-lab-pin';
+        const word = document.createElement('span');
+        word.className = 'lt-lab-pin-word lt-s-' + style.value;
+        word.textContent = phraseText();
+        const name = document.createElement('span');
+        name.className = 'lt-lab-pin-name';
+        name.textContent = styleName(style);
+        const remove = document.createElement('button');
+        remove.type = 'button';
+        remove.textContent = '×';
+        remove.setAttribute('aria-label', `Remove ${styleName(style)} from shortlist`);
+        remove.addEventListener('click', () => {
+          const index = shortlist.indexOf(style);
+          if (index > -1) shortlist.splice(index, 1);
+          renderPins();
+          status.textContent = `${styleName(style)} removed from shortlist.`;
+        });
+        li.append(word, name, remove);
+        pins.append(li);
+      });
+      hint.hidden = shortlist.length > 0;
+    };
+
+    const updatePreview = () => {
+      const style = currentStyle();
+      preview.textContent = phraseText();
+      preview.className = 'lt-guide-output lt-lab-preview lt-s-' + style.value;
+      renderMeta(style);
+      pins.querySelectorAll('.lt-lab-pin-word').forEach(word => {
+        word.textContent = phraseText();
+      });
+    };
+
+    styleInputs.forEach(input => input.addEventListener('change', () => {
+      if (!input.checked) return;
+      updatePreview();
+      status.textContent = '';
+    }));
+    surfaceInputs.forEach(input => input.addEventListener('change', () => {
+      if (input.checked) preview.dataset.surface = input.value;
+    }));
+    phrase.addEventListener('input', updatePreview);
+
+    addBtn.addEventListener('click', () => {
+      const style = currentStyle();
+      if (shortlist.includes(style)) {
+        status.textContent = `${styleName(style)} is already in your shortlist.`;
+        return;
+      }
+      if (shortlist.length >= 3) {
+        status.textContent = 'Shortlist full (3 styles). Remove one to compare another.';
+        return;
+      }
+      shortlist.push(style);
+      renderPins();
+      status.textContent = `${styleName(style)} added to your shortlist.`;
+    });
+
+    shuffleBtn.addEventListener('click', () => {
+      const others = styleInputs.filter(input => !input.checked);
+      const pick = others[Math.floor(Math.random() * others.length)] || currentStyle();
+      pick.checked = true;
+      updatePreview();
+      status.textContent = `Shuffled to ${styleName(pick)}.`;
+    });
+
+    copyBtn.addEventListener('click', () => {
+      const style = currentStyle();
+      const recipe = style.dataset.recipe || `${styleName(style)}: ${style.dataset.font || ''}`;
+      copyText(recipe, status, 'style recipe');
+    });
+
+    const pngBtn = document.getElementById('lab-png');
+    if (pngBtn) {
+      pngBtn.addEventListener('click', () => {
+        const cs = getComputedStyle(preview);
+        const canvas = document.createElement('canvas');
+        canvas.width = 1200;
+        canvas.height = 630;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = cs.backgroundColor;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        const raw = phraseText();
+        const text = cs.textTransform === 'uppercase' ? raw.toUpperCase() : cs.textTransform === 'lowercase' ? raw.toLowerCase() : raw;
+        const baseSize = parseFloat(cs.fontSize) || 16;
+        const spacing = parseFloat(cs.letterSpacing);
+        const tracking = Number.isFinite(spacing) ? spacing / baseSize : 0;
+        let size = 150;
+        const setFont = px => { ctx.font = `${cs.fontStyle} ${cs.fontWeight} ${px}px ${cs.fontFamily}`; };
+        setFont(size);
+        let width = lineWidth(ctx, text, tracking * size);
+        if (width > 1040) {
+          size = Math.max(36, Math.floor(size * 1040 / width));
+          setFont(size);
+          width = lineWidth(ctx, text, tracking * size);
+        }
+        ctx.fillStyle = cs.color;
+        ctx.textBaseline = 'middle';
+        drawSpacedLine(ctx, text, canvas.width / 2, canvas.height / 2, tracking * size);
+        if ((cs.textDecorationLine || '').includes('underline')) {
+          ctx.fillRect(canvas.width / 2 - width / 2, canvas.height / 2 + size * 0.42, width, Math.max(2, size * 0.05));
+        }
+        const theme = document.body.dataset.ltTheme || 'lettering';
+        downloadCanvas(canvas, `fancyfonty-${theme}-mockup.png`, status, 'Mockup PNG');
+      });
+    }
+
+    const initialSurface = surfaceInputs.find(input => input.checked);
+    if (initialSurface) preview.dataset.surface = initialSurface.value;
+    updatePreview();
+    renderPins();
+  }
 })();
