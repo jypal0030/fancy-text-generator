@@ -155,8 +155,8 @@
   }
   </script>
   <link rel="stylesheet" href="../text-tools.css?v=ux-2">
-  <link rel="stylesheet" href="../lettering-tools.css?v=2">
-  <script src="../lettering-tools.js?v=1" defer></script>
+  <link rel="stylesheet" href="../lettering-tools.css?v=3">
+  <script src="../lettering-tools.js?v=2" defer></script>
   <link rel="icon" type="image/png" href="/logo.png">
 </head>
 <body class="fv-tool lettering-page" data-lt-theme="plate">
@@ -192,8 +192,8 @@
     </header>
 
     <div class="lt-preview-box" role="region" aria-labelledby="guide-preview-title">
-      <h2 id="guide-preview-title">Preview registration lettering in five block styles</h2>
-      <p>Type a sample registration, then switch between condensed, heavy block, boat-style block, serif and monospaced lettering. This is a layout and proportion check only; a road plate must come from a registered supplier or state DMV.</p>
+      <h2 id="guide-preview-title">Preview registration lettering in 24 styles</h2>
+      <p>Type a sample registration, then switch between 24 styles grouped by context: legal-style blocks for reference, road and wayfinding sans faces, sport and display numerals, and classic or stamped treatments. This is a layout and proportion check only; a road plate must come from a registered supplier or state DMV.</p>
       <div class="lt-preview-controls">
         <div class="lt-field">
           <label for="guide-phrase">Sample registration</label>
@@ -202,11 +202,38 @@
         <div class="lt-field">
           <label for="guide-style">Style</label>
           <select class="lt-select" id="guide-style">
-            <option value="plate-uk" selected>UK-style condensed block</option>
-            <option value="plate-block">Heavy block</option>
-            <option value="boat-block">Boat-style block</option>
-            <option value="plate-serif">Serif</option>
-            <option value="plate-mono">Monospaced</option>
+            <optgroup label="Legal and standard">
+              <option value="plate-uk" selected>UK-style condensed block</option>
+              <option value="plate-block">Heavy block</option>
+              <option value="boat-block">Boat-style block</option>
+              <option value="plate-serif">Serif</option>
+              <option value="plate-mono">Monospaced</option>
+            </optgroup>
+            <optgroup label="Road and wayfinding">
+              <option value="highway-sans">Highway-style sans</option>
+              <option value="condensed-sans">Condensed sans</option>
+              <option value="grotesk">Grotesk sans</option>
+              <option value="humanist-sans">Humanist sans</option>
+              <option value="wide-tracked">Wide tracked caps</option>
+              <option value="clean-sans">Clean sans</option>
+            </optgroup>
+            <optgroup label="Sport and display">
+              <option value="heavy-black">Heavy black</option>
+              <option value="wide-extended">Wide extended</option>
+              <option value="scoreboard-sans">Scoreboard sans</option>
+              <option value="geometric-sport">Geometric sport</option>
+              <option value="racing-numeral">Racing numeral</option>
+              <option value="speed-italic">Speed italic</option>
+              <option value="futuristic">Futuristic</option>
+            </optgroup>
+            <optgroup label="Classic and stamped">
+              <option value="classic-serif">Classic serif</option>
+              <option value="slab-serif">Slab serif</option>
+              <option value="engraved-sans">Engraved sans</option>
+              <option value="typewriter">Typewriter</option>
+              <option value="badge-box">Badge box</option>
+              <option value="boxed-label">Boxed label</option>
+            </optgroup>
           </select>
         </div>
       </div>

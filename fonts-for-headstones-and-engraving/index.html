@@ -155,8 +155,8 @@
   }
   </script>
   <link rel="stylesheet" href="../text-tools.css?v=ux-2">
-  <link rel="stylesheet" href="../lettering-tools.css?v=2">
-  <script src="../lettering-tools.js?v=1" defer></script>
+  <link rel="stylesheet" href="../lettering-tools.css?v=3">
+  <script src="../lettering-tools.js?v=2" defer></script>
   <link rel="icon" type="image/png" href="/logo.png">
 </head>
 <body class="fv-tool lettering-page" data-lt-theme="stone">
@@ -193,8 +193,8 @@
     </header>
 
     <div class="lt-preview-box" role="region" aria-labelledby="guide-preview-title">
-      <h2 id="guide-preview-title">Preview your inscription in six engraving styles</h2>
-      <p>Type the exact wording, then switch between classic serif, transitional serif, old-style serif, engraved sans, script and blackletter. This box is a quick comparison; the transparent text tool adds spacing, outlines and a PNG download for mockups.</p>
+      <h2 id="guide-preview-title">Preview your inscription in 24 engraving styles</h2>
+      <p>Type the exact wording, then switch between 24 styles grouped by material and mood: classical serifs, spaced caps and monograms for inscriptions, script for personal lines, and modern sans or finish treatments. This box is a quick comparison; the transparent text tool adds spacing, outlines and a PNG download for mockups.</p>
       <div class="lt-preview-controls">
         <div class="lt-field">
           <label for="guide-phrase">Your inscription</label>
@@ -203,12 +203,38 @@
         <div class="lt-field">
           <label for="guide-style">Style</label>
           <select class="lt-select" id="guide-style">
-            <option value="classic-serif" selected>Classic serif</option>
-            <option value="transitional-serif">Transitional serif</option>
-            <option value="old-style-serif">Old-style serif</option>
-            <option value="engraved-sans">Engraved sans</option>
-            <option value="stone-script">Script</option>
-            <option value="blackletter">Blackletter</option>
+            <optgroup label="Serif and classical">
+              <option value="classic-serif" selected>Classic serif</option>
+              <option value="transitional-serif">Transitional serif</option>
+              <option value="old-style-serif">Old-style serif</option>
+              <option value="bold-serif">Bold serif</option>
+              <option value="didone">Didone</option>
+              <option value="bookman">Bookman</option>
+              <option value="slab-serif">Slab serif</option>
+            </optgroup>
+            <optgroup label="Caps and inscriptions">
+              <option value="small-caps">Small caps</option>
+              <option value="small-caps-spaced">Spaced small caps</option>
+              <option value="engraved-sans">Engraved sans</option>
+              <option value="wide-tracked">Wide tracked caps</option>
+              <option value="monogram-box">Monogram box</option>
+            </optgroup>
+            <optgroup label="Script and personal">
+              <option value="stone-script">Stone script</option>
+              <option value="formal-script">Formal script</option>
+              <option value="calligraphy-italic">Calligraphy italic</option>
+              <option value="signature-script">Signature script</option>
+              <option value="classic-cursive">Classic cursive</option>
+              <option value="fine-line">Fine-line script</option>
+              <option value="blackletter">Blackletter</option>
+            </optgroup>
+            <optgroup label="Modern and finish">
+              <option value="humanist-sans">Humanist sans</option>
+              <option value="clean-sans">Clean sans</option>
+              <option value="underline-rule">Underline rule</option>
+              <option value="foil-caps">Foil caps</option>
+              <option value="stamp-seal">Stamp seal</option>
+            </optgroup>
           </select>
         </div>
       </div>
