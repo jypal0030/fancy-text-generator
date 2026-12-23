@@ -354,10 +354,25 @@
     const surfaceInputs = Array.from(lab.querySelectorAll('input[name="lab-surface"]'));
     const shortlist = [];
     const defaultPhrase = phrase.defaultValue || 'Your text';
+    const wordEl = preview.querySelector('[data-word]');
+    const isLogo = Boolean(wordEl);
+    const guides = document.getElementById('lab-guides');
+    const guideNote = document.getElementById('lab-guide-note');
 
     const phraseText = () => phrase.value.replace(/\s+/g, ' ').trim() || defaultPhrase;
     const currentStyle = () => styleInputs.find(input => input.checked) || styleInputs[0];
     const styleName = style => style.dataset.name || style.value;
+    const monogram = value => {
+      const tokens = value.split(/\s+/).filter(Boolean);
+      if (!tokens.length) return value;
+      if (tokens.length === 1) return Array.from(value.replace(/[^\p{L}\p{N}]/gu, '') || value).slice(0, 2).join('').toUpperCase();
+      return tokens.slice(0, 3).map(token => {
+        if (token === '&') return '&';
+        const letter = token.match(/[\p{L}\p{N}]/u);
+        return letter ? letter[0].toUpperCase() : '';
+      }).join('') || value;
+    };
+    const shownPhrase = () => (isLogo && preview.dataset.surface === 'badge' ? monogram(phraseText()) : phraseText());
 
     const renderMeta = style => {
       if (!meta) return;
@@ -396,8 +411,8 @@
 
     const updatePreview = () => {
       const style = currentStyle();
-      preview.textContent = phraseText();
-      preview.className = 'lt-guide-output lt-lab-preview lt-s-' + style.value;
+      if (wordEl) wordEl.textContent = shownPhrase(); else preview.textContent = phraseText();
+      preview.className = 'lt-guide-output lt-lab-preview' + (isLogo ? ' lt-logo-preview' : '') + ' lt-s-' + style.value;
       renderMeta(style);
       pins.querySelectorAll('.lt-lab-pin-word').forEach(word => {
         word.textContent = phraseText();
@@ -410,9 +425,19 @@
       status.textContent = '';
     }));
     surfaceInputs.forEach(input => input.addEventListener('change', () => {
-      if (input.checked) preview.dataset.surface = input.value;
+      if (!input.checked) return;
+      preview.dataset.surface = input.value;
+      if (isLogo) updatePreview();
     }));
     phrase.addEventListener('input', updatePreview);
+    if (guides) {
+      guides.addEventListener('change', () => {
+        preview.dataset.guides = guides.checked ? 'on' : 'off';
+        if (guideNote) guideNote.textContent = guides.checked
+          ? 'Dashed box = one rough clear-space unit around the lettering. In a real spec, pick one unit such as x-height or cap height and scale it with the mark.'
+          : 'Guides are off. Turn them on to see a dashed clear-space box around the lettering — then pick one unit, such as the x-height or cap height, and keep it proportional.';
+      });
+    }
 
     addBtn.addEventListener('click', () => {
       const style = currentStyle();
@@ -453,7 +478,7 @@
         const ctx = canvas.getContext('2d');
         ctx.fillStyle = cs.backgroundColor;
         ctx.fillRect(0, 0, canvas.width, canvas.height);
-        const raw = phraseText();
+        const raw = shownPhrase();
         const text = cs.textTransform === 'uppercase' ? raw.toUpperCase() : cs.textTransform === 'lowercase' ? raw.toLowerCase() : raw;
         const baseSize = parseFloat(cs.fontSize) || 16;
         const spacing = parseFloat(cs.letterSpacing);
@@ -482,5 +507,188 @@
     if (initialSurface) preview.dataset.surface = initialSurface.value;
     updatePreview();
     renderPins();
+  }
+
+  const ats = document.getElementById('ats');
+  if (ats) {
+    const nameInput = document.getElementById('ats-name');
+    const roleInput = document.getElementById('ats-role');
+    const preview = document.getElementById('ats-preview');
+    const sheet = document.getElementById('ats-sheet');
+    const previewName = document.getElementById('ats-preview-name');
+    const previewRole = document.getElementById('ats-preview-role');
+    const previewJob = document.getElementById('ats-preview-job');
+    const previewCaption = document.getElementById('ats-preview-caption');
+    const meta = document.getElementById('ats-meta');
+    const status = document.getElementById('ats-status');
+    const styleInputs = Array.from(ats.querySelectorAll('input[name="ats-style"]'));
+    const surfaceInputs = Array.from(ats.querySelectorAll('input[name="ats-surface"]'));
+    const defaultName = nameInput.defaultValue || 'Your Name';
+    const defaultRole = roleInput.defaultValue || 'Target Role';
+
+    const nameText = () => nameInput.value.replace(/\s+/g, ' ').trim() || defaultName;
+    const roleText = () => roleInput.value.replace(/\s+/g, ' ').trim() || defaultRole;
+    const currentStyle = () => styleInputs.find(input => input.checked) || styleInputs[0];
+    const currentSurface = () => surfaceInputs.find(input => input.checked) || surfaceInputs[0];
+
+    const applyIdentity = () => {
+      previewName.textContent = nameText();
+      previewRole.textContent = roleText();
+      previewJob.textContent = roleText() + ' · Northline Studio';
+    };
+
+    const applyPreset = () => {
+      const input = currentStyle();
+      const surface = currentSurface();
+      sheet.style.fontFamily = input.dataset.stack;
+      sheet.style.fontSize = input.dataset.size + 'pt';
+      sheet.style.lineHeight = input.dataset.lh;
+      sheet.style.setProperty('--ats-name-size', input.dataset.nameSize + 'pt');
+      sheet.style.setProperty('--ats-head-size', input.dataset.headSize + 'pt');
+      preview.dataset.surface = surface.value;
+      const fields = {
+        font: input.dataset.font,
+        profile: input.dataset.profile + ' — ' + input.dataset.summary,
+        platform: input.dataset.platform,
+        best: input.dataset.best
+      };
+      Object.keys(fields).forEach(key => {
+        const target = meta.querySelector('[data-ats-meta="' + key + '"]');
+        if (target) target.textContent = fields[key];
+      });
+      const surfaceLabel = ats.querySelector('label[for="' + surface.id + '"] .lt-lab-name');
+      if (previewCaption) previewCaption.textContent = input.dataset.font + ' · ' + input.dataset.profile + ' · ' + (surfaceLabel ? surfaceLabel.textContent : surface.value);
+    };
+
+    styleInputs.forEach(input => input.addEventListener('change', () => {
+      if (!input.checked) return;
+      applyPreset();
+      status.textContent = '';
+    }));
+    surfaceInputs.forEach(input => input.addEventListener('change', () => {
+      if (!input.checked) return;
+      applyPreset();
+      status.textContent = '';
+    }));
+    nameInput.addEventListener('input', applyIdentity);
+    roleInput.addEventListener('input', applyIdentity);
+
+    document.getElementById('ats-copy').addEventListener('click', () => {
+      const lines = [
+        nameText(), roleText(), 'you@example.com | +1 555 0100 | City', '',
+        'EXPERIENCE', roleText() + ' - Northline Studio (2023-Present)',
+        '- Led checkout redesign for a 12-person team; completed orders rose 18%.', '',
+        'SKILLS', 'User research, Figma, Design systems, A/B testing'
+      ];
+      copyText(lines.join('\n'), status, 'plain-text resume sample');
+    });
+    document.getElementById('ats-recipe').addEventListener('click', () => {
+      copyText(currentStyle().dataset.recipe, status, 'resume font recipe');
+    });
+
+    // ATS font check: compares the name with the guide list and measures whether this device renders it apart from generic fallbacks.
+    const FONT_NAMES = ['Times New Roman', 'Georgia', 'Cambria', 'Garamond', 'Arial', 'Helvetica', 'Calibri', 'Tahoma', 'Trebuchet MS', 'Verdana'];
+    const fontInput = document.getElementById('ats-font-input');
+    const fontOut = document.getElementById('ats-font-out');
+    const detectFont = family => {
+      const ctx = document.createElement('canvas').getContext('2d');
+      if (!ctx) return null;
+      const probe = 'mmmmmmmmmmlliWW';
+      const safe = family.replace(/["\\]/g, '');
+      return ['monospace', 'serif', 'sans-serif'].some(base => {
+        ctx.font = '72px ' + base;
+        const baseWidth = ctx.measureText(probe).width;
+        ctx.font = '72px "' + safe + '", ' + base;
+        return Math.abs(ctx.measureText(probe).width - baseWidth) > 0.5;
+      });
+    };
+    const checkFont = () => {
+      const raw = fontInput.value.replace(/\s+/g, ' ').trim();
+      if (!raw) {
+        fontOut.textContent = 'Enter a font name such as Arial, Calibri or Georgia.';
+        return;
+      }
+      const match = FONT_NAMES.find(name => name.toLowerCase() === raw.toLowerCase());
+      const label = match || raw;
+      const installed = detectFont(label);
+      const listNote = match
+        ? match + ' is one of the 10 common fonts in this guide.'
+        : raw + ' is not one of the 10 common fonts in this guide. It may still work if it is plain and widely installed, so check the exported file.';
+      const deviceNote = installed === null ? ''
+        : installed ? ' This device appears to render ' + label + ' as its own font.'
+        : ' This device did not show ' + label + ' as available, so it may fall back to another font.';
+      fontOut.textContent = listNote + deviceNote + ' Install check only — always copy-test your exported resume.';
+    };
+    document.getElementById('ats-font-check').addEventListener('click', checkFont);
+    fontInput.addEventListener('keydown', event => {
+      if (event.key === 'Enter') { event.preventDefault(); checkFont(); }
+    });
+
+    // Decorative Unicode scanner: lists characters outside printable ASCII.
+    const unicodeInput = document.getElementById('ats-unicode-input');
+    const unicodeOut = document.getElementById('ats-unicode-out');
+    const scanUnicode = () => {
+      const text = unicodeInput.value;
+      if (!text.trim()) {
+        unicodeOut.textContent = 'Paste a line of text to scan.';
+        return;
+      }
+      const counts = new Map();
+      let total = 0;
+      let flagged = 0;
+      for (const ch of text) {
+        total++;
+        const cp = ch.codePointAt(0);
+        if (cp > 126 || (cp < 32 && cp !== 10 && cp !== 13 && cp !== 9)) {
+          flagged++;
+          counts.set(ch, (counts.get(ch) || 0) + 1);
+        }
+      }
+      if (!flagged) {
+        unicodeOut.textContent = 'All ' + total + ' characters are plain ASCII (codes 32–126). No decorative Unicode found.';
+        return;
+      }
+      const items = Array.from(counts.entries()).slice(0, 10).map(([ch, count]) => {
+        const cp = ch.codePointAt(0);
+        const code = 'U+' + cp.toString(16).toUpperCase().padStart(4, '0');
+        const shown = cp < 32 ? 'control character' : '"' + ch + '"';
+        return shown + ' ' + code + (count > 1 ? ' ×' + count : '');
+      });
+      const more = counts.size > 10 ? ' and ' + (counts.size - 10) + ' more' : '';
+      unicodeOut.textContent = 'Found ' + flagged + ' character' + (flagged === 1 ? '' : 's') + ' outside plain ASCII: ' + items.join(', ') + more + '. Curly quotes, dashes and accents are usually harmless, but stylised letters, emoji and symbols should be replaced with ordinary keyboard letters on a resume.';
+    };
+    unicodeInput.addEventListener('input', scanUnicode);
+    document.getElementById('ats-unicode-check').addEventListener('click', scanUnicode);
+    document.getElementById('ats-unicode-sample').addEventListener('click', () => {
+      unicodeInput.value = '𝐏𝐫𝐨𝐝𝐮𝐜𝐭 𝐃𝐞𝐬𝐢𝐠𝐧𝐞𝐫 ✦';
+      scanUnicode();
+    });
+
+    const checks = Array.from(ats.querySelectorAll('input[name="ats-check"]'));
+    const checkStatus = document.getElementById('ats-check-status');
+    const updateChecks = () => {
+      const count = checks.filter(box => box.checked).length;
+      checkStatus.textContent = count + ' of ' + checks.length + ' checked. ' + (count === checks.length
+        ? 'All items checked — now copy-test your exported file.'
+        : 'Checklist only — not a score or an ATS simulation.');
+    };
+    checks.forEach(box => box.addEventListener('change', updateChecks));
+
+    applyIdentity();
+    applyPreset();
+    scanUnicode();
+    updateChecks();
+  }
+
+  // Subtle cursor-follow spotlight inside Type Lab stages; pointer-fine devices only, off when motion is reduced.
+  const stages = document.querySelectorAll('.lt-lab-stage');
+  if (stages.length && window.matchMedia('(hover: hover) and (pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    stages.forEach(stage => {
+      stage.addEventListener('pointermove', event => {
+        const rect = stage.getBoundingClientRect();
+        stage.style.setProperty('--lt-mx', Math.round(event.clientX - rect.left) + 'px');
+        stage.style.setProperty('--lt-my', Math.round(event.clientY - rect.top) + 'px');
+      });
+    });
   }
 })();
