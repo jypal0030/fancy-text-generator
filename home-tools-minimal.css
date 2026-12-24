@@ -171,6 +171,10 @@
 #text-tools .fv-home-tool-grid a[href$="/upside-down-text-generator/"] { --index-glyph: "∀"; }
 #text-tools .fv-home-tool-grid a[href$="/strikethrough-text-generator/"] { --index-glyph: "S̶"; }
 #text-tools .fv-home-tool-grid a[href$="/glitch-text-generator/"] { --index-glyph: "h̷"; }
+#text-tools .fv-home-tool-grid a[href$="/aesthetic-font-generator/"] { --index-glyph: "✧"; }
+#text-tools .fv-home-tool-grid a[href$="/italic-text-generator/"] { --index-glyph: "𝐼"; }
+#text-tools .fv-home-tool-grid a[href$="/underline-text-generator/"] { --index-glyph: "U̲"; }
+#text-tools .fv-home-tool-grid a[href$="/wide-text-generator/"] { --index-glyph: "Ｗ"; }
 
 #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid p {
   margin: 0;

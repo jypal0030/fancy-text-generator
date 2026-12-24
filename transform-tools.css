@@ -1,4 +1,4 @@
-/* FancyFonty Transformer Wing: Antipode (upside-down), Crossout Press (strikethrough) and Signal Decay (glitch) share one engine and three scoped themes. */
+/* FancyFonty Transformer Wing: Antipode (upside-down), Crossout Press (strikethrough), Signal Decay (glitch), Aesthetic Atelier, Slant Room (italic), Underline Bench and Wide Wave share one engine and seven scoped themes. */
 
 /* ---------- Shared helpers ---------- */
 .fv-tool.tt-page {
@@ -594,3 +594,177 @@
     --tt-signal-wash: #2a1420;
   }
 }
+
+/* ---------- Theme 4: Aesthetic Atelier — blush paper, cream panels and deep plum ink ---------- */
+.fv-tool.tt-aesthetic {
+  --fv-paper: #fbf1ee;
+  --fv-ink: #2a1f2d;
+  --fv-muted: #5f4f62;
+  --fv-accent: #a12a5e;
+  --fv-on-accent: #fff7f9;
+  --fv-border: #e3cdd2;
+  --fv-panel: #fffaf8;
+  --fv-wash: #f5e4e3;
+  --fv-field: #9a7d88;
+  --tt-signal: #1d5e58;
+  --tt-signal-wash: #dcebe6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .fv-tool.tt-aesthetic {
+    --fv-paper: #1a141c;
+    --fv-ink: #fbeef1;
+    --fv-muted: #d0bcc4;
+    --fv-accent: #ff9dbb;
+    --fv-on-accent: #300a18;
+    --fv-border: #47343f;
+    --fv-panel: #241c27;
+    --fv-wash: #1f1722;
+    --fv-field: #9c7f8c;
+    --tt-signal: #8fd9cd;
+    --tt-signal-wash: #14302c;
+  }
+}
+
+/* ---------- Theme 5: Slant Room (italic) — slate paper, ink-blue accent and rust signal ---------- */
+.fv-tool.tt-italic {
+  --fv-paper: #eef0f3;
+  --fv-ink: #131c2b;
+  --fv-muted: #465264;
+  --fv-accent: #1f4a8f;
+  --fv-on-accent: #f7f9ff;
+  --fv-border: #c5ccd8;
+  --fv-panel: #fafbfd;
+  --fv-wash: #e2e6ee;
+  --fv-field: #7b879b;
+  --tt-signal: #9a3d1a;
+  --tt-signal-wash: #f3e2d8;
+}
+
+@media (prefers-color-scheme: dark) {
+  .fv-tool.tt-italic {
+    --fv-paper: #0e1420;
+    --fv-ink: #e9eef7;
+    --fv-muted: #aab6c9;
+    --fv-accent: #8fb7ff;
+    --fv-on-accent: #07142b;
+    --fv-border: #2a364b;
+    --fv-panel: #141c2b;
+    --fv-wash: #111826;
+    --fv-field: #62728a;
+    --tt-signal: #f0a377;
+    --tt-signal-wash: #2e1d12;
+  }
+}
+
+/* ---------- Theme 6: Underline Bench — blueprint paper, navy ink and redline signal ---------- */
+.fv-tool.tt-underline {
+  --fv-paper: #eef3f9;
+  --fv-ink: #0f2138;
+  --fv-muted: #3f5169;
+  --fv-accent: #0b5cab;
+  --fv-on-accent: #f5faff;
+  --fv-border: #b9c8db;
+  --fv-panel: #fbfdff;
+  --fv-wash: #e0e9f4;
+  --fv-field: #6b7f99;
+  --tt-signal: #b5391f;
+  --tt-signal-wash: #f7e2db;
+}
+
+@media (prefers-color-scheme: dark) {
+  .fv-tool.tt-underline {
+    --fv-paper: #0a1526;
+    --fv-ink: #e7f0fb;
+    --fv-muted: #a9bcd4;
+    --fv-accent: #7cc0ff;
+    --fv-on-accent: #04182e;
+    --fv-border: #24395a;
+    --fv-panel: #0f1e35;
+    --fv-wash: #0c1930;
+    --fv-field: #5a7698;
+    --tt-signal: #ff9e84;
+    --tt-signal-wash: #331a14;
+  }
+}
+
+/* ---------- Theme 7: Wide Wave — sunset cream, coral accent and deep teal signal ---------- */
+.fv-tool.tt-wide {
+  --fv-paper: #fff4e6;
+  --fv-ink: #1f2a33;
+  --fv-muted: #4c5a63;
+  --fv-accent: #b03a25;
+  --fv-on-accent: #fff8f2;
+  --fv-border: #ebd3bf;
+  --fv-panel: #fffaf3;
+  --fv-wash: #fbe4d3;
+  --fv-field: #a08069;
+  --tt-signal: #0e6873;
+  --tt-signal-wash: #d6edf0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .fv-tool.tt-wide {
+    --fv-paper: #171d22;
+    --fv-ink: #fdf1e4;
+    --fv-muted: #c3b4a6;
+    --fv-accent: #ff896e;
+    --fv-on-accent: #2b0e07;
+    --fv-border: #3b3833;
+    --fv-panel: #1e262c;
+    --fv-wash: #1b2228;
+    --fv-field: #8a7a6c;
+    --tt-signal: #6fd6de;
+    --tt-signal-wash: #10313a;
+  }
+}
+
+/* ---------- Theme details for Phase 3D ---------- */
+.tt-aesthetic .tt-workbench { border-top: 4px solid var(--fv-accent); }
+.tt-aesthetic .tt-mast { border: 2px solid var(--fv-accent); border-radius: 22px; box-shadow: 5px 5px 0 var(--fv-border); }
+.tt-aesthetic .tt-card { border-radius: 18px; }
+.tt-swatch-strip { display: flex; justify-content: center; gap: .35rem; margin-top: .6rem; }
+.tt-swatch-strip span { width: 1.5rem; height: .42rem; border: 1px solid var(--fv-border); border-radius: 999px; }
+.tt-sw-rose { background: #c2477c; }
+.tt-sw-blush { background: #f6c9d5; }
+.tt-sw-ink { background: #2a1f2d; }
+.tt-sw-sage { background: #2f7d74; }
+.tt-sw-cream { background: #fff5ef; }
+.tt-board { padding: .7rem .8rem .65rem; border: 2px solid #2a1f2d; border-radius: 4px; background: #fff5ef; box-shadow: 4px 4px 0 #e3cdd2; }
+.tt-board-tag { display: inline-block; margin-bottom: .35rem; padding: .1rem .45rem; background: #a12a5e; color: #fff7f9; font: 700 .64rem/1.5 var(--tt-mono); letter-spacing: .08em; text-transform: uppercase; }
+.tt-board .tt-surface-text { color: #2a1f2d; }
+.tt-board-foot { display: block; margin-top: .35rem; color: #5f4f62; font: 650 .66rem/1.4 var(--tt-mono); }
+
+.tt-italic .tt-workbench { border-left: 6px solid var(--fv-accent); }
+.tt-italic .tt-mast { border-left: 6px solid var(--fv-accent); border-radius: 4px; box-shadow: 5px 5px 0 var(--fv-border); }
+.tt-italic .tt-card { border-radius: 5px; }
+.tt-italic .tt-copy, .tt-italic .tt-pin, .tt-italic .tt-roller, .tt-italic .tt-examples button, .tt-italic .tt-btn, .tt-italic .tt-surface-tabs button { border-radius: 4px; }
+.tt-italic .tt-mast-word, .tt-italic .tt-card h4, .tt-italic .tt-group-title, .tt-italic .tt-guide h2, .tt-italic .tt-faq summary h3 { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+.tt-slant { display: inline-flex; padding: .1rem .6rem; border-radius: 2px; background: var(--fv-accent); color: var(--fv-on-accent); transform: skewX(-12deg); }
+.tt-slant span { font: 750 .64rem/1.5 system-ui, sans-serif; letter-spacing: .13em; text-transform: uppercase; transform: skewX(12deg); }
+
+.tt-underline .tt-workbench { border-top: 5px double var(--fv-ink); }
+.tt-underline .tt-mast { overflow: hidden; padding-top: 0; border: 2px solid var(--fv-ink); border-radius: 2px; box-shadow: 5px 5px 0 var(--fv-accent); }
+.tt-underline .tt-mast-top { margin: 0 -1rem .55rem; padding: .45rem .8rem; background: var(--fv-ink); color: var(--fv-paper); }
+.tt-underline .tt-mast-word { margin-top: .45rem; line-height: 1.9; }
+.tt-underline .tt-mast-pairs { line-height: 1.95; }
+.tt-underline .tt-mast-tag, .tt-underline .tt-mast-code { color: var(--fv-paper); }
+.tt-underline .tt-card { border-bottom: 3px solid var(--fv-accent); border-radius: 3px; }
+.tt-underline .tt-copy, .tt-underline .tt-pin, .tt-underline .tt-roller, .tt-underline .tt-examples button, .tt-underline .tt-btn, .tt-underline .tt-surface-tabs button { border-radius: 3px; }
+
+.tt-wide .tt-workbench { border-top: 4px solid var(--fv-accent); border-bottom: 4px solid var(--tt-signal); }
+.tt-wide .tt-mast { border-bottom: 6px solid var(--fv-accent); border-radius: 14px; box-shadow: 5px 5px 0 var(--tt-signal-wash); }
+.tt-wide .tt-card { border-top: 3px solid var(--tt-signal); border-radius: 3px; }
+.tt-wide .tt-copy, .tt-wide .tt-pin, .tt-wide .tt-roller, .tt-wide .tt-examples button, .tt-wide .tt-btn, .tt-wide .tt-surface-tabs button { border-radius: 3px; }
+.tt-wide .tt-mast-word { letter-spacing: .03em; }
+.tt-sunset { display: flex; gap: 3px; margin-bottom: .5rem; }
+.tt-sunset span { flex: 1; height: 7px; }
+.tt-sunset span:nth-child(1) { background: #e2543a; }
+.tt-sunset span:nth-child(2) { background: #f6a878; }
+.tt-sunset span:nth-child(3) { background: #f7e1bd; }
+.tt-sunset span:nth-child(4) { background: #17727e; }
+.tt-sunset span:nth-child(5) { background: #0f5560; }
+.tt-poster { padding: .8rem .9rem .7rem; border: 2px solid #1f2a33; border-radius: 2px; background: #fff4e6; }
+.tt-poster-top { margin: 0 0 .35rem; color: #b03a25; font: 700 .66rem/1.3 var(--tt-mono); letter-spacing: .1em; text-transform: uppercase; }
+.tt-poster .tt-surface-text { color: #1f2a33; text-align: center; }
+.tt-poster-foot { display: block; margin-top: .35rem; padding-top: .3rem; border-top: 1px solid #1f2a33; color: #4c5a63; font: 650 .66rem/1.3 var(--tt-mono); text-align: center; }
