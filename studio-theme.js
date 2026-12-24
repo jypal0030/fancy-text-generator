@@ -16,8 +16,13 @@
       ? saved
       : system.matches ? 'light' : 'dark';
     root.dataset.studioTheme = theme;
-    document.querySelector('meta[name="theme-color"]')
-      ?.setAttribute('content', theme === 'dark' ? '#192b23' : '#edf2e9');
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) {
+      // Pages may declare their own light/dark chrome colours on the meta tag.
+      const light = meta.dataset.light || '#edf2e9';
+      const dark = meta.dataset.dark || '#192b23';
+      meta.setAttribute('content', theme === 'dark' ? dark : light);
+    }
   }
 
   applyTheme();
