@@ -168,6 +168,9 @@
 #text-tools .fv-home-tool-grid a[href$="/transparent-text-generator/"] { --index-glyph: "▧"; }
 #text-tools .fv-home-tool-grid a[href$="/fancy-letters/"] { --index-glyph: "𝓐𝓩"; }
 #text-tools .fv-home-tool-grid a[href$="/symbols/"] { --index-glyph: "✦"; }
+#text-tools .fv-home-tool-grid a[href$="/upside-down-text-generator/"] { --index-glyph: "∀"; }
+#text-tools .fv-home-tool-grid a[href$="/strikethrough-text-generator/"] { --index-glyph: "S̶"; }
+#text-tools .fv-home-tool-grid a[href$="/glitch-text-generator/"] { --index-glyph: "h̷"; }
 
 #ffg-root #text-tools.fv-tools-directory .fv-home-tool-grid p {
   margin: 0;
