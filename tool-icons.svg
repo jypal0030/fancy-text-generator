@@ -136,4 +136,8 @@
     <path d="M17.5 3.8v3.4M15.8 5.5h3.4"/>
     <path d="M4.5 19.5h14.5"/>
   </symbol>
+  <symbol id="i-number" viewBox="0 0 24 24">
+    <path d="M9.5 4 7.5 20M16.5 4l-2 16"/>
+    <path d="M4.5 9h15M3.5 15h15"/>
+  </symbol>
 </svg>

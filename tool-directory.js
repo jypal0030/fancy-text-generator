@@ -13,7 +13,8 @@
     ['type-studio/', 'Type Studio — Font Tester', 'Compare fonts side by side, export transparent text PNGs, or explore fancy letters A–Z.'],
     ['gothic-font-generator/', 'Gothic Font Generator', 'Compare regular and bold Fraktur blackletter.'],
     ['bold-font-generator/', 'Bold Font Generator', 'Copy bold serif, sans serif or italic text.'],
-    ['freaky-font-generator/', 'Freaky Font Generator', 'Try 48 freaky styles, including Classic Freaky, Spaced Freaky and 8 Freak Lab Originals.']
+    ['freaky-font-generator/', 'Freaky Font Generator', 'Try 48 freaky styles, including Classic Freaky, Spaced Freaky and 8 Freak Lab Originals.'],
+    ['number-font-generator/', 'Number Font Generator', 'Copy 48 number styles, mix 480 combos and convert Roman numerals.']
   ];
 
   const current = new URL(directory.dataset.current || './', document.baseURI).href;
