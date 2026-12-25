@@ -12,7 +12,8 @@
     ['kaomoji/', 'Kaomoji & Japanese Emoticons', 'Search and copy Japanese smileys, Lenny faces and other text reactions.'],
     ['type-studio/', 'Type Studio — Font Tester', 'Compare fonts side by side, export transparent text PNGs, or explore fancy letters A–Z.'],
     ['gothic-font-generator/', 'Gothic Font Generator', 'Compare regular and bold Fraktur blackletter.'],
-    ['bold-font-generator/', 'Bold Font Generator', 'Copy bold serif, sans serif or italic text.']
+    ['bold-font-generator/', 'Bold Font Generator', 'Copy bold serif, sans serif or italic text.'],
+    ['freaky-font-generator/', 'Freaky Font Generator', 'Try 48 freaky styles, including Classic Freaky, Spaced Freaky and 8 Freak Lab Originals.']
   ];
 
   const current = new URL(directory.dataset.current || './', document.baseURI).href;
