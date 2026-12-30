@@ -149,4 +149,9 @@
     <path d="M7 9h10M12 9v7"/>
     <path d="M6 7h.01M18 7h.01M6 17h.01M18 17h.01"/>
   </symbol>
+  <symbol id="i-termina" viewBox="0 0 24 24">
+    <path d="M5 6h14M12 6v11"/>
+    <path d="M5 10 3 12l2 2M19 10l2 2-2 2"/>
+    <path d="M4 20h16"/>
+  </symbol>
 </svg>
