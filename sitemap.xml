@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fancyfonty.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://fancyfonty.com/fonts-for-signs/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/fonts-for-headstones-and-engraving/</loc>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://fancyfonty.com/fonts-for-logos-and-brands/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/best-fonts-for-resume-ats/</loc>
@@ -96,11 +96,11 @@
   </url>
   <url>
     <loc>https://fancyfonty.com/type-studio/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/type-studio/transparent-text-generator/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/type-studio/fancy-letters/</loc>
@@ -256,15 +256,15 @@
   </url>
   <url>
     <loc>https://fancyfonty.com/glitch-text-generator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/aesthetic-font-generator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/italic-text-generator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/underline-text-generator/</loc>
@@ -280,10 +280,14 @@
   </url>
   <url>
     <loc>https://fancyfonty.com/freaky-font-generator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://fancyfonty.com/number-font-generator/</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://fancyfonty.com/terminal-font/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

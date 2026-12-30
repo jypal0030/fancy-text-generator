@@ -140,4 +140,8 @@
     <path d="M9.5 4 7.5 20M16.5 4l-2 16"/>
     <path d="M4.5 9h15M3.5 15h15"/>
   </symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24">
+    <rect x="3" y="4.5" width="18" height="14" rx="2.5"/>
+    <path d="M7 9.5l2.4 2.4L7 14.3M12.2 14.5h4.3M8 21h8"/>
+  </symbol>
 </svg>
