@@ -154,4 +154,11 @@
     <path d="M5 10 3 12l2 2M19 10l2 2-2 2"/>
     <path d="M4 20h16"/>
   </symbol>
+  <symbol id="i-pixel" viewBox="0 0 24 24">
+    <rect x="4" y="4" width="6" height="6"/>
+    <rect x="14" y="4" width="6" height="6"/>
+    <rect x="9" y="9" width="6" height="6"/>
+    <rect x="4" y="14" width="6" height="6"/>
+    <rect x="14" y="14" width="6" height="6"/>
+  </symbol>
 </svg>
